@@ -165,7 +165,6 @@ a-radio.net: a-radio.net www.a-radio.net
 a1on.mk: a1on.mk www.a1on.mk
 a1plus.am: a1plus.am en.a1plus.am m.a1plus.am www.a1plus.am
 a24.com: a24.com www.a24.com
-a2larm.cz: a2larm.cz www.a2larm.cz
 a2news.com: a2news.com www.a2news.com
 a2prl.fr: a2prl.fr www.a2prl.fr
 aa.com.tr: aa.com.tr m.aa.com.tr mobile.aa.com.tr www.aa.com.tr
@@ -696,7 +695,6 @@ ameliarueda.com: ameliarueda.com www.ameliarueda.com
 amennews.com: amennews.com www.amennews.com
 amensagem.pt: amensagem.pt www.amensagem.pt
 americaeconomia.com: americaeconomia.com feeds.americaeconomia.com m.americaeconomia.com www.americaeconomia.com
-americanbanker.com: americanbanker.com www.americanbanker.com
 americancanyoneagle.com: americancanyoneagle.com www.americancanyoneagle.com
 americancatholictribune.com: americancatholictribune.com www.americancatholictribune.com
 americanemigration.com: americanemigration.com www.americanemigration.com
@@ -886,6 +884,7 @@ arc-times.square.site: arc-times.square.site www.arc-times.square.site
 arcadianews.com: arcadianews.com www.arcadianews.com
 arcananews.com: arcananews.com www.arcananews.com
 archdaily.cn: archdaily.cn www.archdaily.cn
+archfrontline.eu: archfrontline.eu www.archfrontline.eu
 archpaper.com: archpaper.com www.archpaper.com
 arcinfo.ch: arcinfo.ch www.arcinfo.ch
 arctimes.com: arctimes.com
@@ -1061,7 +1060,6 @@ auroradolima.com: auroradolima.com www.auroradolima.com
 auschron.com: auschron.com www.auschron.com
 ausnews.de: ausnews.de www.ausnews.de
 austagderblad.no: austagderblad.no www.austagderblad.no
-austinchronicle.com: austinchronicle.com www.austinchronicle.com
 austindailyherald.com: austindailyherald.com www.austindailyherald.com
 austinmonitor.com: austinmonitor.com www.austinmonitor.com
 authorityngr.com: authorityngr.com www.authorityngr.com
@@ -1396,7 +1394,6 @@ berlinergazette.de: berlinergazette.de www.berlinergazette.de
 berlinertageszeitung.com: berlinertageszeitung.com www.berlinertageszeitung.com
 berlingske.dk: berlingske.dk m.berlingske.dk www.berlingske.dk
 bermudasun.bm: bermudasun.bm www.bermudasun.bm
-bernama.com: bernama.com www.bernama.com
 bernardinai.lt: bernardinai.lt www.bernardinai.lt
 berneroberlaender.ch: berneroberlaender.ch www.berneroberlaender.ch
 bernerzeitung.ch: bernerzeitung.ch www.bernerzeitung.ch
@@ -1470,7 +1467,6 @@ billmoyers.com: billmoyers.com www.billmoyers.com
 billypenn.com: billypenn.com www.billypenn.com
 bilyonaryo.com: bilyonaryo.com www.bilyonaryo.com
 biobiochile.cl: biobiochile.cl m.biobiochile.cl www.biobiochile.cl
-birgun.net: birgun.net www.birgun.net
 birja.com: birja.com www.birja.com
 birminghamdispatch.co.uk: birminghamdispatch.co.uk www.birminghamdispatch.co.uk
 birminghammail.co.uk: birminghammail.co.uk edition.birminghammail.co.uk feeds.birminghammail.co.uk m.birminghammail.co.uk www.birminghammail.co.uk
@@ -1556,7 +1552,6 @@ bm.ge: bm.ge www.bm.ge
 bmamag.com: bmamag.com www.bmamag.com
 bna.bh: bna.bh www.bna.bh
 bnd.com: bnd.com www.bnd.com
-bndestem.nl: bndestem.nl www.bndestem.nl
 bnews.com.br: bnews.com.br www.bnews.com.br
 bnews.vn: bnews.vn m.bnews.vn
 bnionline.net: bnionline.net www.bnionline.net
@@ -1724,7 +1719,7 @@ brujuladigital.net: brujuladigital.net www.brujuladigital.net
 brunswickbeacon.com: brunswickbeacon.com www.brunswickbeacon.com
 brushnewstribune.com: brushnewstribune.com www.brushnewstribune.com
 brusselsmorning.com: brusselsmorning.com www.brusselsmorning.com
-brusselstimes.com: brusselstimes.com www.brusselstimes.com
+brusselstimes.com: brusselstimes.com m.brusselstimes.com www.brusselstimes.com
 brut.media: brut.media www.brut.media
 bruzz.be: bruzz.be www.bruzz.be
 bruzzket.be: bruzzket.be www.bruzzket.be
@@ -1733,7 +1728,6 @@ bs.tze.org.ua: bs.tze.org.ua www.bs.tze.org.ua
 bsnews.it: bsnews.it www.bsnews.it
 bssnews.net: bssnews.net www.bssnews.net
 bt.dk: bt.dk m.bt.dk www.bt.dk
-bt.no: bt.no www.bt.no
 bt.se: bt.se www.bt.se
 bt2ha9xt3y.search.serialssolutions.com: bt2ha9xt3y.search.serialssolutions.com www.bt2ha9xt3y.search.serialssolutions.com
 bta.bg: bta.bg www.bta.bg
@@ -1933,7 +1927,6 @@ canal26.com: canal26.com www.canal26.com
 canal7.com.ar: canal7.com.ar www.canal7.com.ar
 canaln.pe: canaln.pe www.canaln.pe
 cananewsonline.com: cananewsonline.com www.cananewsonline.com
-canarias7.es: canarias7.es www.canarias7.es
 canberratimes.com.au: canberratimes.com.au www.canberratimes.com.au
 canbyherald.com: canbyherald.com www.canbyherald.com
 cancan.ro: cancan.ro www.cancan.ro
@@ -2179,7 +2172,7 @@ chillicothegazette.com: chillicothegazette.com www.chillicothegazette.com
 chillicothenews.com: chillicothenews.com www.chillicothenews.com
 chiltontimesjournal.com: chiltontimesjournal.com www.chiltontimesjournal.com
 chimpreports.com: chimpreports.com www.chimpreports.com
-china-woman.com: china-woman.com www.china-woman.com
+china-woman.com: 
 china.com.cn: china.com.cn news.china.com.cn www.china.com.cn
 china.org.cn: arabic.china.org.cn china.org.cn esperanto.china.org.cn french.china.org.cn german.china.org.cn japanese.china.org.cn korean.china.org.cn m.china.org.cn russian.china.org.cn spanish.china.org.cn www.china.org.cn
 chinadaily.com.cn: chinadaily.com.cn cn.chinadaily.com.cn mobile.chinadaily.com.cn www.chinadaily.com.cn
@@ -2189,7 +2182,7 @@ chinafilmnews.cn: chinafilmnews.cn www.chinafilmnews.cn
 chinanews.com: chinanews.com m.chinanews.com www.chinanews.com
 chinanews.com.cn: m.chinanews.com.cn rss.chinanews.com.cn www.chinanews.com.cn
 chinapress.com.my: chinapress.com.my www.chinapress.com.my
-chinatibetnews.com: www.chinatibetnews.com
+chinatibetnews.com: 
 chinatimes.com: chinatimes.com rss.chinatimes.com www.chinatimes.com
 chinatimes.net.cn: chinatimes.net.cn www.chinatimes.net.cn
 chinatimes.nl: chinatimes.nl www.chinatimes.nl
@@ -2337,7 +2330,7 @@ cmmedia.com.tw: cmmedia.com.tw www.cmmedia.com.tw
 cn.kabar.kg: cn.kabar.kg
 cna.com.tw: cna.com.tw japan.cna.com.tw m.cna.com.tw rss.cna.com.tw www.cna.com.tw
 cna.org.cy: cna.org.cy www.cna.org.cy
-cnbc.com: amp.cnbc.com cnbc.com m.cnbc.com news.cnbc.com us.cnbc.com www.cnbc.com
+cnbc.com: amp.cnbc.com cnbc.com news.cnbc.com us.cnbc.com www.cnbc.com
 cnbcarabia.com: cnbcarabia.com www.cnbcarabia.com
 cnbcindonesia.com: cnbcindonesia.com m.cnbcindonesia.com www.cnbcindonesia.com
 cnbctv18.com: cnbctv18.com m.cnbctv18.com www.cnbctv18.com
@@ -2355,11 +2348,12 @@ cnnbrasil.com.br: cnnbrasil.com.br www.cnnbrasil.com.br
 cnnbusinessarabic.com: cnnbusinessarabic.com www.cnnbusinessarabic.com
 cnnchile.com: cnnchile.com m.cnnchile.com www.cnnchile.com
 cnnindonesia.com: cnnindonesia.com m.cnnindonesia.com www.cnnindonesia.com
+cnnnewsource.com: cnnnewsource.com www.cnnnewsource.com
 cnnportugal.iol.pt: cnnportugal.iol.pt
 cnnturk.com: cnnturk.com m.cnnturk.com www.cnnturk.com
 cnsnews.com: cnsnews.com www.cnsnews.com
 cnstock.com: cnstock.com www.cnstock.com
-cnwomen.com.cn: www.cnwomen.com.cn
+cnwomen.com.cn: 
 cnycentral.com: cnycentral.com m.cnycentral.com www.cnycentral.com
 cnyes.com: cnyes.com m.cnyes.com news.cnyes.com www.cnyes.com
 cnytt.no: cnytt.no www.cnytt.no
@@ -2501,6 +2495,7 @@ corriere.it: amp.corriere.it corriere.it corrieredelmezzogiorno.corriere.it corr
 corriereadriatico.it: corriereadriatico.it www.corriereadriatico.it
 corrierearetino.it: corrierearetino.it www.corrierearetino.it
 corrieredelveneto.it: corrieredelveneto.it www.corrieredelveneto.it
+corrieredilivorno.com: corrieredilivorno.com www.corrieredilivorno.com
 corrieredisiena.it: corrieredisiena.it www.corrieredisiena.it
 corriereempolese.it: corriereempolese.it www.corriereempolese.it
 corrieregrossetano.it: corrieregrossetano.it www.corrieregrossetano.it
@@ -2828,6 +2823,7 @@ dailysceptic.org: dailysceptic.org www.dailysceptic.org
 dailysentinel.com: dailysentinel.com www.dailysentinel.com
 dailyshincho.jp: dailyshincho.jp www.dailyshincho.jp
 dailysignal.com: dailysignal.com www.dailysignal.com
+dailyspotted.com: dailyspotted.com www.dailyspotted.com
 dailysquib.co.uk: dailysquib.co.uk www.dailysquib.co.uk
 dailystandard.com: dailystandard.com www.dailystandard.com
 dailystar.co.uk: dailystar.co.uk edition.dailystar.co.uk news.dailystar.co.uk www.dailystar.co.uk
@@ -2939,6 +2935,7 @@ de.herald.christianscience.com: de.herald.christianscience.com
 de.nachrichten.yahoo.com: de.nachrichten.yahoo.com
 de.syriafocus.com: de.syriafocus.com www.de.syriafocus.com
 debate.com.mx: debate.com.mx www.debate.com.mx
+debri-dv.com: debri-dv.com www.debri-dv.com
 decaturdaily.com: decaturdaily.com www.decaturdaily.com
 deccan.com: deccan.com www.deccan.com
 deccanchronicle.com: deccanchronicle.com www.deccanchronicle.com
@@ -3059,7 +3056,7 @@ destak.pt: destak.pt www.destak.pt
 destakjornal.com.br: destakjornal.com.br www.destakjornal.com.br
 destentor.nl: destentor.nl m.destentor.nl www.destentor.nl
 detector.media: detector.media www.detector.media
-detik.com: detik.com m.detik.com news.detik.com rss.detik.com www.detik.com
+detik.com: detik.com m.detik.com news.detik.com www.detik.com
 detnews.com: detnews.com www.detnews.com
 detroitnews.com: detroitnews.com www.detroitnews.com
 detroitsundayjournal.com: www.detroitsundayjournal.com
@@ -3339,7 +3336,6 @@ downtownnews.com: downtownnews.com www.downtownnews.com
 dp.ru: dp.ru www.dp.ru
 dpa-afx.de: dpa-afx.de www.dpa-afx.de
 dpa.com: dpa.com www.dpa.com
-dpa.de: dpa.de www.dpa.de
 dpnews.com.ua: dpnews.com.ua www.dpnews.com.ua
 dqr.com.mx: dqr.com.mx www.dqr.com.mx
 drangedalsposten.no: drangedalsposten.no www.drangedalsposten.no
@@ -3409,7 +3405,7 @@ dwtonline.com: dwtonline.com www.dwtonline.com
 dxtadaptado.com: dxtadaptado.com www.dxtadaptado.com
 dxtcampeon.com: dxtcampeon.com www.dxtcampeon.com
 dyvys.info: dyvys.info
-dzb.rmzxb.com.cn: dzb.rmzxb.com.cn
+dzb.rmzxb.com.cn: 
 dzen.ru: dzen.ru m.dzen.ru www.dzen.ru
 dziennik.com: dziennik.com www.dziennik.com
 dziennik.pl: dziennik.pl m.dziennik.pl rss.dziennik.pl www.dziennik.pl
@@ -3699,7 +3695,6 @@ elheraldodesaltillo.mx: elheraldodesaltillo.mx www.elheraldodesaltillo.mx
 elhispanicnews.com: elhispanicnews.com www.elhispanicnews.com
 elidealgallego.com: elidealgallego.com www.elidealgallego.com
 elimaensanomat.fi: elimaensanomat.fi www.elimaensanomat.fi
-elimparcial.com: elimparcial.com www.elimparcial.com
 elimparcialdenayarit.com: elimparcialdenayarit.com www.elimparcialdenayarit.com
 elimpulso.com: elimpulso.com www.elimpulso.com
 elindependiente.com: elindependiente.com www.elindependiente.com
@@ -3718,7 +3713,6 @@ elliberal.com.ar: elliberal.com.ar www.elliberal.com.ar
 ellibero.cl: ellibero.cl www.ellibero.cl
 ellinikahoaxes.gr: ellinikahoaxes.gr www.ellinikahoaxes.gr
 elliottwave.com: elliottwave.com www.elliottwave.com
-ellitoral.com: ellitoral.com www.ellitoral.com
 ellontimes.co.uk: ellontimes.co.uk www.ellontimes.co.uk
 ellsworthamerican.com: ellsworthamerican.com www.ellsworthamerican.com
 elmanana.com.mx: elmanana.com.mx www.elmanana.com.mx
@@ -3750,7 +3744,6 @@ elnervion.com: elnervion.com www.elnervion.com
 elnews.id: elnews.id www.elnews.id
 elnorte.com: elnorte.com www.elnorte.com
 elnorte.ec: elnorte.ec www.elnorte.ec
-elnortedecastilla.es: elnortedecastilla.es www.elnortedecastilla.es
 elnoticieroenlinea.com: elnoticieroenlinea.com www.elnoticieroenlinea.com
 elnuevodia.com: elnuevodia.com www.elnuevodia.com
 elnuevodiario.com.do: elnuevodiario.com.do m.elnuevodiario.com.do www.elnuevodiario.com.do
@@ -3773,7 +3766,6 @@ elpatagonico.net: elpatagonico.net www.elpatagonico.net
 elperiodico.cat: elperiodico.cat www.elperiodico.cat
 elperiodico.com: amp.elperiodico.com elperiodico.com rss.elperiodico.com www.elperiodico.com
 elperiodico.hn: elperiodico.hn www.elperiodico.hn
-elperiodicodearagon.com: elperiodicodearagon.com www.elperiodicodearagon.com
 elperiodicodemonagas.com.ve: elperiodicodemonagas.com.ve www.elperiodicodemonagas.com.ve
 elperiodicodetlaxcala.com: elperiodicodetlaxcala.com www.elperiodicodetlaxcala.com
 elperiodicoextremadura.com: elperiodicoextremadura.com www.elperiodicoextremadura.com
@@ -3957,7 +3949,7 @@ epaper.agniban.com: epaper.agniban.com
 epaper.appenzeller-volksfreund.ch: epaper.appenzeller-volksfreund.ch
 epaper.bingtuannet.com: epaper.bingtuannet.com
 epaper.cenews.com.cn: epaper.cenews.com.cn
-epaper.cnwomen.com.cn: epaper.cnwomen.com.cn
+epaper.cnwomen.com.cn: 
 epaper.cpd.com.cn: epaper.cpd.com.cn
 epaper.dakshinbharat.com: epaper.dakshinbharat.com
 epaper.deshonnati.com: epaper.deshonnati.com
@@ -4034,6 +4026,7 @@ esakal.com: amp.esakal.com esakal.com m.esakal.com mobile.esakal.com rss.esakal.
 esamaad.com: esamaad.com www.esamaad.com
 escalontimes.com: escalontimes.com www.escalontimes.com
 escondidosource.com: escondidosource.com www.escondidosource.com
+escreporter.com: escreporter.com www.escreporter.com
 esdiario.com: esdiario.com www.esdiario.com
 esp.md: esp.md www.esp.md
 espacemanager.com: espacemanager.com www.espacemanager.com
@@ -4281,6 +4274,7 @@ felixonline.co.uk: felixonline.co.uk www.felixonline.co.uk
 femernbusiness.com: femernbusiness.com www.femernbusiness.com
 femina.ch: femina.ch www.femina.ch
 femina.fr: femina.fr www.femina.fr
+feminetas.com: feminetas.com www.feminetas.com
 femmes-medecins.com: femmes-medecins.com www.femmes-medecins.com
 fena.ba: fena.ba www.fena.ba
 fenceviewer.com: fenceviewer.com www.fenceviewer.com
@@ -4385,7 +4379,6 @@ flyergroup.com: flyergroup.com www.flyergroup.com
 flyernews.com: flyernews.com www.flyernews.com
 fnlondon.com: fnlondon.com www.fnlondon.com
 fnn.jp: fnn.jp www.fnn.jp
-fnnews.com: fnnews.com www.fnnews.com
 fnp.de: fnp.de m.fnp.de mobile.fnp.de www.fnp.de
 focus.de: amp.focus.de focus.de m.focus.de rss.focus.de www.focus.de
 focus.ua: focus.ua www.focus.ua
@@ -4755,6 +4748,7 @@ gds.it: gds.it www.gds.it
 gds.ro: gds.ro www.gds.ro
 gea.de: gea.de www.gea.de
 gedar.eus: gedar.eus www.gedar.eus
+geek-otaku.com: geek-otaku.com www.geek-otaku.com
 geelongadvertiser.com.au: geelongadvertiser.com.au www.geelongadvertiser.com.au
 geelongindy.com.au: geelongindy.com.au www.geelongindy.com.au
 geenstijl.nl: geenstijl.nl www.geenstijl.nl
@@ -5143,7 +5137,7 @@ harigeet.com: harigeet.com www.harigeet.com
 harjuelu.ee: harjuelu.ee www.harjuelu.ee
 harlandaily.com: harlandaily.com www.harlandaily.com
 harlanenterprise.net: harlanenterprise.net www.harlanenterprise.net
-harlemweekly.com: www.harlemweekly.com
+harlemweekly.com: harlemweekly.com www.harlemweekly.com
 harpers.org: harpers.org www.harpers.org
 harrisondaily.com: harrisondaily.com www.harrisondaily.com
 harrogateadvertiser.co.uk: harrogateadvertiser.co.uk www.harrogateadvertiser.co.uk
@@ -5290,6 +5284,7 @@ hidrocalidodigital.com: hidrocalidodigital.com www.hidrocalidodigital.com
 highcountrypress.com: highcountrypress.com www.highcountrypress.com
 highgroundnews.com: highgroundnews.com www.highgroundnews.com
 highlandernews.com: highlandernews.com www.highlandernews.com
+highlandscurrent.org: highlandscurrent.org www.highlandscurrent.org
 highlandstoday.com: highlandstoday.com www.highlandstoday.com
 highlinetimes.com: highlinetimes.com www.highlinetimes.com
 highstreetmail.com: highstreetmail.com www.highstreetmail.com
@@ -5319,6 +5314,7 @@ hindustantimes.com: hindustantimes.com m.hindustantimes.com www.hindustantimes.c
 hindustanurdutimes.com: hindustanurdutimes.com www.hindustanurdutimes.com
 hindutamil.in: hindutamil.in www.hindutamil.in
 hintonparklander.com: hintonparklander.com www.hintonparklander.com
+hiphop.ninja: hiphop.ninja www.hiphop.ninja
 hirado.hu: hirado.hu www.hirado.hu
 hirklikk.hu: hirklikk.hu www.hirklikk.hu
 hirstart.hu: hirstart.hu m.hirstart.hu www.hirstart.hu
@@ -5667,7 +5663,7 @@ indianews.in: indianews.in www.indianews.in
 indianewsgrid.com: indianewsgrid.com www.indianewsgrid.com
 indianewsjournal.com: indianewsjournal.com www.indianewsjournal.com
 indianexpress.com: indianexpress.com m.indianexpress.com www.indianexpress.com
-indianhorizon.org: 
+indianhorizon.org: indianhorizon.org www.indianhorizon.org
 indianola-ia.com: indianola-ia.com www.indianola-ia.com
 indiatoday.in: indiatoday.in m.indiatoday.in mobile.indiatoday.in www.indiatoday.in
 indiatv.in: indiatv.in www.indiatv.in
@@ -5796,6 +5792,7 @@ integrimi.com: integrimi.com www.integrimi.com
 intelligenceonline.com: intelligenceonline.com www.intelligenceonline.com
 intelligenceonline.fr: intelligenceonline.fr www.intelligenceonline.fr
 intellinews.com: intellinews.com www.intellinews.com
+interbellumnews.com: interbellumnews.com www.interbellumnews.com
 intercept.com.br: intercept.com.br www.intercept.com.br
 interest.co.nz: interest.co.nz www.interest.co.nz
 interfax.com: interfax.com www.interfax.com
@@ -5989,14 +5986,13 @@ jakartaglobe.id: jakartaglobe.id www.jakartaglobe.id
 jakartashimbun.com: jakartashimbun.com www.jakartashimbun.com
 jam-news.net: jam-news.net www.jam-news.net
 jamaica-gleaner.com: jamaica-gleaner.com www.jamaica-gleaner.com
-jamaicaobserver.com: jamaicaobserver.com www.jamaicaobserver.com
 jamanak.com: jamanak.com www.jamanak.com
 jamejamonline.ir: jamejamonline.ir www.jamejamonline.ir
 jamestownnews.com: jamestownnews.com www.jamestownnews.com
 jamestownpress.com: jamestownpress.com www.jamestownpress.com
 jamestownsun.com: jamestownsun.com www.jamestownsun.com
 jamsanseutu.fi: jamsanseutu.fi www.jamsanseutu.fi
-jamuna.tv: jamuna.tv www.jamuna.tv
+jamuna.tv: en.jamuna.tv jamuna.tv www.jamuna.tv
 janabadi.in: janabadi.in www.janabadi.in
 janamsakshi.org: janamsakshi.org
 janar.ucoz.ru: janar.ucoz.ru www.janar.ucoz.ru
@@ -6082,7 +6078,7 @@ jiemian.com: en.jiemian.com jiemian.com m.jiemian.com www.jiemian.com
 jiji.co.jp: jiji.co.jp www.jiji.co.jp
 jiji.com: jen.jiji.com jiji.com m.jiji.com sp.m.jiji.com www.jiji.com
 jimmatimes.com: jimmatimes.com
-jinhaagency.com: jinhaagency.com
+jinhaagency.com: jinhaagency.com www.jinhaagency.com
 jinrieluosi.cn: jinrieluosi.cn www.jinrieluosi.cn
 jiskra-benesov.cz: jiskra-benesov.cz www.jiskra-benesov.cz
 jjan.kr: jjan.kr www.jjan.kr
@@ -6129,7 +6125,7 @@ jornalgrandebahia.com.br: jornalgrandebahia.com.br www.jornalgrandebahia.com.br
 jornalmapa.pt: jornalmapa.pt www.jornalmapa.pt
 jornalmeio.com: jornalmeio.com www.jornalmeio.com
 jornalnd.com.br: jornalnd.com.br www.jornalnd.com.br
-jornalnoticias.co.mz: www.jornalnoticias.co.mz
+jornalnoticias.co.mz: jornalnoticias.co.mz www.jornalnoticias.co.mz
 jornalopcao.com.br: jornalopcao.com.br www.jornalopcao.com.br
 jornalsemanario.com.br: jornalsemanario.com.br www.jornalsemanario.com.br
 jornalvisao.com: jornalvisao.com www.jornalvisao.com
@@ -6143,6 +6139,7 @@ journal-online.co.uk: journal-online.co.uk www.journal-online.co.uk
 journal-spectator.com: journal-spectator.com www.journal-spectator.com
 journal.com.ph: journal.com.ph www.journal.com.ph
 journal.obcon.org: journal.obcon.org
+journal.re: journal.re www.journal.re
 journalauto.com: journalauto.com www.journalauto.com
 journaldemontreal.com: journaldemontreal.com m.journaldemontreal.com www.journaldemontreal.com
 journaldemorges.ch: journaldemorges.ch www.journaldemorges.ch
@@ -6211,6 +6208,7 @@ juvenile-pre-post.com: juvenile-pre-post.com www.juvenile-pre-post.com
 juventudrebelde.cu: juventudrebelde.cu www.juventudrebelde.cu
 juznevesti.com: juznevesti.com www.juznevesti.com
 jv.dk: jv.dk www.jv.dk
+jwb.com.cn: jwb.com.cn www.jwb.com.cn
 jweekly.com: jweekly.com www.jweekly.com
 jwview.com: www.jwview.com
 jyb.cn: jyb.cn www.jyb.cn
@@ -6246,7 +6244,7 @@ kaleo.org: kaleo.org www.kaleo.org
 kalerkantho.com: kalerkantho.com www.kalerkantho.com
 kaleva.fi: kaleva.fi www.kaleva.fi
 kalimantanpost.com: kalimantanpost.com www.kalimantanpost.com
-kaliningrad.ru: kaliningrad.ru news.kaliningrad.ru rss.kaliningrad.ru www.kaliningrad.ru
+kaliningrad.ru: 
 kaliningradka-korolyov.ru: kaliningradka-korolyov.ru www.kaliningradka-korolyov.ru
 kallxo.com: kallxo.com www.kallxo.com
 kaltengpos.info: kaltengpos.info www.kaltengpos.info
@@ -6274,9 +6272,10 @@ kansanaani.net: kansanaani.net www.kansanaani.net
 kansanuutiset.fi: kansanuutiset.fi www.kansanuutiset.fi
 kansas.com: kansas.com www.kansas.com
 kansascity.com: amp.kansascity.com kansascity.com www.kansascity.com
+kansascitydefender.com: kansascitydefender.com www.kansascitydefender.com
 kansasreflector.com: kansasreflector.com www.kansasreflector.com
 kanzori.ru: kanzori.ru www.kanzori.ru
-kapital.kz: kapital.kz m.kapital.kz www.kapital.kz
+kapital.kz: kapital.kz www.kapital.kz
 kapitalis.com: kapitalis.com www.kapitalis.com
 kapu.biz: kapu.biz www.kapu.biz
 karadenizbayrak.com: karadenizbayrak.com www.karadenizbayrak.com
@@ -6370,6 +6369,7 @@ kenyanwallstreet.com: kenyanwallstreet.com www.kenyanwallstreet.com
 kepripedia.com: kepripedia.com www.kepripedia.com
 keralakaumudi.com: keralakaumudi.com www.keralakaumudi.com
 keranews.org: keranews.org www.keranews.org
+keraniganjeralo.com: keraniganjeralo.com www.keraniganjeralo.com
 kerkyraikiapopsi.gr: kerkyraikiapopsi.gr www.kerkyraikiapopsi.gr
 kernvalleysun.com: kernvalleysun.com www.kernvalleysun.com
 kerrfatou.com: kerrfatou.com www.kerrfatou.com
@@ -6779,7 +6779,6 @@ lafayettestudentnews.com: lafayettestudentnews.com www.lafayettestudentnews.com
 lafm.com.co: amp.lafm.com.co lafm.com.co www.lafm.com.co
 lafranceagricole.fr: lafranceagricole.fr www.lafranceagricole.fr
 lafuriaumana.it: lafuriaumana.it www.lafuriaumana.it
-lagaceta.com.ar: lagaceta.com.ar www.lagaceta.com.ar
 lagaceta.es: lagaceta.es www.lagaceta.es
 lagaceta.hn: lagaceta.hn www.lagaceta.hn
 lagacetadesalamanca.es: lagacetadesalamanca.es www.lagacetadesalamanca.es
@@ -6833,7 +6832,6 @@ lalozerenouvelle.com: lalozerenouvelle.com www.lalozerenouvelle.com
 lalsace.fr: lalsace.fr www.lalsace.fr
 lalternative.info: lalternative.info www.lalternative.info
 lalupa.pe: lalupa.pe www.lalupa.pe
-lamanana.com.ve: lamanana.com.ve www.lamanana.com.ve
 lamanyana.cat: lamanyana.cat www.lamanyana.cat
 lamarea.com: lamarea.com m.lamarea.com www.lamarea.com
 lamarledger.com: lamarledger.com www.lamarledger.com
@@ -6846,7 +6844,7 @@ lanacion.com.py: lanacion.com.py www.lanacion.com.py
 lanacionperu.com: lanacionperu.com www.lanacionperu.com
 lanacionweb.com: lanacionweb.com www.lanacionweb.com
 lanation.bj: lanation.bj www.lanation.bj
-lanation.dj: www.lanation.dj
+lanation.dj: lanation.dj www.lanation.dj
 lanazione.it: lanazione.it m.lanazione.it mobile.lanazione.it www.lanazione.it
 lancashiretelegraph.co.uk: lancashiretelegraph.co.uk www.lancashiretelegraph.co.uk
 lancasterfarming.com: lancasterfarming.com www.lancasterfarming.com
@@ -7116,6 +7114,7 @@ ledevoir.com: ledevoir.com m.ledevoir.com www.ledevoir.com
 ledger-dispatch.com: ledger-dispatch.com www.ledger-dispatch.com
 ledger-enquirer.com: ledger-enquirer.com www.ledger-enquirer.com
 ledger.news: ledger.news www.ledger.news
+ledgerlcj.com: ledgerlcj.com www.ledgerlcj.com
 ledgertranscript.com: ledgertranscript.com www.ledgertranscript.com
 ledjely.com: ledjely.com www.ledjely.com
 ledroit.com: ledroit.com www.ledroit.com
@@ -7180,6 +7179,7 @@ lemondeinformatique.fr: lemondeinformatique.fr www.lemondeinformatique.fr
 lemoniteur.fr: lemoniteur.fr www.lemoniteur.fr
 lenational.org: lenational.org www.lenational.org
 lenconnect.com: lenconnect.com www.lenconnect.com
+lendjampost.com: lendjampost.com www.lendjampost.com
 lenews.ch: lenews.ch www.lenews.ch
 lenordvaudois.ch: lenordvaudois.ch www.lenordvaudois.ch
 lenouveaureveil.com: lenouveaureveil.com www.lenouveaureveil.com
@@ -7519,7 +7519,7 @@ lucesdelsiglo.com: lucesdelsiglo.com www.lucesdelsiglo.com
 lucianne.com: lucianne.com www.lucianne.com
 ludingtondailynews.com: ludingtondailynews.com www.ludingtondailynews.com
 ludwigshafen24.de: ludwigshafen24.de www.ludwigshafen24.de
-ludzaszeme.lv: ludzaszeme.lv
+ludzaszeme.lv: ludzaszeme.lv www.ludzaszeme.lv
 lufkindailynews.com: lufkindailynews.com www.lufkindailynews.com
 lug-info.com: lug-info.com www.lug-info.com
 luhze.de: luhze.de www.luhze.de
@@ -7739,7 +7739,6 @@ mathrubhumi.com: mathrubhumi.com www.mathrubhumi.com
 matichon.co.th: matichon.co.th www.matichon.co.th
 matinlibre.com: matinlibre.com www.matinlibre.com
 matlockmercury.co.uk: matlockmercury.co.uk www.matlockmercury.co.uk
-mattinopadova.gelocal.it: mattinopadova.gelocal.it
 maturetimes.co.uk: maturetimes.co.uk www.maturetimes.co.uk
 mauinews.com: mauinews.com www.mauinews.com
 mauinow.com: mauinow.com www.mauinow.com
@@ -8320,6 +8319,7 @@ n1info.si: n1info.si www.n1info.si
 na.se: na.se www.na.se
 nab.no: nab.no www.nab.no
 nababartaprasanga.com: nababartaprasanga.com www.nababartaprasanga.com
+nabludatel.ru: nabludatel.ru www.nabludatel.ru
 nachdenkseiten.de: nachdenkseiten.de www.nachdenkseiten.de
 nachrichten.at: amp.nachrichten.at nachrichten.at www.nachrichten.at
 naciodigital.cat: naciodigital.cat www.naciodigital.cat
@@ -8513,6 +8513,7 @@ netnews.com.mt: netnews.com.mt www.netnews.com.mt
 netpress.com.mk: en.netpress.com.mk netpress.com.mk www.netpress.com.mk
 netra.news: netra.news
 nettavisen.no: m.nettavisen.no nettavisen.no www.nettavisen.no
+netvindia.com: netvindia.com www.netvindia.com
 netwerk24.com: netwerk24.com www.netwerk24.com
 netzeitung.de: netzeitung.de www.netzeitung.de
 netzpolitik.org: netzpolitik.org www.netzpolitik.org
@@ -8581,6 +8582,7 @@ news-gazette.com: news-gazette.com www.news-gazette.com
 news-graphic.com: news-graphic.com www.news-graphic.com
 news-herald.com: news-herald.com www.news-herald.com
 news-herald.net: news-herald.net www.news-herald.net
+news-israel.net: news-israel.net www.news-israel.net
 news-journal.com: news-journal.com www.news-journal.com
 news-journalonline.com: news-journalonline.com www.news-journalonline.com
 news-leader.com: news-leader.com www.news-leader.com
@@ -8596,7 +8598,7 @@ news.at: news.at www.news.at
 news.baidu.com: m.news.baidu.com news.baidu.com
 news.bbc.co.uk: news.bbc.co.uk
 news.bg: m.news.bg news.bg www.news.bg
-news.biglobe.ne.jp: news.biglobe.ne.jp
+news.biglobe.ne.jp: 
 news.cctv.com: m.news.cctv.com news.cctv.com
 news.china.com: news.china.com
 news.cn: arabic.news.cn english.news.cn french.news.cn m.news.cn mobile.news.cn news.cn rss.news.cn russian.news.cn spanish.news.cn www.french.news.cn www.news.cn www.spanish.news.cn
@@ -8804,6 +8806,7 @@ newswirengr.com: newswirengr.com www.newswirengr.com
 newswiretoday.com: newswiretoday.com www.newswiretoday.com
 newsworthy.se: newsworthy.se www.newsworthy.se
 newsx.com: newsx.com www.newsx.com
+newsy.in: newsy.in www.newsy.in
 newtalk.tw: newtalk.tw www.newtalk.tw
 newtelegraphonline.com: newtelegraphonline.com www.newtelegraphonline.com
 newtimes.co.rw: newtimes.co.rw www.newtimes.co.rw
@@ -9085,7 +9088,6 @@ nownews.com: nownews.com www.nownews.com
 nowosci.com.pl: nowosci.com.pl www.nowosci.com.pl
 nowthisnews.com: nowthisnews.com www.nowthisnews.com
 nowycasnik.de: nowycasnik.de www.nowycasnik.de
-noz.de: noz.de www.noz.de
 np.no: np.no www.np.no
 npasyria.com: npasyria.com www.npasyria.com
 npk.no: npk.no www.npk.no
@@ -9324,7 +9326,6 @@ olympiobima.gr: olympiobima.gr www.olympiobima.gr
 olyrix.com: olyrix.com www.olyrix.com
 om-saratov.ru: om-saratov.ru www.om-saratov.ru
 omadaalithias.gr: omadaalithias.gr www.omadaalithias.gr
-omaha.com: omaha.com www.omaha.com
 omakchronicle.com: omakchronicle.com www.omakchronicle.com
 omandaily.om: m.omandaily.om omandaily.om www.omandaily.om
 omanobserver.om: omanobserver.om www.omanobserver.om
@@ -9658,6 +9659,7 @@ peacock-panache.com: peacock-panache.com www.peacock-panache.com
 peak.cz: peak.cz www.peak.cz
 pealinn.ee: pealinn.ee www.pealinn.ee
 pearlsandirritations.com: pearlsandirritations.com www.pearlsandirritations.com
+pecat.co.rs: pecat.co.rs www.pecat.co.rs
 peeblesshirenews.com: peeblesshirenews.com www.peeblesshirenews.com
 peepalsglobal.com: peepalsglobal.com www.peepalsglobal.com
 pegasusnews.com: pegasusnews.com www.pegasusnews.com
@@ -9697,6 +9699,7 @@ periodicocorreo.com.mx: periodicocorreo.com.mx www.periodicocorreo.com.mx
 periodicocubano.com: periodicocubano.com www.periodicocubano.com
 periodicodeibiza.es: periodicodeibiza.es www.periodicodeibiza.es
 periodicoeldespertar.com: periodicoeldespertar.com www.periodicoeldespertar.com
+periodicolahoja.com: periodicolahoja.com www.periodicolahoja.com
 periodicolaperla.com: periodicolaperla.com www.periodicolaperla.com
 periodiconmx.com: periodiconmx.com www.periodiconmx.com
 periodismoinvestigativo.com: periodismoinvestigativo.com www.periodismoinvestigativo.com
@@ -10209,7 +10212,6 @@ quickdfw.com: quickdfw.com www.quickdfw.com
 quint-online.ch: quint-online.ch www.quint-online.ch
 quintanaroohoy.com: quintanaroohoy.com www.quintanaroohoy.com
 quoddytides.com: quoddytides.com www.quoddytides.com
-quotidiani.gelocal.it: quotidiani.gelocal.it
 quotidiano.net: quotidiano.net www.quotidiano.net
 quotidianodelsud.it: quotidianodelsud.it www.quotidianodelsud.it
 quotidianodipuglia.it: quotidianodipuglia.it www.quotidianodipuglia.it
@@ -10298,6 +10300,7 @@ rbnett.no: rbnett.no www.rbnett.no
 rci.fm: rci.fm www.rci.fm
 rcreader.com: rcreader.com www.rcreader.com
 rcwtv.com.br: rcwtv.com.br www.rcwtv.com.br
+rczeitung.com: rczeitung.com www.rczeitung.com
 rd.nl: rd.nl www.rd.nl
 rdrnews.com: rdrnews.com www.rdrnews.com
 reaction.life: reaction.life www.reaction.life
@@ -10534,7 +10537,6 @@ ringblad.no: ringblad.no www.ringblad.no
 ringsaker-blad.no: ringsaker-blad.no www.ringsaker-blad.no
 rio-panorama.ru: rio-panorama.ru www.rio-panorama.ru
 riodoce.mx: riodoce.mx www.riodoce.mx
-rionegro.com.ar: rionegro.com.ar www.rionegro.com.ar
 rionews.com.ua: rionews.com.ua www.rionews.com.ua
 riotimesonline.com: riotimesonline.com www.riotimesonline.com
 ripost.hu: ripost.hu www.ripost.hu
@@ -10572,7 +10574,7 @@ robadadonne.it: robadadonne.it www.robadadonne.it
 robesonian.com: robesonian.com www.robesonian.com
 roccitymag.com: roccitymag.com www.roccitymag.com
 rochdaleobserver.co.uk: rochdaleobserver.co.uk www.rochdaleobserver.co.uk
-rockcreekfreepress.com: www.rockcreekfreepress.com
+rockcreekfreepress.com: rockcreekfreepress.com www.rockcreekfreepress.com
 rockdalecitizen.com: rockdalecitizen.com www.rockdalecitizen.com
 rockdalenews.com: rockdalenews.com www.rockdalenews.com
 rockinghamnow.com: rockinghamnow.com www.rockinghamnow.com
@@ -10583,7 +10585,7 @@ rockwallheraldbanner.com: rockwallheraldbanner.com www.rockwallheraldbanner.com
 rockymounttelegram.com: rockymounttelegram.com www.rockymounttelegram.com
 rodiaki.gr: rodiaki.gr www.rodiaki.gr
 rodniva.by: rodniva.by www.rodniva.by
-rodong.rep.kp: www.rodong.rep.kp
+rodong.rep.kp: rodong.rep.kp www.rodong.rep.kp
 rojavainformationcenter.org: rojavainformationcenter.org www.rojavainformationcenter.org
 rokna.net: rokna.net www.rokna.net
 rokokoposten.dk: rokokoposten.dk www.rokokoposten.dk
@@ -10622,6 +10624,7 @@ rotter.net: rotter.net www.rotter.net
 rowadweb.com: rowadweb.com www.rowadweb.com
 roxboro-courier.com: roxboro-courier.com www.roxboro-courier.com
 royalgazette.com: royalgazette.com www.royalgazette.com
+royanews.com: royanews.com www.royanews.com
 royanews.tv: en.royanews.tv royanews.tv www.royanews.tv
 roysecityheraldbanner.com: roysecityheraldbanner.com www.roysecityheraldbanner.com
 rozana.fm: rozana.fm www.rozana.fm
@@ -10637,6 +10640,7 @@ rrdailyherald.com: rrdailyherald.com www.rrdailyherald.com
 rri.co.id: rri.co.id www.rri.co.id
 rrstar.com: rrstar.com www.rrstar.com
 rsbnetwork.com: rsbnetwork.com www.rsbnetwork.com
+rsedatanews.net: rsedatanews.net www.rsedatanews.net
 rss.com.np: rss.com.np www.rss.com.np
 rt-online.ru: rt-online.ru www.rt-online.ru
 rt.com: rt.com www.rt.com
@@ -10740,6 +10744,7 @@ sacgazette.com: sacgazette.com www.sacgazette.com
 sachsenspiegel.de: sachsenspiegel.de www.sachsenspiegel.de
 sacobserver.com: sacobserver.com www.sacobserver.com
 sacurrent.com: sacurrent.com www.sacurrent.com
+sada.ma: sada.ma www.sada.ma
 saechsische.de: saechsische.de www.saechsische.de
 safa.ps: safa.ps www.safa.ps
 safonovka.ru: safonovka.ru www.safonovka.ru
@@ -10861,6 +10866,7 @@ sardarabad.com.ar: sardarabad.com.ar www.sardarabad.com.ar
 sardegna.notizie.it: sardegna.notizie.it
 saristorynetwork.com: saristorynetwork.com www.saristorynetwork.com
 satakunnankansa.fi: satakunnankansa.fi www.satakunnankansa.fi
+saturdaymorningvoguereview.com: saturdaymorningvoguereview.com www.saturdaymorningvoguereview.com
 saudigazette.com.sa: saudigazette.com.sa www.saudigazette.com.sa
 saugusadvertiser.com: saugusadvertiser.com www.saugusadvertiser.com
 saukprairieeagle.com: saukprairieeagle.com www.saukprairieeagle.com
@@ -11066,6 +11072,7 @@ shrewsburychronicle.com: shrewsburychronicle.com www.shrewsburychronicle.com
 shropshirestar.com: shropshirestar.com www.shropshirestar.com
 shumen.uk: shumen.uk www.shumen.uk
 shumilino.by: shumilino.by www.shumilino.by
+shxwcb.com: shxwcb.com www.shxwcb.com
 shyamalsylhet.com: shyamalsylhet.com www.shyamalsylhet.com
 shyn.ru: shyn.ru www.shyn.ru
 shz.de: amp.shz.de shz.de www.shz.de
@@ -11174,7 +11181,6 @@ slonves.by: slonves.by www.slonves.by
 slovenski-rod.eu: slovenski-rod.eu www.slovenski-rod.eu
 slovenski-rod.javnost.si: slovenski-rod.javnost.si www.slovenski-rod.javnost.si
 slovo.cz: slovo.cz www.slovo.cz
-slovo.kg: slovo.kg www.slovo.kg
 slovoidilo.ua: slovoidilo.ua www.slovoidilo.ua
 slovoprosvity.org: slovoprosvity.org www.slovoprosvity.org
 slowboring.com: slowboring.com www.slowboring.com
@@ -11271,6 +11277,7 @@ sonorannews.com: sonorannews.com
 sonpou.net: sonpou.net www.sonpou.net
 sooeveningnews.com: sooeveningnews.com www.sooeveningnews.com
 sootoday.com: sootoday.com www.sootoday.com
+soprissun.com: soprissun.com www.soprissun.com
 sora24.it: sora24.it www.sora24.it
 sosialnytt.com: sosialnytt.com www.sosialnytt.com
 sosialurin.fo: m.sosialurin.fo mobile.sosialurin.fo sosialurin.fo www.sosialurin.fo
@@ -11959,7 +11966,6 @@ theaccradailymail.com: theaccradailymail.com www.theaccradailymail.com
 theacornonline.com: theacornonline.com www.theacornonline.com
 theadanews.com: theadanews.com www.theadanews.com
 theadvertiser.com: theadvertiser.com www.theadvertiser.com
-theadvocate.com: theadvocate.com www.theadvocate.com
 theadvocate.com.au: theadvocate.com.au www.theadvocate.com.au
 theaegis.com: theaegis.com www.theaegis.com
 theafricanmirror.africa: theafricanmirror.africa www.theafricanmirror.africa
@@ -12860,7 +12866,7 @@ tr.kabar.kg: tr.kabar.kg
 trabajadores.cu: trabajadores.cu www.trabajadores.cu
 tracypress.com: tracypress.com www.tracypress.com
 tracysource.com: tracysource.com www.tracysource.com
-tradingonline.com: tradingonline.com www.tradingonline.com
+tradingonline.com: tradingonline.com
 traerstarclipper.com: traerstarclipper.com www.traerstarclipper.com
 traildailytimes.ca: traildailytimes.ca www.traildailytimes.ca
 traleetoday.ie: traleetoday.ie www.traleetoday.ie
@@ -13059,6 +13065,7 @@ tysol.fr: tysol.fr www.tysol.fr
 tysol.pl: tysol.pl www.tysol.pl
 tysver-bygdeblad.no: tysver-bygdeblad.no www.tysver-bygdeblad.no
 tyt.com: tyt.com www.tyt.com
+tywbw.com: www.tywbw.com
 tyzden.sk: tyzden.sk www.tyzden.sk
 tyzhden.ua: tyzhden.ua www.tyzhden.ua
 tz.de: tz.de www.tz.de
@@ -13254,6 +13261,7 @@ valleycenter.com: valleycenter.com www.valleycenter.com
 valleynewstoday.com: valleynewstoday.com www.valleynewstoday.com
 valleyreporter.com: valleyreporter.com www.valleyreporter.com
 valleyvoice.com.au: valleyvoice.com.au www.valleyvoice.com.au
+vallon.info: vallon.info www.vallon.info
 valor.com.br: valor.com.br www.valor.com.br
 valor.globo.com: valor.globo.com www.valor.globo.com
 valoraanalitik.com: valoraanalitik.com www.valoraanalitik.com
@@ -13373,6 +13381,7 @@ vg.no: vg.no www.vg.no
 vgorode.ua: vgorode.ua www.vgorode.ua
 vgoroden.ru: vgoroden.ru www.vgoroden.ru
 vgr.by: vgr.by www.vgr.by
+via.news: via.news www.via.news
 viaempresa.cat: viaempresa.cat www.viaempresa.cat
 viborg-folkeblad.dk: viborg-folkeblad.dk www.viborg-folkeblad.dk
 vice.com: vice.com www.vice.com
@@ -13397,7 +13406,7 @@ viikkosavo.fi: viikkosavo.fi www.viikkosavo.fi
 viiskunta.fi: viiskunta.fi www.viiskunta.fi
 viitasaarenseutu.fi: viitasaarenseutu.fi www.viitasaarenseutu.fi
 vijayavani.net: vijayavani.net www.vijayavani.net
-vijaykarnataka.com: m.vijaykarnataka.com vijaykarnataka.com www.vijaykarnataka.com
+vijaykarnataka.com: m.vijaykarnataka.com vijaykarnataka.com
 vijesti.hrt.hr: vijesti.hrt.hr
 vijesti.me: en.vijesti.me m.vijesti.me uk.vijesti.me vijesti.me www.vijesti.me
 vijesti.rtl.hr: vijesti.rtl.hr www.vijesti.rtl.hr
@@ -13691,6 +13700,7 @@ webnoviny.sk: m.webnoviny.sk webnoviny.sk www.webnoviny.sk
 websterkirkwoodtimes.com: websterkirkwoodtimes.com www.websterkirkwoodtimes.com
 webstory.news: webstory.news
 websu.info: websu.info www.websu.info
+webtv-iles.com: webtv-iles.com www.webtv-iles.com
 webun.jp: webun.jp www.webun.jp
 wedel-schulauer-tageblatt.de: wedel-schulauer-tageblatt.de www.wedel-schulauer-tageblatt.de
 wedge.ismedia.jp: wedge.ismedia.jp www.wedge.ismedia.jp

@@ -4,8 +4,8 @@
 ! Homepage: https://github.com/ruairidhflint/news-blocklist
 ! License: MIT (https://github.com/ruairidhflint/news-blocklist/blob/main/LICENSE)
 ! Syntax: Adblock Plus / uBlock Origin / AdGuard (||domain^)
-! Entries: 6,656
-! Last modified: 2026-11-23 12:44 UTC
+! Entries: 6,641
+! Last modified: 2026-11-30 15:47 UTC
 ! Expires: 1 day
 !
 ||021.rs^
@@ -127,12 +127,12 @@
 ||aajtak.in^
 ||aamajnews24.com^
 ||aamulehti.fi^
-||aamuposti.fi^
 ||aap.com.au^
 ||aargauerzeitung.ch^
 ||aawsat.com^
 ||abante.com.ph^
 ||abbtakk.tv^
+||abbynews.com^
 ||abc.com.py^
 ||abc.es^
 ||abc10.com^
@@ -172,6 +172,7 @@
 ||acento.com.do^
 ||acheconcursos.com.br^
 ||achgut.com^
+||acn.cu^
 ||acritica.com^
 ||actionnews5.com^
 ||actionnewsjax.com^
@@ -362,6 +363,7 @@
 ||alwakeelnews.com^
 ||alwasat.ly^
 ||alwatan.com.sa^
+||alwatannews.net^
 ||alwatanvoice.com^
 ||alweeam.com.sa^
 ||alyaoum24.com^
@@ -376,7 +378,6 @@
 ||ambito.com^
 ||ameliarueda.com^
 ||americaeconomia.com^
-||americanbanker.com^
 ||americanfreepress.net^
 ||americanpress.com^
 ||americanthinker.com^
@@ -432,6 +433,7 @@
 ||app.com.pk^
 ||apple.news^
 ||aps.dz^
+||aps.sn^
 ||aptnnews.ca^
 ||apublica.org^
 ||apuntmedia.es^
@@ -522,7 +524,6 @@
 ||aujourdhui.ma^
 ||aurora-israel.co.il^
 ||ausnews.de^
-||austinchronicle.com^
 ||autonomija.info^
 ||avangard.cap.ru^
 ||avaz.ba^
@@ -648,7 +649,6 @@
 ||berliner-kurier.de^
 ||berliner-zeitung.de^
 ||berlingske.dk^
-||bernama.com^
 ||bernardinai.lt^
 ||bernerzeitung.ch^
 ||bernews.com^
@@ -680,8 +680,6 @@
 ||billypenn.com^
 ||bilyonaryo.com^
 ||biobiochile.cl^
-||birgun.net^
-||birja.com^
 ||birminghammail.co.uk^
 ||birminghamworld.uk^
 ||bismarcktribune.com^
@@ -730,7 +728,6 @@
 ||bm.ge^
 ||bna.bh^
 ||bnd.com^
-||bndestem.nl^
 ||bnews.com.br^
 ||bnews.vn^
 ||bnionline.net^
@@ -806,7 +803,6 @@
 ||bruzz.be^
 ||bssnews.net^
 ||bt.dk^
-||bt.no^
 ||bt.se^
 ||bt2ha9xt3y.search.serialssolutions.com^
 ||bta.bg^
@@ -857,6 +853,7 @@
 ||butlereagle.com^
 ||buzzfeednews.com^
 ||bvoltaire.fr^
+||bvz.at^
 ||bworldonline.com^
 ||bx1.be^
 ||bylinetimes.com^
@@ -901,7 +898,6 @@
 ||canal1.com.co^
 ||canal26.com^
 ||canaln.pe^
-||canarias7.es^
 ||canberratimes.com.au^
 ||cancan.ro^
 ||cand.com.vn^
@@ -1248,7 +1244,6 @@
 ||dailycal.org^
 ||dailycaller.com^
 ||dailycamera.com^
-||dailycampus.com^
 ||dailycommercial.com^
 ||dailydemocrat.com^
 ||dailydispatch.co.za^
@@ -1468,6 +1463,7 @@
 ||diarioepoca.com^
 ||diarioextra.com^
 ||diarioinformacion.com^
+||diariojaen.es^
 ||diariojornada.com.ar^
 ||diariolasamericas.com^
 ||diariolibre.com^
@@ -1478,6 +1474,7 @@
 ||diariosur.es^
 ||diariouno.com.ar^
 ||diariovasco.com^
+||dicardiology.com^
 ||die-glocke.de^
 ||dieharke.de^
 ||diena.lt^
@@ -1729,7 +1726,6 @@
 ||elheraldo.co^
 ||elheraldo.hn^
 ||elidealgallego.com^
-||elimparcial.com^
 ||elimpulso.com^
 ||elindependiente.com^
 ||elintransigente.com^
@@ -1737,7 +1733,6 @@
 ||elkodaily.com^
 ||elliberal.com.ar^
 ||ellinikahoaxes.gr^
-||ellitoral.com^
 ||elmanana.com.mx^
 ||elmercurio.com^
 ||elmira.es^
@@ -1754,7 +1749,6 @@
 ||elnashra.com^
 ||elnorte.com^
 ||elnorte.ec^
-||elnortedecastilla.es^
 ||elnuevodia.com^
 ||elnuevodiario.com.do^
 ||elnuevoherald.com^
@@ -1768,7 +1762,6 @@
 ||elpasotimes.com^
 ||elperiodico.cat^
 ||elperiodico.com^
-||elperiodicodearagon.com^
 ||elperiodicoextremadura.com^
 ||elperiodicomediterraneo.com^
 ||elpilon.com.co^
@@ -1816,7 +1809,6 @@
 ||enabbaladi.net^
 ||enanyang.my^
 ||enca.com^
-||energybulletin.net^
 ||eng.chinamil.com.cn^
 ||eng.lsm.lv^
 ||enidnews.com^
@@ -1903,6 +1895,7 @@
 ||ewnews.com^
 ||ex-ante.cl^
 ||exame.com^
+||examiner-enterprise.com^
 ||examiner.com.au^
 ||examinerlive.co.uk^
 ||excelsior.com.mx^
@@ -2003,6 +1996,7 @@
 ||firstcoastnews.com^
 ||firstpost.com^
 ||fivethirtyeight.com^
+||fjrb.fjdaily.com^
 ||flagman.bg^
 ||flatheadbeacon.com^
 ||flipboard.com^
@@ -2012,7 +2006,6 @@
 ||floridaweekly.com^
 ||fnlondon.com^
 ||fnn.jp^
-||fnnews.com^
 ||fnp.de^
 ||focus.de^
 ||focus.ua^
@@ -2025,7 +2018,6 @@
 ||folhabv.com.br^
 ||folhape.com.br^
 ||folhavitoria.com.br^
-||folketidende.dk^
 ||fontanka.ru^
 ||forbes.com^
 ||forbes.com.br^
@@ -2180,7 +2172,6 @@
 ||gazzettadimodena.it^
 ||gazzettadiparma.it^
 ||gazzettadireggio.it^
-||gazzettino.it^
 ||gbcghanaonline.com^
 ||gbhnews.org^
 ||gbnews.com^
@@ -2402,6 +2393,7 @@
 ||heraldodemexico.com.mx^
 ||heraldodiariodesoria.es^
 ||heraldonline.com^
+||heraldpalladium.com^
 ||heraldscotland.com^
 ||heraldseries.co.uk^
 ||heraldsun.com^
@@ -2543,7 +2535,6 @@
 ||ika.hkm.hr^
 ||ikon.mn^
 ||ilcentro.it^
-||ilcittadinomb.it^
 ||ilfattoquotidiano.it^
 ||ilfoglio.it^
 ||ilfordrecorder.co.uk^
@@ -2695,7 +2686,6 @@
 ||investor.bg^
 ||investor.id^
 ||investors.com^
-||investortrust.id^
 ||inyheter.no^
 ||iol.co.za^
 ||iomtoday.co.im^
@@ -2742,6 +2732,7 @@
 ||israelnationalnews.com^
 ||israeltoday.co.il^
 ||isranews.org^
+||istemersin.com^
 ||isthmus.com^
 ||istinomer.rs^
 ||istinomjer.ba^
@@ -2774,7 +2765,6 @@
 ||jakartaglobe.id^
 ||jam-news.net^
 ||jamaica-gleaner.com^
-||jamaicaobserver.com^
 ||jamejamonline.ir^
 ||jamestownsun.com^
 ||jamuna.tv^
@@ -2839,7 +2829,6 @@
 ||jornaleconomico.sapo.pt^
 ||jornalopcao.com.br^
 ||jota.info^
-||journal-advocate.com^
 ||journal-news.com^
 ||journal-news.net^
 ||journal.com.ph^
@@ -2914,7 +2903,6 @@
 ||kare11.com^
 ||karjalainen.fi^
 ||kark.com^
-||kashmirobserver.net^
 ||katadata.co.id^
 ||kathimerini.com.cy^
 ||kathimerini.gr^
@@ -3007,6 +2995,7 @@
 ||kn-online.de^
 ||knack.be^
 ||knews.kg^
+||knewz.com^
 ||knnews.co.kr^
 ||knoxnews.com^
 ||knr.gl^
@@ -3140,7 +3129,6 @@
 ||laestrella.com.pa^
 ||lafm.com.co^
 ||lafranceagricole.fr^
-||lagaceta.com.ar^
 ||lagacetadesalamanca.es^
 ||lagazettedescommunes.com^
 ||lagazettedevilledieu.free.fr^
@@ -3168,6 +3156,7 @@
 ||lanazione.it^
 ||lancashiretelegraph.co.uk^
 ||lancasterfarming.com^
+||lancasterguardian.co.uk^
 ||lancasteronline.com^
 ||lancs.live^
 ||landeszeitung.de^
@@ -3176,7 +3165,6 @@
 ||lanouvelletribune.info^
 ||lansi-savo.fi^
 ||lansingstatejournal.com^
-||lansivayla.fi^
 ||lantidiplomatico.it^
 ||lanueva.com^
 ||lanuevacronica.com^
@@ -3185,6 +3173,7 @@
 ||laodong.vn^
 ||laopinion.com^
 ||laopinion.com.co^
+||laopinionaustral.com.ar^
 ||laopinioncoruna.es^
 ||laopiniondemalaga.es^
 ||laopiniondemurcia.es^
@@ -3372,6 +3361,7 @@
 ||libyaherald.com^
 ||libyaobserver.ly^
 ||lider.media^
+||liderendeportes.com^
 ||lidermedia.hr^
 ||lidovky.cz^
 ||life.ru^
@@ -3438,7 +3428,6 @@
 ||lrytas.lt^
 ||lsa-conso.fr^
 ||lsm.kz^
-||lt.se^
 ||ltn.com.tw^
 ||lubbockonline.com^
 ||lucianne.com^
@@ -3547,7 +3536,6 @@
 ||maszol.ro^
 ||mathrubhumi.com^
 ||matichon.co.th^
-||mattinopadova.gelocal.it^
 ||mauinews.com^
 ||mauinow.com^
 ||mayonews.ie^
@@ -3592,6 +3580,7 @@
 ||mercopress.com^
 ||mercurynews.com^
 ||merdeka.com^
+||merit-times.com^
 ||merkur.de^
 ||messaggeroveneto.it^
 ||messenger-inquirer.com^
@@ -3730,6 +3719,7 @@
 ||morgenpost.de^
 ||morningbrew.com^
 ||morningjournal.com^
+||morningpost.com.cn^
 ||morningstaronline.co.uk^
 ||moroccoworldnews.com^
 ||morungexpress.com^
@@ -3741,7 +3731,6 @@
 ||mothership.sg^
 ||motolko.help^
 ||mountainx.com^
-||moustique.be^
 ||moya-planeta.ru^
 ||moz.de^
 ||mpbreakingnews.in^
@@ -3767,6 +3756,7 @@
 ||munhwa.com^
 ||mural.com.mx^
 ||musavat.com^
+||muscatdaily.com^
 ||mustaqbalmedia.net^
 ||mustsharenews.com^
 ||mvariety.com^
@@ -3954,6 +3944,7 @@
 ||newkaliningrad.ru^
 ||newmatilda.com^
 ||newmoney.gr^
+||neworleanscitybusiness.com^
 ||newportri.com^
 ||newrepublic.com^
 ||news-eleven.com^
@@ -4254,7 +4245,6 @@
 ||nowiny24.pl^
 ||nownews.com^
 ||nowosci.com.pl^
-||noz.de^
 ||npasyria.com^
 ||nporadio1.nl^
 ||npr.org^
@@ -4265,7 +4255,6 @@
 ||nrz.de^
 ||nsctotal.com.br^
 ||nsd.se^
-||nsk.se^
 ||nsn.fm^
 ||nsnews.com^
 ||nst.com.my^
@@ -4371,7 +4360,6 @@
 ||oleantimesherald.com^
 ||oliberal.com^
 ||olke.az^
-||omaha.com^
 ||omandaily.om^
 ||omanobserver.om^
 ||omegalive.com.cy^
@@ -4384,7 +4372,6 @@
 ||omroepwest.nl^
 ||omroepzeeland.nl^
 ||omropfryslan.nl^
-||omunicipio.com.br^
 ||on.cc^
 ||on.ge^
 ||ondacero.es^
@@ -4450,6 +4437,7 @@
 ||ottawacitizen.com^
 ||ottawasun.com^
 ||ottopagine.it^
+||ottumwacourier.com^
 ||otv.com.lb^
 ||otz.de^
 ||ouest-france.fr^
@@ -4651,7 +4639,6 @@
 ||prabhanews.com^
 ||prabhatkhabar.com^
 ||prachachat.net^
-||prachatai.com^
 ||praguepost.com^
 ||prajasakti.com^
 ||prajavani.net^
@@ -4769,7 +4756,6 @@
 ||qub.ca^
 ||qudsn.co^
 ||que.es^
-||quotidiani.gelocal.it^
 ||quotidiano.net^
 ||quotidianodipuglia.it^
 ||qz.com^
@@ -4924,7 +4910,6 @@
 ||rijnmond.nl^
 ||riknews.com.cy^
 ||ringblad.no^
-||rionegro.com.ar^
 ||riotimesonline.com^
 ||ripost.hu^
 ||risingbd.com^
@@ -5147,6 +5132,7 @@
 ||sharjah24.ae^
 ||sheboyganpress.com^
 ||shelbystar.com^
+||shepherdexpress.com^
 ||shieldsgazette.com^
 ||shikoku-np.co.jp^
 ||shimotsuke.co.jp^
@@ -5230,7 +5216,6 @@
 ||sol.sapo.pt^
 ||solinger-tageblatt.de^
 ||solopos.com^
-||solothurnerzeitung.ch^
 ||somaliguardian.com^
 ||somalilandstandard.com^
 ||somersetcountygazette.co.uk^
@@ -5401,6 +5386,7 @@
 ||super.ru^
 ||suprabhaatham.com^
 ||surreylive.news^
+||suryaa.com^
 ||suspilne.media^
 ||sussexexpress.co.uk^
 ||sussexlive.co.uk^
@@ -5569,7 +5555,6 @@
 ||the74million.org^
 ||the961.com^
 ||theadvertiser.com^
-||theadvocate.com^
 ||theadvocate.com.au^
 ||theafricareport.com^
 ||theage.com.au^
@@ -5615,7 +5600,6 @@
 ||theclinic.cl^
 ||thecoastnews.com^
 ||thecollegefix.com^
-||thecomet.net^
 ||theconversation.com^
 ||thecourier.co.uk^
 ||thecourier.com.au^
@@ -5647,7 +5631,6 @@
 ||theedgemalaysia.com^
 ||theedgemarkets.com^
 ||theedgesingapore.com^
-||theedinburghreporter.co.uk^
 ||theelephant.info^
 ||theepochtimes.com^
 ||thefederal.com^
@@ -5689,6 +5672,7 @@
 ||theintelligencer.com^
 ||theintelligencer.net^
 ||theintercept.com^
+||theitem.com^
 ||thejakartapost.com^
 ||thejc.com^
 ||thejournal.ie^
@@ -5787,7 +5771,6 @@
 ||theshiftnews.com^
 ||theshillongtimes.com^
 ||thesierraleonetelegraph.com^
-||theskanner.com^
 ||theskimm.com^
 ||thesouthafrican.com^
 ||thesouthern.com^
@@ -5916,6 +5899,7 @@
 ||tnc.news^
 ||tnh1.com.br^
 ||tnnthailand.com^
+||tnonline.com^
 ||today.it^
 ||today.line.me^
 ||todayonline.com^
@@ -6232,6 +6216,7 @@
 ||volksverpetzer.de^
 ||volyn.com.ua^
 ||voria.gr^
+||vorwaerts.de^
 ||vosgesmatin.fr^
 ||vostokmedia.com^
 ||vostv.com.ni^
@@ -6282,6 +6267,7 @@
 ||washingtontimes.com^
 ||washtimes.com^
 ||waspada.id^
+||wataugademocrat.com^
 ||watchdoguganda.com^
 ||wate.com^
 ||waterkant.net^
@@ -6573,7 +6559,6 @@
 ||yenialanya.com^
 ||yeniasir.com.tr^
 ||yeniavaz.com^
-||yenicaggazetesi.com.tr^
 ||yeniduzen.com^
 ||yenisafak.com^
 ||yeongnam.com^
