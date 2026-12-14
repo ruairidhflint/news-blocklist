@@ -4,8 +4,8 @@
 ! Homepage: https://github.com/ruairidhflint/news-blocklist
 ! License: MIT (https://github.com/ruairidhflint/news-blocklist/blob/main/LICENSE)
 ! Syntax: Adblock Plus / uBlock Origin / AdGuard (||domain^)
-! Entries: 6,635
-! Last modified: 2026-12-07 15:52 UTC
+! Entries: 6,661
+! Last modified: 2026-12-14 21:12 UTC
 ! Expires: 1 day
 !
 ||021.rs^
@@ -131,7 +131,6 @@
 ||aawsat.com^
 ||abante.com.ph^
 ||abbtakk.tv^
-||abbynews.com^
 ||abc.com.py^
 ||abc.es^
 ||abc10.com^
@@ -522,14 +521,15 @@
 ||aujourdhui.ma^
 ||aurora-israel.co.il^
 ||ausnews.de^
-||austinchronicle.com^
 ||autonomija.info^
 ||avangard.cap.ru^
 ||avaz.ba^
 ||avesta.tj^
 ||avgi.gr^
 ||aviaport.ru^
+||avisa-hordaland.no^
 ||avisa-st.no^
+||avisenagder.no^
 ||avvenire.it^
 ||awemainta.com^
 ||awokonewspapersl.com^
@@ -818,6 +818,7 @@
 ||bulletin.nu^
 ||bultannews.com^
 ||bunshun.jp^
+||burkina24.com^
 ||burlingtoncountytimes.com^
 ||burlingtonfreepress.com^
 ||burnleyexpress.net^
@@ -857,6 +858,7 @@
 ||bvz.at^
 ||bworldonline.com^
 ||bx1.be^
+||bygdeposten.no^
 ||bylinetimes.com^
 ||byoblu.com^
 ||bz-berlin.de^
@@ -1227,6 +1229,7 @@
 ||cyprus-mail.com^
 ||da.online.pt^
 ||dabangasudan.org^
+||daejonilbo.com^
 ||dagbladet.no^
 ||dagelijksestandaard.nl^
 ||dagens.dk^
@@ -1238,6 +1241,7 @@
 ||daily-sun.com^
 ||dailyamardesh.com^
 ||dailyamerican.com^
+||dailyastorian.com^
 ||dailyausaf.com^
 ||dailybreeze.com^
 ||dailybruin.com^
@@ -1312,6 +1316,7 @@
 ||dainiktribuneonline.com^
 ||dakaractu.com^
 ||dakarmatin.com^
+||dalane-tidende.no^
 ||dallasexpress.com^
 ||dallasnews.com^
 ||dallasobserver.com^
@@ -1350,6 +1355,7 @@
 ||defensenews.com^
 ||defenseone.com^
 ||defimedia.info^
+||dehir.hu^
 ||deia.eus^
 ||deichstube.de^
 ||delawareonline.com^
@@ -1472,7 +1478,6 @@
 ||diariosur.es^
 ||diariouno.com.ar^
 ||diariovasco.com^
-||dicardiology.com^
 ||die-glocke.de^
 ||dieharke.de^
 ||diena.lt^
@@ -1541,7 +1546,6 @@
 ||dp.ru^
 ||dpa.com^
 ||drawmedia.net^
-||driva.no^
 ||dropsitenews.com^
 ||drudgereport.com^
 ||dsnews.ua^
@@ -1647,6 +1651,7 @@
 ||egyptindependent.com^
 ||egypttoday.com^
 ||ehime-np.co.jp^
+||eisamay.com^
 ||eitb.eus^
 ||ejecentral.com.mx^
 ||eju.tv^
@@ -1662,7 +1667,6 @@
 ||ekuriren.se^
 ||el.kz^
 ||el19digital.com^
-||eladelantado.com^
 ||elalteno.com.bo^
 ||elancasti.com.ar^
 ||elaosboa.com^
@@ -1830,6 +1834,7 @@
 ||epocanegocios.globo.com^
 ||epochtimes.com^
 ||epochtimes.de^
+||epochtimes.ru^
 ||epravda.com.ua^
 ||epress.am^
 ||eqtsad.net^
@@ -1895,6 +1900,7 @@
 ||ex-ante.cl^
 ||exame.com^
 ||examiner-enterprise.com^
+||examiner.co.uk^
 ||examiner.com.au^
 ||examinerlive.co.uk^
 ||excelsior.com.mx^
@@ -1990,6 +1996,7 @@
 ||finmarket.ru^
 ||fip.am^
 ||firda.no^
+||firdaposten.no^
 ||firenzetoday.it^
 ||firstalert4.com^
 ||firstcoastnews.com^
@@ -2149,6 +2156,7 @@
 ||gazetalubuska.pl^
 ||gazetametro.ru^
 ||gazetaprawna.pl^
+||gazetatema.net^
 ||gazetaweb.com^
 ||gazetawroclawska.pl^
 ||gazeteduvar.com.tr^
@@ -2199,6 +2207,7 @@
 ||gillettenewsrecord.com^
 ||giornaledibrescia.it^
 ||gisborneherald.co.nz^
+||gjengangeren.no^
 ||gjsentinel.com^
 ||gk.city^
 ||glas-javnosti.rs^
@@ -2345,11 +2354,11 @@
 ||hanoimoi.vn^
 ||haon.hu^
 ||haqqin.az^
-||harakahdaily.net^
 ||harianjogja.com^
 ||haribhoomi.com^
 ||harpers.org^
 ||harrogateadvertiser.co.uk^
+||hartlepoolmail.co.uk^
 ||hartvannederland.nl^
 ||hastingstribune.com^
 ||hattiesburgamerican.com^
@@ -2449,6 +2458,7 @@
 ||horseedmedia.net^
 ||hotair.com^
 ||hotnews.ro^
+||hotsr.com^
 ||houmatoday.com^
 ||housingwire.com^
 ||houstonchronicle.com^
@@ -2499,6 +2509,7 @@
 ||ibj.com^
 ||ibtimes.co.uk^
 ||ibtimes.com^
+||ice.co.il^
 ||icelandreview.com^
 ||ichannela.com^
 ||ici.fr^
@@ -2597,6 +2608,7 @@
 ||indiatv.in^
 ||indiatvnews.com^
 ||indiawest.com^
+||indre.no^
 ||industryweek.com^
 ||indy100.com^
 ||indybay.org^
@@ -2989,7 +3001,6 @@
 ||kn-online.de^
 ||knack.be^
 ||knews.kg^
-||knewz.com^
 ||knnews.co.kr^
 ||knoxnews.com^
 ||knr.gl^
@@ -3051,12 +3062,14 @@
 ||ksat.com^
 ||ksdk.com^
 ||kshb.com^
+||ksilbo.co.kr^
 ||ksl.com^
 ||ksml.fi^
 ||ksta.de^
 ||kstp.com^
 ||ktla.com^
 ||ktnv.com^
+||ktpress.rw^
 ||ktrk.kg^
 ||ktvu.com^
 ||ku.fi^
@@ -3171,6 +3184,7 @@
 ||laopiniondemalaga.es^
 ||laopiniondemurcia.es^
 ||laopiniondezamora.es^
+||laotiantimes.com^
 ||lapagina.com.sv^
 ||lapasserelleplanoise.free.fr^
 ||lapatilla.com^
@@ -3293,6 +3307,7 @@
 ||lejsl.com^
 ||lematin.ch^
 ||lematin.ma^
+||lemauricien.com^
 ||lemediatv.fr^
 ||lemessager.fr^
 ||lemonde.fr^
@@ -3349,7 +3364,6 @@
 ||libertaddigital.com^
 ||libertas.mk^
 ||libertatea.ro^
-||libertytimes.com.tw^
 ||libn.com^
 ||libyaalahrar.net^
 ||libyaherald.com^
@@ -3482,7 +3496,6 @@
 ||makorrishon.co.il^
 ||malagahoy.es^
 ||malawi24.com^
-||malaya.com.ph^
 ||malaymail.com^
 ||malaysiagazette.com^
 ||malaysiakini.com^
@@ -3676,7 +3689,6 @@
 ||mlyn.by^
 ||mmegi.bw^
 ||mmnews.tv^
-||mmsonline.com^
 ||mmtimes.com^
 ||mndaily.com^
 ||mobtada.com^
@@ -3922,7 +3934,6 @@
 ||nevnov.ru^
 ||new.qq.com^
 ||newagebd.net^
-||newarab.com^
 ||newarkadvocate.com^
 ||newburyportnews.com^
 ||newcastleherald.com.au^
@@ -4083,6 +4094,7 @@
 ||newsone.com^
 ||newspicks.com^
 ||newspim.com^
+||newspress.com^
 ||newspressnow.com^
 ||newsreview.com^
 ||newsroom.co.nz^
@@ -4223,6 +4235,7 @@
 ||nova.rs^
 ||nova24tv.si^
 ||novaekonomija.rs^
+||novamakedonija.com.mk^
 ||novaramedia.com^
 ||novatv.mk^
 ||novayagazeta.eu^
@@ -4277,6 +4290,7 @@
 ||nutiminn.is^
 ||nv.ua^
 ||nvdaily.com^
+||nvgazeta.ru^
 ||nvinoticias.com^
 ||nwaonline.com^
 ||nwemail.co.uk^
@@ -4419,6 +4433,7 @@
 ||orlandoweekly.com^
 ||osen.co.kr^
 ||osijek031.com^
+||oskarshamns-nytt.se^
 ||oslobodjenje.ba^
 ||osnmedia.ru^
 ||osservatoreromano.va^
@@ -4522,6 +4537,7 @@
 ||periodismoinvestigativo.com^
 ||periodistadigital.com^
 ||periskopi.com^
+||perthnow.com.au^
 ||peru21.pe^
 ||pescanik.net^
 ||peterboroughtoday.co.uk^
@@ -4549,6 +4565,7 @@
 ||pjmedia.com^
 ||pjstar.com^
 ||planv.com.ec^
+||plataformamedia.com^
 ||playtech.ro^
 ||plazapublica.com.gt^
 ||plo.vn^
@@ -4726,7 +4743,7 @@
 ||punchbowl.news^
 ||punchng.com^
 ||punemirror.com^
-||punjabijagran.com^
+||punjabitribuneonline.com^
 ||punjabkesari.in^
 ||puntlandpost.net^
 ||purdueexponent.org^
@@ -4875,7 +4892,7 @@
 ||reseauinternational.net^
 ||respekt.cz^
 ||respublika.lt^
-||restofworld.org^
+||retten.no^
 ||reuters.com^
 ||reviewjournal.com^
 ||revistafactum.com^
@@ -4902,6 +4919,7 @@
 ||rijnmond.nl^
 ||riknews.com.cy^
 ||ringblad.no^
+||ringsaker-blad.no^
 ||riotimesonline.com^
 ||ripost.hu^
 ||risingbd.com^
@@ -5172,6 +5190,7 @@
 ||slate.fr^
 ||slaynews.com^
 ||slobodenpecat.mk^
+||slobodna-bosna.ba^
 ||slobodnadalmacija.hr^
 ||slobodnaevropa.org^
 ||slovoidilo.ua^
@@ -5179,7 +5198,6 @@
 ||sltrib.com^
 ||sluggerotoole.com^
 ||smaalenene.no^
-||smalanningen.se^
 ||smartnews.com^
 ||smartpress.by^
 ||smdailyjournal.com^
@@ -5308,6 +5326,7 @@
 ||steamboatpilot.com^
 ||stepagency-sy.net^
 ||stern.de^
+||stevenspointjournal.com^
 ||stheadline.com^
 ||stiften.dk^
 ||stimme.de^
@@ -5324,6 +5343,7 @@
 ||stopblablacam.com^
 ||stopfake.org^
 ||storm.mg^
+||stpetecatalyst.com^
 ||straitstimes.com^
 ||strana.news^
 ||strana.today^
@@ -5454,6 +5474,7 @@
 ||taosnews.com^
 ||taskandpurpose.com^
 ||tasnimnews.ir^
+||tasr.sk^
 ||tass.com^
 ||tass.ru^
 ||tatar-inform.ru^
@@ -5540,14 +5561,13 @@
 ||the-daily-record.com^
 ||the-independent.com^
 ||the-japan-news.com^
-||the-miyanichi.co.jp^
+||the-review.com^
 ||the-riotact.com^
 ||the-star.co.ke^
 ||the-sun.com^
 ||the74million.org^
 ||the961.com^
 ||theadvertiser.com^
-||theadvocate.com^
 ||theadvocate.com.au^
 ||theafricareport.com^
 ||theage.com.au^
@@ -5593,6 +5613,7 @@
 ||theclinic.cl^
 ||thecoastnews.com^
 ||thecollegefix.com^
+||thecomet.net^
 ||theconversation.com^
 ||thecourier.co.uk^
 ||thecourier.com.au^
@@ -5624,6 +5645,7 @@
 ||theedgemalaysia.com^
 ||theedgemarkets.com^
 ||theedgesingapore.com^
+||theedinburghreporter.co.uk^
 ||theelephant.info^
 ||theepochtimes.com^
 ||thefederal.com^
@@ -5718,6 +5740,7 @@
 ||thenewregion.com^
 ||thenews-messenger.com^
 ||thenews.com.pk^
+||thenewsenterprise.com^
 ||thenewsherald.com^
 ||thenewslens.com^
 ||thenewsminute.com^
@@ -5945,6 +5968,7 @@
 ||tribune.com.pk^
 ||tribune.net.ph^
 ||tribune242.com^
+||tribunedelyon.fr^
 ||tribuneindia.com^
 ||tribuneonlineng.com^
 ||tribunnews.com^
@@ -6048,7 +6072,6 @@
 ||ukrinform.de^
 ||ukrinform.net^
 ||ukrinform.ru^
-||ukrinform.ua^
 ||ultimahora.com^
 ||ultimahora.es^
 ||ultimasnoticias.com.ve^
@@ -6120,6 +6143,7 @@
 ||varmatin.com^
 ||varna24.bg^
 ||varsity.co.uk^
+||varthabharati.in^
 ||vasabladet.fi^
 ||vasarnap.hu^
 ||vaterland.li^
@@ -6182,7 +6206,6 @@
 ||vistinomer.mk^
 ||viva.co.id^
 ||vk.se^
-||vl.no^
 ||vl.ru^
 ||vlast.kz^
 ||vlt.se^
@@ -6221,9 +6244,11 @@
 ||voxukraine.org^
 ||vozpopuli.com^
 ||vpitv.com^
+||vpk-news.ru^
 ||vreme.com^
 ||vremyan.ru^
 ||vsd.fr^
+||vsquare.org^
 ||vtcnews.vn^
 ||vtdigger.org^
 ||vtv.vn^
@@ -6355,7 +6380,6 @@
 ||wikinews.org^
 ||wikitree.co.kr^
 ||wiltshirelive.co.uk^
-||wiltshiretimes.co.uk^
 ||winchester.wickedlocal.com^
 ||winchesterstar.com^
 ||windsorstar.com^
@@ -6363,9 +6387,11 @@
 ||winknews.com^
 ||winnipegfreepress.com^
 ||winnipegsun.com^
+||winonadailynews.com^
 ||wionews.com^
 ||wirralglobe.co.uk^
 ||wisconsinexaminer.com^
+||wisconsinrapidstribune.com^
 ||wishtv.com^
 ||wisn.com^
 ||wistv.com^

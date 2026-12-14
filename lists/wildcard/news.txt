@@ -3,8 +3,8 @@
 # Homepage: https://github.com/ruairidhflint/news-blocklist
 # License: MIT (https://github.com/ruairidhflint/news-blocklist/blob/main/LICENSE)
 # Syntax: one domain per line; each entry also covers all its subdomains
-# Entries: 14,209
-# Last modified: 2026-12-07 15:52 UTC
+# Entries: 14,246
+# Last modified: 2026-12-14 21:12 UTC
 #
 021.rs
 021east.com
@@ -927,6 +927,7 @@ armenpress.am
 armtimes.com
 armyinform.com.ua
 armytimes.com
+arogyadaily.com
 aroundosceola.com
 aroundprague.cz
 arranbanner.co.uk
@@ -942,6 +943,7 @@ artnetnews.cn
 artpress.com
 artvoice.com
 arunachalfront.info
+arundelpost.com
 arvopaperi.fi
 arynews.tv
 as-salam.ru
@@ -1027,12 +1029,12 @@ atlanticcityweekly.com
 atlantico.fr
 atlantico.net
 atlas-news.com
+atlasgatepublishing.com
 atlatszo.hu
 atmoreadvance.com
 atnnewstv.com
 atokacountytimes.com
 atolltimes.mv
-atonibai.net
 atop.tg
 atr.kz
 attajdid.ma
@@ -1059,11 +1061,11 @@ auroradolima.com
 auschron.com
 ausnews.de
 austagderblad.no
-austinchronicle.com
 austindailyherald.com
 austinmonitor.com
 authorityngr.com
 autonomija.info
+autonoticias.cl
 av-avis.no
 av.pl.ua
 avadhnama.com
@@ -1545,6 +1547,7 @@ bluradio.com
 blv.no
 bm.ge
 bmamag.com
+bmcnews.com.br
 bna.bh
 bnd.com
 bnews.com.br
@@ -1592,6 +1595,7 @@ bondia.com
 bonginoreport.com
 bongshomoy.in
 bonikbarta.com
+bonjour-pantin.fr
 bonnercountydailybee.com
 bonpourlatete.com
 boomlive.in
@@ -1599,6 +1603,7 @@ boon.hu
 boonesource.com
 boonevilledemocrat.com
 boonvilledailynews.com
+boramanews.com
 borba.me
 bordeaux7.com
 borderlandbeat.com
@@ -3535,6 +3540,7 @@ ehouse411.ca
 eikerbladet.no
 eilandennieuws.nl
 einayim.com
+eisamay.com
 eitb.eus
 eitb.tv
 ejecentral.com.mx
@@ -3988,6 +3994,7 @@ esdiario.com
 esp.md
 espacemanager.com
 espanadiario.es
+espanol.news
 esperantistoslovaka.esperanto.sk
 esplugues.digital
 espreso.co.rs
@@ -4623,7 +4630,6 @@ gazeta-rybinsk.ru
 gazeta-shqip.com
 gazeta-yurist.ru
 gazeta.bsu.by
-gazeta.lviv.ua
 gazeta.naftan.by
 gazeta.ru
 gazeta.ua
@@ -4639,6 +4645,7 @@ gazetadopovo.com.br
 gazetadosul.com.br
 gazetaexpress.com
 gazetaingush.ru
+gazetakariera.ru
 gazetakrakowska.pl
 gazetalubuska.pl
 gazetametro.ru
@@ -4649,6 +4656,7 @@ gazetapolska.pl
 gazetaprawna.pl
 gazetaslovo.com
 gazetatelegraf.com
+gazetatema.net
 gazetaukrainska.com
 gazetavatan.ru
 gazetavechorka.ru
@@ -4981,6 +4989,7 @@ guysboroughjournal.ca
 gva.be
 gvm.com.tw
 gvnews.com
+gwcommonwealth.com
 gwhatchet.com
 gwinnettdailypost.com
 gwinnettforum.com
@@ -5426,6 +5435,7 @@ ibj.com
 ibtimes.co.uk
 ibtimes.com
 icana.ir
+ice.co.il
 icelandreview.com
 ichannela.com
 ici.fr
@@ -5489,6 +5499,7 @@ ikon.mn
 ilcentro.it
 ilchi.info
 ilcittadinomb.it
+ilcontroverso.it
 ilcorrieredelgiorno.it
 ilcrotonese.it
 ildenaro.it
@@ -5553,6 +5564,7 @@ imvahonshya.co.rw
 in-cyprus.com
 in-domodedovo.ru
 in-istra.ru
+in-schelkovo.ru
 in.fo
 in.gr
 in4s.net
@@ -5617,6 +5629,7 @@ indypendent.org
 indystar.com
 indyturk.com
 indyweek.com
+inegorievsk.ru
 inews.co.uk
 inews.id
 inews24.com
@@ -5677,6 +5690,7 @@ inkazan.ru
 inkeri.ru
 inkhabar.com
 inkl.com
+inklincity.ru
 inkyfada.com
 inlander.com
 inlotoshino.ru
@@ -5691,6 +5705,7 @@ innherred.no
 innovando.news
 innsalzach24.de
 inosmi.ru
+inpodolsk.ru
 inpushchino.ru
 inqnews.com
 inquilab.com
@@ -5699,6 +5714,7 @@ inquirer.com.ph
 inquirer.net
 inquirer.org.uk
 inquisitr.com
+inruza.ru
 insajder.net
 insajderi.com
 inshortbd.com
@@ -5760,7 +5776,6 @@ inyarwanda.com
 inyheter.no
 inyoregister.com
 inyosource.com
-inzaraisk.ru
 inzhukovskiy.ru
 iol.co.za
 iomtoday.co.im
@@ -6050,6 +6065,7 @@ jornaldosudoeste.com.br
 jornaleconomico.sapo.pt
 jornalet.com
 jornalgrandebahia.com.br
+jornalistaslivres.org
 jornalmapa.pt
 jornalmeio.com
 jornalnd.com.br
@@ -6139,6 +6155,7 @@ jv.dk
 jwb.com.cn
 jweekly.com
 jwview.com
+jxpress.net
 jyb.cn
 jylkkari.fi
 jyllands-posten.dk
@@ -6320,6 +6337,7 @@ kgd.ru
 kgun9.com
 kgw.com
 khaama.com
+khabar24.cv
 khabaragency.net
 khabarfoori.com
 khabarhub.com
@@ -6389,6 +6407,7 @@ kjdaily.com
 kjonline.com
 kjrh.com
 kjzz.org
+kk-bestsellers.com
 kknews.uz
 kkuriren.se
 klankosova.tv
@@ -6847,6 +6866,7 @@ laprovinciacr.it
 laprovinciadicomo.it
 lapsi.al
 lapublicpress.org
+laradiodessansvoix.org
 laraza.com
 larazon.bo
 larazon.es
@@ -7222,6 +7242,7 @@ liberianobserver.com
 liberoquotidiano.it
 liberta.it
 libertaddigital.com
+libertarioiberoamericano.com
 libertas.com.mx
 libertas.mk
 libertas.sm
@@ -7250,6 +7271,7 @@ lierposten.no
 liewo.li
 life.ru
 lifesitenews.com
+lifetalknews.co.kr
 lifetimes.cn
 lifo.gr
 liga.net
@@ -7405,6 +7427,7 @@ losbanosenterprise.com
 losgatosdailynews.com
 lostiempos.com
 lotswife.com.au
+lotusnews.tv
 loudounnow.com
 loudountimes.com
 loughboroughecho.net
@@ -7608,6 +7631,7 @@ mansfieldnewsjournal.com
 mantecabulletin.com
 map.ma
 mapexpress.ma
+mapmytimes.com
 mapnews.ma
 maravipost.com
 marbellawire.com
@@ -7706,6 +7730,7 @@ medcom.id
 medemblikpraat.nl
 medeniyyet.az
 medfordcentralrecord.com
+media-ir.com
 media.naver.com
 media.vegte.org
 media1.hu
@@ -8222,6 +8247,7 @@ mz-mz.net
 mz.de
 mzamin.com
 mzyfz.com
+n-e-n.ru
 n-slovo.com.ua
 n-tv.de
 n.com.do
@@ -8430,7 +8456,6 @@ netnews.com.mt
 netpress.com.mk
 netra.news
 nettavisen.no
-netvindia.com
 netwerk24.com
 netzeitung.de
 netzpolitik.org
@@ -8447,7 +8472,6 @@ new.finalcall.com
 new.qq.com
 new7.com.tw
 newagebd.net
-newarab.com
 newarkadvertiser.co.uk
 newarkadvocate.com
 newarkpostonline.com
@@ -8981,6 +9005,7 @@ novaya.by
 novayagazeta.eu
 novayagazeta.ru
 novazorya.if.ua
+novedadesaca.mx
 novedadescampeche.com.mx
 novgazeta.by
 novi.ba
@@ -9623,6 +9648,7 @@ periskopi.com
 persianepochtimes.com
 persianweekly.co.uk
 persona-media.com
+perthnow.com.au
 perthshireadvertiser.co.uk
 peru21.pe
 perutribune.com
@@ -9633,7 +9659,6 @@ pestisracok.hu
 petaluma360.com
 peterboroughtoday.co.uk
 petitbleu.fr
-petrosolgas.com.br
 peyamner.net
 peykhane.com
 pghcitypaper.com
@@ -9822,6 +9847,7 @@ portalpublicitario.com.br
 portalqgnoticias.com.br
 portclintonnewsherald.com
 portfolio.hu
+portland.com
 portlandmercury.com
 portlandobserver.com
 portnews.com.au
@@ -10378,7 +10404,6 @@ respekt.cz
 respublika-kaz.biz
 respublika.lt
 restoalsud.it
-restofworld.org
 rethnea.gr
 rett24.no
 retten.no
@@ -10391,6 +10416,7 @@ reviewjournal.com
 reviewonline.com
 reviewtimes.com
 revistacloset.cl
+revistaclubpro.com
 revistafactum.com
 revistaforum.com.br
 revistaoeste.com
@@ -10616,6 +10642,7 @@ russian-bazaar.com
 russianexpress.net
 russianlifearchive.org
 russianprovince.ru
+russpain.com
 rustavi2.ge
 rustonleader.com
 rusvesna.su
@@ -10734,7 +10761,6 @@ sanjevani.com
 sanjhikhabar.com
 sanjosesource.com
 sanjosespotlight.com
-sanjoshinbun.online
 sanjuanjournal.com
 sanjuanweeklypr.com
 sankei.com
@@ -10762,13 +10788,13 @@ saojosedoegito.com
 saphirnews.com
 sapulpaherald.com
 sarabangla.net
+sarakhon.com
 saratogian.com
 sarawaktribune.com
 sarayanews.com
 sarbasadharana.com
 sarbc.ru
 sardarabad.com.ar
-saristorynetwork.com
 satakunnankansa.fi
 saudigazette.com.sa
 saugusadvertiser.com
@@ -10802,7 +10828,6 @@ schwaebische.de
 schwarzwaelder-bote.de
 schweizamwochenende.ch
 schwerin-lokal.de
-sciencereport.dk
 scienzainrete.it
 scmp.com
 scnow.com
@@ -10929,7 +10954,6 @@ sgn.org
 sgvibor.ru
 sgvtribune.com
 shaam.org
-shababean.com
 shabaton1.co.il
 shabestan.ir
 shabiba.com
@@ -11073,9 +11097,11 @@ slavicvoice.org
 slawa.tv
 slaynews.com
 sligochampion.ie
+sligopost.com
 sligoweekender.com
 slk.kh.ua
 slobodenpecat.mk
+slobodna-bosna.ba
 slobodnadalmacija.com
 slobodnadalmacija.hr
 slobodnaevropa.mk
@@ -11165,6 +11191,7 @@ somerset-kentucky.com
 somersetcountygazette.co.uk
 somersetlive.co.uk
 somgarrigues.cat
+somosfamosos.com
 somoynews.tv
 sompio.fi
 son.co.za
@@ -11189,6 +11216,7 @@ sosialurin.fo
 sot.com.al
 sota.vision
 sotkamolehti.fi
+sounder.me
 sourcenews.life
 sourcenm.com
 sourceofthespring.com
@@ -11444,6 +11472,7 @@ styga.gr
 suara.com
 suarakarya.id
 suaramerdeka.com
+sub25.ro
 subela.cl
 subjekt.no
 subrayado.com.uy
@@ -11865,7 +11894,6 @@ theaccradailymail.com
 theacornonline.com
 theadanews.com
 theadvertiser.com
-theadvocate.com
 theadvocate.com.au
 theaegis.com
 theafricanmirror.africa
@@ -11942,6 +11970,7 @@ thebuffalocentertribune.com
 thebulwark.com
 thebureau.com.ng
 thebureauinvestigates.com
+theburlingamedailynews.com
 thebusinessonline.com
 thebvnewspaper.com
 thecabin.net
@@ -12147,6 +12176,7 @@ thehindubusinessline.com
 thehitavada.com
 thehj.com
 thehour.com
+thehourbrief.com
 thehoya.com
 thehub.ca
 thehudsonindependent.com
@@ -12303,6 +12333,7 @@ thenewsminute.com
 thenewsnigeria.com.ng
 thenewsobserver.com
 thenewsonline.es
+thenewsprogress.com
 thenewsstar.com
 thenewstribune.com
 thenewtodaygrenada.com
@@ -12491,6 +12522,7 @@ thetexan.news
 thethaiger.com
 thetibetpost.com
 thetidenewsonline.com
+thetidewaternews.com
 thetigernews.com
 thetimereports.com
 thetimes-tribune.com
@@ -12707,6 +12739,7 @@ todayscatholic.org
 todayspulse.com
 todaysw.com
 tododisca.es
+todojerez.com
 todojujuy.com
 togayther.es
 togobreakingnews.info
@@ -12817,6 +12850,7 @@ tribune242.com
 tribunedelyon.fr
 tribuneindia.com
 tribuneonlineng.com
+tribunepopulaire.com
 tribunnews.com
 tribunnewswiki.com
 tricitynews.com
@@ -13008,7 +13042,6 @@ ukrinform.jp
 ukrinform.net
 ukrinform.pl
 ukrinform.ru
-ukrinform.ua
 ukrweekly.com
 ulladullatimes.com.au
 ultimahora.com
@@ -13085,6 +13118,7 @@ uralskweek.kz
 uranioimpoverito.it
 urbanacitizen.com
 urbanexpresslive.com
+urbannewsjournal.com
 urbantulsa.com
 urdunews.com
 urdupoint.com
@@ -13182,6 +13216,7 @@ varmatin.com
 varna24.bg
 varsity.co.uk
 vartapost.com
+varthabharati.in
 vartoslo.no
 varttiek.fi
 varzeshi.net
@@ -13330,6 +13365,7 @@ virakesari.lk
 virginia-informer.com
 virginiamercury.com
 virginiamountaineer.com
+virginianreview.com
 virginiastar.net
 virginislandsdailynews.com
 virgule.lu
@@ -14072,6 +14108,7 @@ yourwestvalley.com
 youth.cn
 youth.rep.kp
 youthpresspakistan.youthgroupltd.com
+yoxeneize.com
 ypsilanticourier.com
 ysia.ru
 ysnews.com
