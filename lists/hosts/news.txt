@@ -3,8 +3,8 @@
 # Homepage: https://github.com/ruairidhflint/news-blocklist
 # License: MIT (https://github.com/ruairidhflint/news-blocklist/blob/main/LICENSE)
 # Syntax: hosts file (0.0.0.0 hostname); exact names, subdomains listed separately
-# Entries: 31,013
-# Last modified: 2026-12-14 21:12 UTC
+# Entries: 31,059
+# Last modified: 2026-12-21 12:03 UTC
 #
 0.0.0.0 021.rs
 0.0.0.0 021east.com
@@ -367,6 +367,7 @@
 0.0.0.0 agenciapresentes.org
 0.0.0.0 agenda.ge
 0.0.0.0 agenda.liternet.ro
+0.0.0.0 agendadigitale.eu
 0.0.0.0 agendamagasin.no
 0.0.0.0 agendapublica.elpais.com
 0.0.0.0 agenparl.eu
@@ -1077,6 +1078,7 @@
 0.0.0.0 apanews.net
 0.0.0.0 aparaj.am
 0.0.0.0 apatop.com
+0.0.0.0 apdnews.com
 0.0.0.0 apgazeta.kz
 0.0.0.0 apkbr.ru
 0.0.0.0 apne.ws
@@ -1421,6 +1423,7 @@
 0.0.0.0 baghdadtoday.news
 0.0.0.0 baharnewspaper.com
 0.0.0.0 bahianoticias.com.br
+0.0.0.0 bahnblogstelle.com
 0.0.0.0 baikal.mk.ru
 0.0.0.0 bailiwickexpress.com
 0.0.0.0 bainbridgereview.com
@@ -1497,6 +1500,7 @@
 0.0.0.0 baotintuc.vn
 0.0.0.0 baptistmessenger.com
 0.0.0.0 baptiststandard.com
+0.0.0.0 barb.sznews.com
 0.0.0.0 barbadosadvocate.com
 0.0.0.0 barbadostoday.bb
 0.0.0.0 barbourdemocratwv.com
@@ -1536,6 +1540,7 @@
 0.0.0.0 battlecreekenquirer.com
 0.0.0.0 bavisa.no
 0.0.0.0 baxterbulletin.com
+0.0.0.0 bayan.myparaluman.ph
 0.0.0.0 bayanealyaoume.press.ma
 0.0.0.0 bayarea.com
 0.0.0.0 baycitytribune.com
@@ -2002,7 +2007,6 @@
 0.0.0.0 bssnews.net
 0.0.0.0 bt.dk
 0.0.0.0 bt.se
-0.0.0.0 bt2ha9xt3y.search.serialssolutions.com
 0.0.0.0 bta.bg
 0.0.0.0 btvnovinite.bg
 0.0.0.0 bucchake-housing.co.jp
@@ -2239,6 +2243,7 @@
 0.0.0.0 capitalpress.com
 0.0.0.0 capitaltelegraph.com
 0.0.0.0 capitolab.es
+0.0.0.0 capitolcommunicator.com
 0.0.0.0 capitolfax.com
 0.0.0.0 capitolhillcitizen.com
 0.0.0.0 capitolhillseattle.com
@@ -2309,6 +2314,7 @@
 0.0.0.0 catorze.cat
 0.0.0.0 catracalivre.com.br
 0.0.0.0 cats.com.sg
+0.0.0.0 caucasus-news.ru
 0.0.0.0 causeur.fr
 0.0.0.0 cavalierdaily.com
 0.0.0.0 caymancompass.com
@@ -2911,7 +2917,6 @@
 0.0.0.0 ctmirror.org
 0.0.0.0 ctnews.com.cn
 0.0.0.0 ctpost.com
-0.0.0.0 ctrana.online
 0.0.0.0 ctv.by
 0.0.0.0 ctvnews.ca
 0.0.0.0 ctwant.com
@@ -3253,6 +3258,7 @@
 0.0.0.0 deia.com
 0.0.0.0 deia.eus
 0.0.0.0 deichstube.de
+0.0.0.0 dejaview.news
 0.0.0.0 dekanttekening.nl
 0.0.0.0 delair.fr
 0.0.0.0 delano.lu
@@ -3369,7 +3375,6 @@
 0.0.0.0 dewitteraaf.be
 0.0.0.0 df.cl
 0.0.0.0 dfpress.com
-0.0.0.0 dg4zn4jn3v.search.serialssolutions.com
 0.0.0.0 dglobe.com
 0.0.0.0 dgstandard.co.uk
 0.0.0.0 dha.com.tr
@@ -3514,7 +3519,6 @@
 0.0.0.0 digital.izu-np.co.jp
 0.0.0.0 digital.odt.co.nz
 0.0.0.0 digitaledition.corriere.it
-0.0.0.0 digitalpaper.stdaily.com
 0.0.0.0 dikaiologitika.gr
 0.0.0.0 diken.com.tr
 0.0.0.0 dillsburgbanner.net
@@ -3609,7 +3613,6 @@
 0.0.0.0 donegalpost.com
 0.0.0.0 donegaltimes.com
 0.0.0.0 donga.com
-0.0.0.0 donkr.dn.ua
 0.0.0.0 dontimes.ru
 0.0.0.0 donya-e-eqtesad.com
 0.0.0.0 doorcountyadvocate.com
@@ -3824,7 +3827,6 @@
 0.0.0.0 edainikpurbokone.net
 0.0.0.0 edebiyyatqazeti.az
 0.0.0.0 edgp.gazetaprawna.pl
-0.0.0.0 edicola.liberoquotidiano.it
 0.0.0.0 edinburghlive.co.uk
 0.0.0.0 edition.afr.com
 0.0.0.0 edition.birminghammail.co.uk
@@ -3910,6 +3912,7 @@
 0.0.0.0 ekspress.ee
 0.0.0.0 ekstrabladet.dk
 0.0.0.0 ekuriren.se
+0.0.0.0 el-carabobeno.com
 0.0.0.0 el-hispano.com
 0.0.0.0 el-massa.com
 0.0.0.0 el-mexicano.com.mx
@@ -3993,6 +3996,7 @@
 0.0.0.0 eleconomista.com.ar
 0.0.0.0 eleconomista.com.mx
 0.0.0.0 eleconomista.es
+0.0.0.0 electomania.es
 0.0.0.0 electronicintifada.net
 0.0.0.0 electronictradinghub.com
 0.0.0.0 elecuanime.com
@@ -4396,6 +4400,7 @@
 0.0.0.0 enewsroom.in
 0.0.0.0 enfieldindependent.co.uk
 0.0.0.0 enfoquenayarit.com
+0.0.0.0 enfoquenoticias.com.mx
 0.0.0.0 eng.chinamil.com.cn
 0.0.0.0 eng.kavkaz-uzel.eu
 0.0.0.0 eng.lsm.lv
@@ -4673,6 +4678,7 @@
 0.0.0.0 express.co.uk
 0.0.0.0 express.com.pk
 0.0.0.0 express.de
+0.0.0.0 express.lu
 0.0.0.0 express.pk
 0.0.0.0 expressadvocate.com.au
 0.0.0.0 expressandstar.com
@@ -5060,6 +5066,7 @@
 0.0.0.0 folhabv.com.br
 0.0.0.0 folhadegoias.info
 0.0.0.0 folhadoestadodegoias.com.br
+0.0.0.0 folhadolitoral.com.br
 0.0.0.0 folhape.com.br
 0.0.0.0 folhapress.com.br
 0.0.0.0 folhavitoria.com.br
@@ -5181,7 +5188,6 @@
 0.0.0.0 franklinsun.com
 0.0.0.0 frankmedia.ru
 0.0.0.0 frasercoastchronicle.com.au
-0.0.0.0 fraternitebj.info
 0.0.0.0 fratmat.info
 0.0.0.0 fredericknewspost.com
 0.0.0.0 fredericksburg.com
@@ -5348,6 +5354,7 @@
 0.0.0.0 gazeta-shqip.com
 0.0.0.0 gazeta-yurist.ru
 0.0.0.0 gazeta.bsu.by
+0.0.0.0 gazeta.gospmr.org
 0.0.0.0 gazeta.naftan.by
 0.0.0.0 gazeta.pl
 0.0.0.0 gazeta.ru
@@ -5527,6 +5534,7 @@
 0.0.0.0 gloucestershirelive.co.uk
 0.0.0.0 gloucestertimes.com
 0.0.0.0 glueckspost.ch
+0.0.0.0 glut-magazin.de
 0.0.0.0 gmanetwork.com
 0.0.0.0 gmtoday.com
 0.0.0.0 gmw.cn
@@ -5574,6 +5582,7 @@
 0.0.0.0 gorkhapatraonline.com
 0.0.0.0 gorkiv.by
 0.0.0.0 gorlovka.su
+0.0.0.0 gornalgy.com
 0.0.0.0 gornovosti.ru
 0.0.0.0 gorod55.ru
 0.0.0.0 gorodbryansk.info
@@ -5750,7 +5759,6 @@
 0.0.0.0 haberkibris.com
 0.0.0.0 haberkocaeli.com
 0.0.0.0 haberler.com
-0.0.0.0 haberlerver.com
 0.0.0.0 haberlisin.com
 0.0.0.0 haberturk.com
 0.0.0.0 haciendadaily.com
@@ -5888,6 +5896,7 @@
 0.0.0.0 helensburghadvertiser.co.uk
 0.0.0.0 hellasjournal.com
 0.0.0.0 hellgatenyc.com
+0.0.0.0 hello.hrmnx.site
 0.0.0.0 helsinginsanomat.fi
 0.0.0.0 helsinginuutiset.fi
 0.0.0.0 helsinkitimes.fi
@@ -5973,6 +5982,7 @@
 0.0.0.0 highstreetmail.com
 0.0.0.0 hightimbertimes.com
 0.0.0.0 hiiraan.com
+0.0.0.0 hilde-news.de
 0.0.0.0 hildebrandtensustrece.com
 0.0.0.0 hildesheimer-allgemeine.de
 0.0.0.0 hillrag.com
@@ -6306,6 +6316,7 @@
 0.0.0.0 imtl.org
 0.0.0.0 imvahonshya.co.rw
 0.0.0.0 in-cyprus.com
+0.0.0.0 in-dmitrov.ru
 0.0.0.0 in-domodedovo.ru
 0.0.0.0 in-istra.ru
 0.0.0.0 in-schelkovo.ru
@@ -6355,7 +6366,6 @@
 0.0.0.0 indianewsgrid.com
 0.0.0.0 indianewsjournal.com
 0.0.0.0 indianexpress.com
-0.0.0.0 indianhorizon.org
 0.0.0.0 indianola-ia.com
 0.0.0.0 indiatoday.in
 0.0.0.0 indiatv.in
@@ -6438,8 +6448,10 @@
 0.0.0.0 inkhabar.com
 0.0.0.0 inkl.com
 0.0.0.0 inklincity.ru
+0.0.0.0 inkrasnogorsk.ru
 0.0.0.0 inkyfada.com
 0.0.0.0 inlander.com
+0.0.0.0 inlobnya.ru
 0.0.0.0 inlotoshino.ru
 0.0.0.0 inlubertsy.ru
 0.0.0.0 inmadeira.de
@@ -6451,6 +6463,7 @@
 0.0.0.0 innherred.no
 0.0.0.0 innovando.news
 0.0.0.0 innsalzach24.de
+0.0.0.0 inodintsovo.ru
 0.0.0.0 inosmi.ru
 0.0.0.0 inpodolsk.ru
 0.0.0.0 inpushchino.ru
@@ -6464,6 +6477,7 @@
 0.0.0.0 inruza.ru
 0.0.0.0 insajder.net
 0.0.0.0 insajderi.com
+0.0.0.0 insergposad.ru
 0.0.0.0 inshortbd.com
 0.0.0.0 inshorts.com
 0.0.0.0 inside-paradeplatz.ch
@@ -6526,6 +6540,7 @@
 0.0.0.0 inyheter.no
 0.0.0.0 inyoregister.com
 0.0.0.0 inyosource.com
+0.0.0.0 inzaraisk.ru
 0.0.0.0 inzhukovskiy.ru
 0.0.0.0 iol.co.za
 0.0.0.0 iomtoday.co.im
@@ -6980,6 +6995,7 @@
 0.0.0.0 kanaren.news
 0.0.0.0 kanashen.ru
 0.0.0.0 kanivatonga.co.nz
+0.0.0.0 kannada.newsnext.live
 0.0.0.0 kannadaprabha.com
 0.0.0.0 kannadatimes.com
 0.0.0.0 kannapoliscitizen.com
@@ -7530,7 +7546,6 @@
 0.0.0.0 lahora.gt
 0.0.0.0 lahrer-anzeiger.de
 0.0.0.0 lailluminator.com
-0.0.0.0 laindustria.pe
 0.0.0.0 laindustriadechiclayo.pe
 0.0.0.0 lainformacion.com.do
 0.0.0.0 laist.com
@@ -7723,6 +7738,7 @@
 0.0.0.0 latribuna.hn
 0.0.0.0 latribunadealbacete.es
 0.0.0.0 latribunadetoledo.es
+0.0.0.0 latribune-algerie.com
 0.0.0.0 latribune.ca
 0.0.0.0 latribune.fr
 0.0.0.0 latribunerepublicaine.fr
@@ -7950,6 +7966,7 @@
 0.0.0.0 lepotentiel.cd
 0.0.0.0 lepotentielonline.net
 0.0.0.0 leprogres.fr
+0.0.0.0 leprogresinfo.net
 0.0.0.0 lequebecois.org
 0.0.0.0 lequotidien-oran.com
 0.0.0.0 lequotidien.com
@@ -8109,6 +8126,7 @@
 0.0.0.0 lionsroar.com
 0.0.0.0 lioznonews.by
 0.0.0.0 liputan6.com
+0.0.0.0 lissan-ul-hal.com
 0.0.0.0 lister24.no
 0.0.0.0 listindiario.com
 0.0.0.0 litaliano.it
@@ -8418,7 +8436,6 @@
 0.0.0.0 m.bd.nl
 0.0.0.0 m.bdnews24.com
 0.0.0.0 m.belfasttelegraph.co.uk
-0.0.0.0 m.belta.by
 0.0.0.0 m.benzinga.com
 0.0.0.0 m.berlingske.dk
 0.0.0.0 m.bfm.ru
@@ -8892,7 +8909,6 @@
 0.0.0.0 m.mysanantonio.com
 0.0.0.0 m.naftemporiki.gr
 0.0.0.0 m.naidunia.com
-0.0.0.0 m.nationalreview.com
 0.0.0.0 m.navbharattimes.indiatimes.com
 0.0.0.0 m.navodayatimes.in
 0.0.0.0 m.nbc-2.com
@@ -8995,7 +9011,6 @@
 0.0.0.0 m.oglobo.globo.com
 0.0.0.0 m.ohmynews.com
 0.0.0.0 m.omandaily.om
-0.0.0.0 m.oneindia.com
 0.0.0.0 m.operamundi.uol.com.br
 0.0.0.0 m.opovo.com.br
 0.0.0.0 m.oregonlive.com
@@ -9391,6 +9406,7 @@
 0.0.0.0 madraspioneer.com
 0.0.0.0 madridactual.es
 0.0.0.0 madridiario.es
+0.0.0.0 madridpress.com
 0.0.0.0 maduradas.com
 0.0.0.0 maerkischer-bote.de
 0.0.0.0 mag.osdn.jp
@@ -9553,6 +9569,7 @@
 0.0.0.0 matichon.co.th
 0.0.0.0 matinlibre.com
 0.0.0.0 matlockmercury.co.uk
+0.0.0.0 mattinopadova.gelocal.it
 0.0.0.0 maturetimes.co.uk
 0.0.0.0 mauinews.com
 0.0.0.0 mauinow.com
@@ -9619,6 +9636,7 @@
 0.0.0.0 mediametrics.ru
 0.0.0.0 medianet.at
 0.0.0.0 medianewswatch.com
+0.0.0.0 medianexis.com
 0.0.0.0 mediaoneonline.com
 0.0.0.0 mediaonetv.in
 0.0.0.0 mediapart.fr
@@ -9768,7 +9786,6 @@
 0.0.0.0 mijory.by
 0.0.0.0 mikroskopmedia.com
 0.0.0.0 mil.in.ua
-0.0.0.0 milanofinanza.it
 0.0.0.0 milanotoday.it
 0.0.0.0 milawyersweekly.com
 0.0.0.0 milenio.com
@@ -10319,7 +10336,7 @@
 0.0.0.0 mpnnow.com
 0.0.0.0 mprnews.org
 0.0.0.0 mr-info.ru
-0.0.0.0 mrdx.xinhuanet.com
+0.0.0.0 mrdx.cn
 0.0.0.0 mre.no
 0.0.0.0 mrfixitstips.co.uk
 0.0.0.0 mria.zp.ua
@@ -10389,7 +10406,6 @@
 0.0.0.0 mx.net.au
 0.0.0.0 mx.reuters.com
 0.0.0.0 my-formosa.com
-0.0.0.0 my2vs8lv9p.search.serialssolutions.com
 0.0.0.0 myaccount.timesunion.com
 0.0.0.0 myaireurbaine.info
 0.0.0.0 myanmar-now.org
@@ -10437,6 +10453,7 @@
 0.0.0.0 n.pr
 0.0.0.0 n10ce.com.br
 0.0.0.0 n10rn.com.br
+0.0.0.0 n12.co.il
 0.0.0.0 n1info.ba
 0.0.0.0 n1info.com
 0.0.0.0 n1info.hr
@@ -10494,7 +10511,6 @@
 0.0.0.0 nasarijec.ba
 0.0.0.0 nasepravda.cz
 0.0.0.0 nashagazeta.ch
-0.0.0.0 nashagazeta.com.ua
 0.0.0.0 nashaniva.com
 0.0.0.0 nashastrana.net
 0.0.0.0 nashazorya.ucoz.ua
@@ -10659,6 +10675,7 @@
 0.0.0.0 new.qq.com
 0.0.0.0 new7.com.tw
 0.0.0.0 newagebd.net
+0.0.0.0 newarab.com
 0.0.0.0 newarkadvertiser.co.uk
 0.0.0.0 newarkadvocate.com
 0.0.0.0 newarkpostonline.com
@@ -11425,6 +11442,7 @@
 0.0.0.0 notundrishti.com
 0.0.0.0 notus.org
 0.0.0.0 nournews.ir
+0.0.0.0 noutreball.psug.org
 0.0.0.0 nouveaupopulaire.fr
 0.0.0.0 nouvelobs.com
 0.0.0.0 nov-pravda.ru
@@ -11637,6 +11655,7 @@
 0.0.0.0 oc-media.org
 0.0.0.0 ocala.com
 0.0.0.0 ocbj.com
+0.0.0.0 occidentis.fr
 0.0.0.0 occrp.org
 0.0.0.0 occupydemocrats.com
 0.0.0.0 ocdevelopment.net
@@ -11714,6 +11733,7 @@
 0.0.0.0 olyrix.com
 0.0.0.0 om-saratov.ru
 0.0.0.0 omadaalithias.gr
+0.0.0.0 omahastarnewspaper.com
 0.0.0.0 omakchronicle.com
 0.0.0.0 omandaily.om
 0.0.0.0 omanobserver.om
@@ -11850,6 +11870,7 @@
 0.0.0.0 osthessen-news.de
 0.0.0.0 ostlendingen.no
 0.0.0.0 ostnyland.fi
+0.0.0.0 ostravan.cz
 0.0.0.0 ostsee-zeitung.de
 0.0.0.0 osul.com.br
 0.0.0.0 osundefender.org
@@ -11863,7 +11884,6 @@
 0.0.0.0 otherpapersbvt.com
 0.0.0.0 otiyotveyeladim.co.il
 0.0.0.0 otosia.com
-0.0.0.0 otrfragrance.com
 0.0.0.0 ottawacitizen.com
 0.0.0.0 ottawaherald.com
 0.0.0.0 ottawaxpress.ca
@@ -12203,6 +12223,7 @@
 0.0.0.0 plusinfo.mk
 0.0.0.0 pluska.sk
 0.0.0.0 plymouthherald.co.uk
+0.0.0.0 plz24.de
 0.0.0.0 plzen.cz
 0.0.0.0 pme.ch
 0.0.0.0 pmg.ua
@@ -12261,7 +12282,6 @@
 0.0.0.0 politicsweb.co.za
 0.0.0.0 politifact.com
 0.0.0.0 politik.co.nz
-0.0.0.0 politik.watson.de
 0.0.0.0 politika.rs
 0.0.0.0 politiken.dk
 0.0.0.0 politiko.al
@@ -12287,6 +12307,7 @@
 0.0.0.0 pomeradonews.com
 0.0.0.0 pomorska.pl
 0.0.0.0 ponedelnik.info
+0.0.0.0 ponselio.com
 0.0.0.0 ponte.org
 0.0.0.0 pontealdia.com
 0.0.0.0 pontefractandcastlefordexpress.co.uk
@@ -12302,6 +12323,7 @@
 0.0.0.0 portadowntimes.co.uk
 0.0.0.0 portafolio.co
 0.0.0.0 portagedailyregister.com
+0.0.0.0 portal.cruzeirodosul.inf.br
 0.0.0.0 portal6.com.br
 0.0.0.0 portalanalitika.me
 0.0.0.0 portalcorreio.com.br
@@ -12571,7 +12593,6 @@
 0.0.0.0 pvonline.ca
 0.0.0.0 pvtimes.com
 0.0.0.0 pvtrib.com
-0.0.0.0 pvz.by
 0.0.0.0 pyhajarvensanomat.fi
 0.0.0.0 pyhajokiseutu.fi
 0.0.0.0 pz-news.de
@@ -12623,6 +12644,7 @@
 0.0.0.0 quint-online.ch
 0.0.0.0 quintanaroohoy.com
 0.0.0.0 quoddytides.com
+0.0.0.0 quotidiani.gelocal.it
 0.0.0.0 quotidiano.ilsole24ore.com
 0.0.0.0 quotidiano.repubblica.it
 0.0.0.0 quotidianodelsud.it
@@ -12640,6 +12662,7 @@
 0.0.0.0 rabochy-put.ru
 0.0.0.0 rabwah.net
 0.0.0.0 radarbekasi.id
+0.0.0.0 radarnoticias.com.mx
 0.0.0.0 radii.co
 0.0.0.0 radikalportal.no
 0.0.0.0 radioagricultura.cl
@@ -12921,7 +12944,6 @@
 0.0.0.0 rhein-main-presse.de
 0.0.0.0 rhein-zeitung.de
 0.0.0.0 rheingau-echo.de
-0.0.0.0 rheinpfalz.de
 0.0.0.0 rheintalmedien.ch
 0.0.0.0 rhinelanderdailynews.com
 0.0.0.0 rhinotimes.com
@@ -13038,6 +13060,7 @@
 0.0.0.0 rotativooaxaca.com.mx
 0.0.0.0 roteanneliese.ch
 0.0.0.0 rotoruadailypost.co.nz
+0.0.0.0 rotter.net
 0.0.0.0 rowadweb.com
 0.0.0.0 roxboro-courier.com
 0.0.0.0 royalgazette.com
@@ -13137,7 +13160,6 @@
 0.0.0.0 rss.leparisien.fr
 0.0.0.0 rss.liberation.fr
 0.0.0.0 rss.libertaddigital.com
-0.0.0.0 rss.life.ru
 0.0.0.0 rss.mediapen.com
 0.0.0.0 rss.mlive.com
 0.0.0.0 rss.msnbc.com
@@ -13955,6 +13977,7 @@
 0.0.0.0 sportsjournalism.org
 0.0.0.0 sportske.jutarnji.hr
 0.0.0.0 sporttelegram.com
+0.0.0.0 sposten.no
 0.0.0.0 spot.uz
 0.0.0.0 spotlightnews.com
 0.0.0.0 spotmedia.ro
@@ -14039,6 +14062,8 @@
 0.0.0.0 stategazette.com
 0.0.0.0 stateline.org
 0.0.0.0 statenews.com
+0.0.0.0 statenislander.org
+0.0.0.0 statenislandnews.org
 0.0.0.0 statepress.com
 0.0.0.0 statesman.com
 0.0.0.0 statesmanjournal.com
@@ -14048,7 +14073,6 @@
 0.0.0.0 stayinspirednews.com
 0.0.0.0 stcatharinesstandard.ca
 0.0.0.0 stcn.com
-0.0.0.0 stdaily.com
 0.0.0.0 steamboatpilot.com
 0.0.0.0 stears.co
 0.0.0.0 stedum.com
@@ -14203,6 +14227,7 @@
 0.0.0.0 sunnhordland.no
 0.0.0.0 sunnuntaisuomalainen.fi
 0.0.0.0 sunraysiadaily.com.au
+0.0.0.0 sunreportermedia.com
 0.0.0.0 sunshinecoastdaily.com.au
 0.0.0.0 sunstar.com.ph
 0.0.0.0 suntci.com
@@ -14216,7 +14241,6 @@
 0.0.0.0 super.kg
 0.0.0.0 super.ru
 0.0.0.0 superando.it
-0.0.0.0 supermedia.hk
 0.0.0.0 supernowosci24.pl
 0.0.0.0 suprabhaatham.com
 0.0.0.0 suprobhat.com
@@ -14576,6 +14600,7 @@
 0.0.0.0 theacornonline.com
 0.0.0.0 theadanews.com
 0.0.0.0 theadvertiser.com
+0.0.0.0 theadvocate.com
 0.0.0.0 theadvocate.com.au
 0.0.0.0 theaegis.com
 0.0.0.0 theafricanmirror.africa
@@ -14652,7 +14677,7 @@
 0.0.0.0 thebulwark.com
 0.0.0.0 thebureau.com.ng
 0.0.0.0 thebureauinvestigates.com
-0.0.0.0 theburlingamedailynews.com
+0.0.0.0 theburningspear.com
 0.0.0.0 thebusinessonline.com
 0.0.0.0 thebvnewspaper.com
 0.0.0.0 thecabin.net
@@ -14789,6 +14814,7 @@
 0.0.0.0 theeyeopener.com
 0.0.0.0 thef1formula.com
 0.0.0.0 thefacts.com
+0.0.0.0 thefactsnewspaper.com
 0.0.0.0 thefederal.com
 0.0.0.0 thefederalist.com
 0.0.0.0 theferndaleenterprise.com
@@ -14806,6 +14832,7 @@
 0.0.0.0 thefp.com
 0.0.0.0 thefridaytimes.com
 0.0.0.0 thefrontierpost.com
+0.0.0.0 thefrontlinecompass.com
 0.0.0.0 thefulcrum.ca
 0.0.0.0 thefulcrum.us
 0.0.0.0 thegabber.com
@@ -14886,6 +14913,7 @@
 0.0.0.0 theitem.com
 0.0.0.0 theithacan.org
 0.0.0.0 thejakartapost.com
+0.0.0.0 thejanmat.com
 0.0.0.0 thejc.com
 0.0.0.0 thejeepney.com
 0.0.0.0 thejewishnews.com
@@ -14903,6 +14931,7 @@
 0.0.0.0 thekashmirwalla.com
 0.0.0.0 thekawish.com
 0.0.0.0 thekenyatimes.com
+0.0.0.0 thekextimes.com
 0.0.0.0 theklaxon.com.au
 0.0.0.0 thekoala.org
 0.0.0.0 thelafayettesun.com
@@ -15135,12 +15164,14 @@
 0.0.0.0 theshorthorn.com
 0.0.0.0 thesierraleonetelegraph.com
 0.0.0.0 thesignpostwsu.com
+0.0.0.0 thesilence.us
 0.0.0.0 thesimpsonian.com
 0.0.0.0 thesiuslawnews.com
 0.0.0.0 theskanner.com
 0.0.0.0 theskimm.com
 0.0.0.0 thesmokymountaintimes.com
 0.0.0.0 thesnaponline.com
+0.0.0.0 thesocialist.org.au
 0.0.0.0 thesocialpost.it
 0.0.0.0 thesouthafrican.com
 0.0.0.0 thesouthern.com
@@ -15185,6 +15216,7 @@
 0.0.0.0 thesundaypost.com
 0.0.0.0 thesundaytimes.co.uk
 0.0.0.0 thesunnews.com
+0.0.0.0 thesunreporter.com
 0.0.0.0 thesuntimes.com
 0.0.0.0 thesuntimesnews.com
 0.0.0.0 thesylvaherald.com
@@ -15838,7 +15870,6 @@
 0.0.0.0 uplift.com
 0.0.0.0 upmedia.mg
 0.0.0.0 upressonline.com
-0.0.0.0 ur6sa6pd6b.search.serialssolutions.com
 0.0.0.0 ura.news
 0.0.0.0 ura.ru
 0.0.0.0 uralskweek.kz
@@ -15922,6 +15953,7 @@
 0.0.0.0 vabaeestisona.com
 0.0.0.0 vaganavisa.no
 0.0.0.0 vagazette.com
+0.0.0.0 vagbladet.no
 0.0.0.0 vaildaily.com
 0.0.0.0 vailmountaineer.com
 0.0.0.0 vakarai.us
@@ -16109,7 +16141,6 @@
 0.0.0.0 vindy.com
 0.0.0.0 vineyardgazette.com
 0.0.0.0 vingt55.ca
-0.0.0.0 vinnichina.info
 0.0.0.0 vionews.in
 0.0.0.0 vipavska.eu
 0.0.0.0 vir.com.vn
@@ -16297,6 +16328,7 @@
 0.0.0.0 wapo.st
 0.0.0.0 wapt.com
 0.0.0.0 war.telegraf.com.ua
+0.0.0.0 warfighter.studio
 0.0.0.0 warminsterjournal.co.uk
 0.0.0.0 warnerrobinspatriot.com
 0.0.0.0 warontherocks.com
@@ -16338,7 +16370,6 @@
 0.0.0.0 watfordobserver.co.uk
 0.0.0.0 watoday.com.au
 0.0.0.0 watson.ch
-0.0.0.0 watson.de
 0.0.0.0 wattan.net
 0.0.0.0 wausaudailyherald.com
 0.0.0.0 wausaupilotandreview.com
@@ -16360,7 +16391,6 @@
 0.0.0.0 wbrc.com
 0.0.0.0 wbtv.com
 0.0.0.0 wbur.org
-0.0.0.0 wc2vb5mt8e.search.serialssolutions.com
 0.0.0.0 wccdaily.com.cn
 0.0.0.0 wcfcourier.com
 0.0.0.0 wcnc.com
@@ -16957,7 +16987,6 @@
 0.0.0.0 www.adaderana.lk
 0.0.0.0 www.adaicon.com
 0.0.0.0 www.adalet.az
-0.0.0.0 www.addisadmassnews.com
 0.0.0.0 www.addisfortune.news
 0.0.0.0 www.addisonindependent.com
 0.0.0.0 www.addisstandard.com
@@ -17029,6 +17058,7 @@
 0.0.0.0 www.agenciaeconordeste.com.br
 0.0.0.0 www.agenciapresentes.org
 0.0.0.0 www.agenda.ge
+0.0.0.0 www.agendadigitale.eu
 0.0.0.0 www.agendamagasin.no
 0.0.0.0 www.agenparl.eu
 0.0.0.0 www.agensir.it
@@ -17506,6 +17536,7 @@
 0.0.0.0 www.apanews.net
 0.0.0.0 www.aparaj.am
 0.0.0.0 www.apatop.com
+0.0.0.0 www.apdnews.com
 0.0.0.0 www.apgazeta.kz
 0.0.0.0 www.apkbr.ru
 0.0.0.0 www.apne.ws
@@ -17836,6 +17867,7 @@
 0.0.0.0 www.baghdadtoday.news
 0.0.0.0 www.baharnewspaper.com
 0.0.0.0 www.bahianoticias.com.br
+0.0.0.0 www.bahnblogstelle.com
 0.0.0.0 www.baikal.mk.ru
 0.0.0.0 www.bailiwickexpress.com
 0.0.0.0 www.bainbridgereview.com
@@ -18390,7 +18422,6 @@
 0.0.0.0 www.bssnews.net
 0.0.0.0 www.bt.dk
 0.0.0.0 www.bt.se
-0.0.0.0 www.bt2ha9xt3y.search.serialssolutions.com
 0.0.0.0 www.bta.bg
 0.0.0.0 www.btvnovinite.bg
 0.0.0.0 www.bucchake-housing.co.jp
@@ -18624,6 +18655,7 @@
 0.0.0.0 www.capitalpress.com
 0.0.0.0 www.capitaltelegraph.com
 0.0.0.0 www.capitolab.es
+0.0.0.0 www.capitolcommunicator.com
 0.0.0.0 www.capitolfax.com
 0.0.0.0 www.capitolhillcitizen.com
 0.0.0.0 www.capitolhillseattle.com
@@ -18693,6 +18725,7 @@
 0.0.0.0 www.catorze.cat
 0.0.0.0 www.catracalivre.com.br
 0.0.0.0 www.cats.com.sg
+0.0.0.0 www.caucasus-news.ru
 0.0.0.0 www.causeur.fr
 0.0.0.0 www.cavalierdaily.com
 0.0.0.0 www.caymancompass.com
@@ -18774,7 +18807,6 @@
 0.0.0.0 www.charlotteobserver.com
 0.0.0.0 www.charter97.org
 0.0.0.0 www.chaser.com.au
-0.0.0.0 www.chashnikinews.by
 0.0.0.0 www.chask.net
 0.0.0.0 www.chaspik.info
 0.0.0.0 www.chathamdailynews.ca
@@ -19270,7 +19302,6 @@
 0.0.0.0 www.ctmirror.org
 0.0.0.0 www.ctnews.com.cn
 0.0.0.0 www.ctpost.com
-0.0.0.0 www.ctrana.online
 0.0.0.0 www.ctv.by
 0.0.0.0 www.ctvnews.ca
 0.0.0.0 www.ctwant.com
@@ -19603,6 +19634,7 @@
 0.0.0.0 www.deia.com
 0.0.0.0 www.deia.eus
 0.0.0.0 www.deichstube.de
+0.0.0.0 www.dejaview.news
 0.0.0.0 www.dekanttekening.nl
 0.0.0.0 www.delair.fr
 0.0.0.0 www.delano.lu
@@ -19716,7 +19748,6 @@
 0.0.0.0 www.dewitteraaf.be
 0.0.0.0 www.df.cl
 0.0.0.0 www.dfpress.com
-0.0.0.0 www.dg4zn4jn3v.search.serialssolutions.com
 0.0.0.0 www.dglobe.com
 0.0.0.0 www.dgstandard.co.uk
 0.0.0.0 www.dha.com.tr
@@ -19951,7 +19982,6 @@
 0.0.0.0 www.donegalpost.com
 0.0.0.0 www.donegaltimes.com
 0.0.0.0 www.donga.com
-0.0.0.0 www.donkr.dn.ua
 0.0.0.0 www.dontimes.ru
 0.0.0.0 www.donya-e-eqtesad.com
 0.0.0.0 www.doorcountyadvocate.com
@@ -20045,6 +20075,7 @@
 0.0.0.0 www.dwtonline.com
 0.0.0.0 www.dxtadaptado.com
 0.0.0.0 www.dxtcampeon.com
+0.0.0.0 www.dyvys.info
 0.0.0.0 www.dzen.ru
 0.0.0.0 www.dziennik.com
 0.0.0.0 www.dziennik.pl
@@ -20192,7 +20223,6 @@
 0.0.0.0 www.eikerbladet.no
 0.0.0.0 www.eilandennieuws.nl
 0.0.0.0 www.einayim.com
-0.0.0.0 www.eisamay.com
 0.0.0.0 www.eitb.eus
 0.0.0.0 www.eitb.tv
 0.0.0.0 www.ejecentral.com.mx
@@ -20215,6 +20245,7 @@
 0.0.0.0 www.ekspress.ee
 0.0.0.0 www.ekstrabladet.dk
 0.0.0.0 www.ekuriren.se
+0.0.0.0 www.el-carabobeno.com
 0.0.0.0 www.el-hispano.com
 0.0.0.0 www.el-massa.com
 0.0.0.0 www.el-mexicano.com.mx
@@ -20296,6 +20327,7 @@
 0.0.0.0 www.eleconomista.com.ar
 0.0.0.0 www.eleconomista.com.mx
 0.0.0.0 www.eleconomista.es
+0.0.0.0 www.electomania.es
 0.0.0.0 www.electronicintifada.net
 0.0.0.0 www.electronictradinghub.com
 0.0.0.0 www.elecuanime.com
@@ -20542,6 +20574,7 @@
 0.0.0.0 www.enewsroom.in
 0.0.0.0 www.enfieldindependent.co.uk
 0.0.0.0 www.enfoquenayarit.com
+0.0.0.0 www.enfoquenoticias.com.mx
 0.0.0.0 www.eng.kavkaz-uzel.eu
 0.0.0.0 www.english.alahednews.com.lb
 0.0.0.0 www.english.nv.ua
@@ -20762,6 +20795,7 @@
 0.0.0.0 www.express.co.uk
 0.0.0.0 www.express.com.pk
 0.0.0.0 www.express.de
+0.0.0.0 www.express.lu
 0.0.0.0 www.express.pk
 0.0.0.0 www.expressadvocate.com.au
 0.0.0.0 www.expressandstar.com
@@ -20987,6 +21021,7 @@
 0.0.0.0 www.folhabv.com.br
 0.0.0.0 www.folhadegoias.info
 0.0.0.0 www.folhadoestadodegoias.com.br
+0.0.0.0 www.folhadolitoral.com.br
 0.0.0.0 www.folhape.com.br
 0.0.0.0 www.folhapress.com.br
 0.0.0.0 www.folhavitoria.com.br
@@ -21099,7 +21134,6 @@
 0.0.0.0 www.franklinsun.com
 0.0.0.0 www.frankmedia.ru
 0.0.0.0 www.frasercoastchronicle.com.au
-0.0.0.0 www.fraternitebj.info
 0.0.0.0 www.fratmat.info
 0.0.0.0 www.fredericknewspost.com
 0.0.0.0 www.fredericksburg.com
@@ -21257,6 +21291,7 @@
 0.0.0.0 www.gazeta-shqip.com
 0.0.0.0 www.gazeta-yurist.ru
 0.0.0.0 www.gazeta.bsu.by
+0.0.0.0 www.gazeta.gospmr.org
 0.0.0.0 www.gazeta.pl
 0.0.0.0 www.gazeta.ru
 0.0.0.0 www.gazeta.ua
@@ -21428,6 +21463,7 @@
 0.0.0.0 www.gloucestershirelive.co.uk
 0.0.0.0 www.gloucestertimes.com
 0.0.0.0 www.glueckspost.ch
+0.0.0.0 www.glut-magazin.de
 0.0.0.0 www.gmanetwork.com
 0.0.0.0 www.gmtoday.com
 0.0.0.0 www.gmw.cn
@@ -21475,6 +21511,7 @@
 0.0.0.0 www.gorkhapatraonline.com
 0.0.0.0 www.gorkiv.by
 0.0.0.0 www.gorlovka.su
+0.0.0.0 www.gornalgy.com
 0.0.0.0 www.gornovosti.ru
 0.0.0.0 www.gorod55.ru
 0.0.0.0 www.gorodbryansk.info
@@ -21643,7 +21680,6 @@
 0.0.0.0 www.haberkibris.com
 0.0.0.0 www.haberkocaeli.com
 0.0.0.0 www.haberler.com
-0.0.0.0 www.haberlerver.com
 0.0.0.0 www.haberlisin.com
 0.0.0.0 www.haberturk.com
 0.0.0.0 www.haciendadaily.com
@@ -21860,6 +21896,7 @@
 0.0.0.0 www.highstreetmail.com
 0.0.0.0 www.hightimbertimes.com
 0.0.0.0 www.hiiraan.com
+0.0.0.0 www.hilde-news.de
 0.0.0.0 www.hildebrandtensustrece.com
 0.0.0.0 www.hildesheimer-allgemeine.de
 0.0.0.0 www.hillrag.com
@@ -22177,6 +22214,7 @@
 0.0.0.0 www.imtl.org
 0.0.0.0 www.imvahonshya.co.rw
 0.0.0.0 www.in-cyprus.com
+0.0.0.0 www.in-dmitrov.ru
 0.0.0.0 www.in-domodedovo.ru
 0.0.0.0 www.in-istra.ru
 0.0.0.0 www.in-schelkovo.ru
@@ -22225,7 +22263,6 @@
 0.0.0.0 www.indianewsgrid.com
 0.0.0.0 www.indianewsjournal.com
 0.0.0.0 www.indianexpress.com
-0.0.0.0 www.indianhorizon.org
 0.0.0.0 www.indianola-ia.com
 0.0.0.0 www.indiatoday.in
 0.0.0.0 www.indiatv.in
@@ -22277,7 +22314,6 @@
 0.0.0.0 www.informacion.es
 0.0.0.0 www.informador.com.mx
 0.0.0.0 www.informador.mx
-0.0.0.0 www.informante.web.na
 0.0.0.0 www.informatia-zilei.ro
 0.0.0.0 www.information.dk
 0.0.0.0 www.information.tv5monde.com
@@ -22305,8 +22341,10 @@
 0.0.0.0 www.inkhabar.com
 0.0.0.0 www.inkl.com
 0.0.0.0 www.inklincity.ru
+0.0.0.0 www.inkrasnogorsk.ru
 0.0.0.0 www.inkyfada.com
 0.0.0.0 www.inlander.com
+0.0.0.0 www.inlobnya.ru
 0.0.0.0 www.inlotoshino.ru
 0.0.0.0 www.inlubertsy.ru
 0.0.0.0 www.inmadeira.de
@@ -22318,6 +22356,7 @@
 0.0.0.0 www.innherred.no
 0.0.0.0 www.innovando.news
 0.0.0.0 www.innsalzach24.de
+0.0.0.0 www.inodintsovo.ru
 0.0.0.0 www.inosmi.ru
 0.0.0.0 www.inpodolsk.ru
 0.0.0.0 www.inpushchino.ru
@@ -22331,6 +22370,7 @@
 0.0.0.0 www.inruza.ru
 0.0.0.0 www.insajder.net
 0.0.0.0 www.insajderi.com
+0.0.0.0 www.insergposad.ru
 0.0.0.0 www.inshortbd.com
 0.0.0.0 www.inshorts.com
 0.0.0.0 www.inside-paradeplatz.ch
@@ -22391,6 +22431,7 @@
 0.0.0.0 www.inyheter.no
 0.0.0.0 www.inyoregister.com
 0.0.0.0 www.inyosource.com
+0.0.0.0 www.inzaraisk.ru
 0.0.0.0 www.inzhukovskiy.ru
 0.0.0.0 www.iol.co.za
 0.0.0.0 www.iomtoday.co.im
@@ -22773,7 +22814,6 @@
 0.0.0.0 www.kaarina-lehti.fi
 0.0.0.0 www.kabar.kg
 0.0.0.0 www.kabarbursa.com
-0.0.0.0 www.kabarkala.com
 0.0.0.0 www.kabulnow.com
 0.0.0.0 www.kabulpress.org
 0.0.0.0 www.kabyle.com
@@ -23199,7 +23239,6 @@
 0.0.0.0 www.kul-alarab.com
 0.0.0.0 www.kulingen.no
 0.0.0.0 www.kultmagasin.se
-0.0.0.0 www.kultura-info.by
 0.0.0.0 www.kumanichi.com
 0.0.0.0 www.kumparan.com
 0.0.0.0 www.kun.uz
@@ -23344,7 +23383,6 @@
 0.0.0.0 www.lahora.gt
 0.0.0.0 www.lahrer-anzeiger.de
 0.0.0.0 www.lailluminator.com
-0.0.0.0 www.laindustria.pe
 0.0.0.0 www.laindustriadechiclayo.pe
 0.0.0.0 www.lainformacion.com.do
 0.0.0.0 www.laist.com
@@ -23532,6 +23570,7 @@
 0.0.0.0 www.latribuna.hn
 0.0.0.0 www.latribunadealbacete.es
 0.0.0.0 www.latribunadetoledo.es
+0.0.0.0 www.latribune-algerie.com
 0.0.0.0 www.latribune.ca
 0.0.0.0 www.latribune.fr
 0.0.0.0 www.latribunerepublicaine.fr
@@ -23744,7 +23783,6 @@
 0.0.0.0 www.lepaysgessien.fr
 0.0.0.0 www.lepaysmalouin.fr
 0.0.0.0 www.lepaystchad.com
-0.0.0.0 www.lepel-kraj.by
 0.0.0.0 www.lepelerin.com
 0.0.0.0 www.lepetitquotidien.fr
 0.0.0.0 www.lepeuplelotbiniere.ca
@@ -23758,6 +23796,7 @@
 0.0.0.0 www.lepotentiel.cd
 0.0.0.0 www.lepotentielonline.net
 0.0.0.0 www.leprogres.fr
+0.0.0.0 www.leprogresinfo.net
 0.0.0.0 www.lequebecois.org
 0.0.0.0 www.lequotidien-oran.com
 0.0.0.0 www.lequotidien.com
@@ -23915,6 +23954,7 @@
 0.0.0.0 www.lionsroar.com
 0.0.0.0 www.lioznonews.by
 0.0.0.0 www.liputan6.com
+0.0.0.0 www.lissan-ul-hal.com
 0.0.0.0 www.lister24.no
 0.0.0.0 www.listindiario.com
 0.0.0.0 www.litaliano.it
@@ -24129,6 +24169,7 @@
 0.0.0.0 www.madraspioneer.com
 0.0.0.0 www.madridactual.es
 0.0.0.0 www.madridiario.es
+0.0.0.0 www.madridpress.com
 0.0.0.0 www.maduradas.com
 0.0.0.0 www.maerkischer-bote.de
 0.0.0.0 www.mag.osdn.jp
@@ -24346,6 +24387,7 @@
 0.0.0.0 www.mediametrics.ru
 0.0.0.0 www.medianet.at
 0.0.0.0 www.medianewswatch.com
+0.0.0.0 www.medianexis.com
 0.0.0.0 www.mediaoneonline.com
 0.0.0.0 www.mediaonetv.in
 0.0.0.0 www.mediapart.fr
@@ -24494,7 +24536,6 @@
 0.0.0.0 www.mijory.by
 0.0.0.0 www.mikroskopmedia.com
 0.0.0.0 www.mil.in.ua
-0.0.0.0 www.milanofinanza.it
 0.0.0.0 www.milanotoday.it
 0.0.0.0 www.milawyersweekly.com
 0.0.0.0 www.milenio.com
@@ -24740,6 +24781,7 @@
 0.0.0.0 www.mpnnow.com
 0.0.0.0 www.mprnews.org
 0.0.0.0 www.mr-info.ru
+0.0.0.0 www.mrdx.cn
 0.0.0.0 www.mre.no
 0.0.0.0 www.mrfixitstips.co.uk
 0.0.0.0 www.mria.zp.ua
@@ -24807,7 +24849,6 @@
 0.0.0.0 www.mwnation.com
 0.0.0.0 www.mx.net.au
 0.0.0.0 www.my-formosa.com
-0.0.0.0 www.my2vs8lv9p.search.serialssolutions.com
 0.0.0.0 www.myaireurbaine.info
 0.0.0.0 www.myanmar-now.org
 0.0.0.0 www.myanmar.mmtimes.com
@@ -24852,6 +24893,7 @@
 0.0.0.0 www.n.com.do
 0.0.0.0 www.n10ce.com.br
 0.0.0.0 www.n10rn.com.br
+0.0.0.0 www.n12.co.il
 0.0.0.0 www.n1info.ba
 0.0.0.0 www.n1info.com
 0.0.0.0 www.n1info.hr
@@ -24908,7 +24950,6 @@
 0.0.0.0 www.nasarijec.ba
 0.0.0.0 www.nasepravda.cz
 0.0.0.0 www.nashagazeta.ch
-0.0.0.0 www.nashagazeta.com.ua
 0.0.0.0 www.nashaniva.com
 0.0.0.0 www.nashastrana.net
 0.0.0.0 www.nashazorya.ucoz.ua
@@ -25068,6 +25109,7 @@
 0.0.0.0 www.new.qq.com
 0.0.0.0 www.new7.com.tw
 0.0.0.0 www.newagebd.net
+0.0.0.0 www.newarab.com
 0.0.0.0 www.newarkadvertiser.co.uk
 0.0.0.0 www.newarkadvocate.com
 0.0.0.0 www.newarkpostonline.com
@@ -25459,6 +25501,7 @@
 0.0.0.0 www.norlynews.com
 0.0.0.0 www.normandie-actu.fr
 0.0.0.0 www.normantranscript.com
+0.0.0.0 www.normarmara.com
 0.0.0.0 www.noroeste.com.mx
 0.0.0.0 www.noror.org
 0.0.0.0 www.norran.se
@@ -25539,6 +25582,7 @@
 0.0.0.0 www.notundrishti.com
 0.0.0.0 www.notus.org
 0.0.0.0 www.nournews.ir
+0.0.0.0 www.noutreball.psug.org
 0.0.0.0 www.nouveaupopulaire.fr
 0.0.0.0 www.nouvelobs.com
 0.0.0.0 www.nov-pravda.ru
@@ -25743,6 +25787,7 @@
 0.0.0.0 www.oc-media.org
 0.0.0.0 www.ocala.com
 0.0.0.0 www.ocbj.com
+0.0.0.0 www.occidentis.fr
 0.0.0.0 www.occrp.org
 0.0.0.0 www.occupydemocrats.com
 0.0.0.0 www.ocdevelopment.net
@@ -25818,6 +25863,7 @@
 0.0.0.0 www.olyrix.com
 0.0.0.0 www.om-saratov.ru
 0.0.0.0 www.omadaalithias.gr
+0.0.0.0 www.omahastarnewspaper.com
 0.0.0.0 www.omakchronicle.com
 0.0.0.0 www.omandaily.om
 0.0.0.0 www.omanobserver.om
@@ -25949,6 +25995,7 @@
 0.0.0.0 www.osthessen-news.de
 0.0.0.0 www.ostlendingen.no
 0.0.0.0 www.ostnyland.fi
+0.0.0.0 www.ostravan.cz
 0.0.0.0 www.ostsee-zeitung.de
 0.0.0.0 www.osul.com.br
 0.0.0.0 www.osundefender.org
@@ -25962,7 +26009,6 @@
 0.0.0.0 www.otherpapersbvt.com
 0.0.0.0 www.otiyotveyeladim.co.il
 0.0.0.0 www.otosia.com
-0.0.0.0 www.otrfragrance.com
 0.0.0.0 www.ottawacitizen.com
 0.0.0.0 www.ottawaherald.com
 0.0.0.0 www.ottawaxpress.ca
@@ -26287,6 +26333,7 @@
 0.0.0.0 www.plusinfo.mk
 0.0.0.0 www.pluska.sk
 0.0.0.0 www.plymouthherald.co.uk
+0.0.0.0 www.plz24.de
 0.0.0.0 www.plzen.cz
 0.0.0.0 www.pme.ch
 0.0.0.0 www.pmg.ua
@@ -26344,7 +26391,6 @@
 0.0.0.0 www.politicsweb.co.za
 0.0.0.0 www.politifact.com
 0.0.0.0 www.politik.co.nz
-0.0.0.0 www.politik.watson.de
 0.0.0.0 www.politika.rs
 0.0.0.0 www.politiken.dk
 0.0.0.0 www.politiko.al
@@ -26369,6 +26415,7 @@
 0.0.0.0 www.pomeradonews.com
 0.0.0.0 www.pomorska.pl
 0.0.0.0 www.ponedelnik.info
+0.0.0.0 www.ponselio.com
 0.0.0.0 www.ponte.org
 0.0.0.0 www.pontealdia.com
 0.0.0.0 www.pontefractandcastlefordexpress.co.uk
@@ -26384,6 +26431,7 @@
 0.0.0.0 www.portadowntimes.co.uk
 0.0.0.0 www.portafolio.co
 0.0.0.0 www.portagedailyregister.com
+0.0.0.0 www.portal.cruzeirodosul.inf.br
 0.0.0.0 www.portal6.com.br
 0.0.0.0 www.portalanalitika.me
 0.0.0.0 www.portalcorreio.com.br
@@ -26646,7 +26694,6 @@
 0.0.0.0 www.pvonline.ca
 0.0.0.0 www.pvtimes.com
 0.0.0.0 www.pvtrib.com
-0.0.0.0 www.pvz.by
 0.0.0.0 www.pyhajarvensanomat.fi
 0.0.0.0 www.pyhajokiseutu.fi
 0.0.0.0 www.pz-news.de
@@ -26711,6 +26758,7 @@
 0.0.0.0 www.rablad.no
 0.0.0.0 www.rabochy-put.ru
 0.0.0.0 www.rabwah.net
+0.0.0.0 www.radarnoticias.com.mx
 0.0.0.0 www.radii.co
 0.0.0.0 www.radikalportal.no
 0.0.0.0 www.radioagricultura.cl
@@ -26990,7 +27038,6 @@
 0.0.0.0 www.rhein-main-presse.de
 0.0.0.0 www.rhein-zeitung.de
 0.0.0.0 www.rheingau-echo.de
-0.0.0.0 www.rheinpfalz.de
 0.0.0.0 www.rheintalmedien.ch
 0.0.0.0 www.rhinelanderdailynews.com
 0.0.0.0 www.rhinotimes.com
@@ -27103,6 +27150,7 @@
 0.0.0.0 www.rotativooaxaca.com.mx
 0.0.0.0 www.roteanneliese.ch
 0.0.0.0 www.rotoruadailypost.co.nz
+0.0.0.0 www.rotter.net
 0.0.0.0 www.rowadweb.com
 0.0.0.0 www.roxboro-courier.com
 0.0.0.0 www.royalgazette.com
@@ -27847,6 +27895,7 @@
 0.0.0.0 www.sportschosun.com
 0.0.0.0 www.sportsjournalism.org
 0.0.0.0 www.sporttelegram.com
+0.0.0.0 www.sposten.no
 0.0.0.0 www.spot.uz
 0.0.0.0 www.spotlightnews.com
 0.0.0.0 www.spotmedia.ro
@@ -27889,7 +27938,6 @@
 0.0.0.0 www.standard.gm
 0.0.0.0 www.standard.net
 0.0.0.0 www.standard.net.au
-0.0.0.0 www.standard.ro
 0.0.0.0 www.standard.sk
 0.0.0.0 www.standardbanner.com
 0.0.0.0 www.standardmedia.co.ke
@@ -27925,6 +27973,8 @@
 0.0.0.0 www.stategazette.com
 0.0.0.0 www.stateline.org
 0.0.0.0 www.statenews.com
+0.0.0.0 www.statenislander.org
+0.0.0.0 www.statenislandnews.org
 0.0.0.0 www.statepress.com
 0.0.0.0 www.statesman.com
 0.0.0.0 www.statesmanjournal.com
@@ -27934,7 +27984,6 @@
 0.0.0.0 www.stayinspirednews.com
 0.0.0.0 www.stcatharinesstandard.ca
 0.0.0.0 www.stcn.com
-0.0.0.0 www.stdaily.com
 0.0.0.0 www.steamboatpilot.com
 0.0.0.0 www.stears.co
 0.0.0.0 www.stedum.com
@@ -28088,6 +28137,7 @@
 0.0.0.0 www.sunnhordland.no
 0.0.0.0 www.sunnuntaisuomalainen.fi
 0.0.0.0 www.sunraysiadaily.com.au
+0.0.0.0 www.sunreportermedia.com
 0.0.0.0 www.sunshinecoastdaily.com.au
 0.0.0.0 www.sunstar.com.ph
 0.0.0.0 www.suntci.com
@@ -28101,7 +28151,6 @@
 0.0.0.0 www.super.kg
 0.0.0.0 www.super.ru
 0.0.0.0 www.superando.it
-0.0.0.0 www.supermedia.hk
 0.0.0.0 www.supernowosci24.pl
 0.0.0.0 www.suprabhaatham.com
 0.0.0.0 www.suprobhat.com
@@ -28447,6 +28496,7 @@
 0.0.0.0 www.theacornonline.com
 0.0.0.0 www.theadanews.com
 0.0.0.0 www.theadvertiser.com
+0.0.0.0 www.theadvocate.com
 0.0.0.0 www.theadvocate.com.au
 0.0.0.0 www.theaegis.com
 0.0.0.0 www.theafricanmirror.africa
@@ -28521,7 +28571,7 @@
 0.0.0.0 www.thebulwark.com
 0.0.0.0 www.thebureau.com.ng
 0.0.0.0 www.thebureauinvestigates.com
-0.0.0.0 www.theburlingamedailynews.com
+0.0.0.0 www.theburningspear.com
 0.0.0.0 www.thebusinessonline.com
 0.0.0.0 www.thebvnewspaper.com
 0.0.0.0 www.thecabin.net
@@ -28658,6 +28708,7 @@
 0.0.0.0 www.theeyeopener.com
 0.0.0.0 www.thef1formula.com
 0.0.0.0 www.thefacts.com
+0.0.0.0 www.thefactsnewspaper.com
 0.0.0.0 www.thefederal.com
 0.0.0.0 www.thefederalist.com
 0.0.0.0 www.theferndaleenterprise.com
@@ -28675,6 +28726,7 @@
 0.0.0.0 www.thefp.com
 0.0.0.0 www.thefridaytimes.com
 0.0.0.0 www.thefrontierpost.com
+0.0.0.0 www.thefrontlinecompass.com
 0.0.0.0 www.thefulcrum.ca
 0.0.0.0 www.thefulcrum.us
 0.0.0.0 www.thegabber.com
@@ -28755,6 +28807,7 @@
 0.0.0.0 www.theitem.com
 0.0.0.0 www.theithacan.org
 0.0.0.0 www.thejakartapost.com
+0.0.0.0 www.thejanmat.com
 0.0.0.0 www.thejc.com
 0.0.0.0 www.thejeepney.com
 0.0.0.0 www.thejewishnews.com
@@ -28772,6 +28825,7 @@
 0.0.0.0 www.thekashmirwalla.com
 0.0.0.0 www.thekawish.com
 0.0.0.0 www.thekenyatimes.com
+0.0.0.0 www.thekextimes.com
 0.0.0.0 www.theklaxon.com.au
 0.0.0.0 www.thekoala.org
 0.0.0.0 www.thelafayettesun.com
@@ -29009,6 +29063,7 @@
 0.0.0.0 www.theskimm.com
 0.0.0.0 www.thesmokymountaintimes.com
 0.0.0.0 www.thesnaponline.com
+0.0.0.0 www.thesocialist.org.au
 0.0.0.0 www.thesocialpost.it
 0.0.0.0 www.thesouthafrican.com
 0.0.0.0 www.thesouthern.com
@@ -29053,6 +29108,7 @@
 0.0.0.0 www.thesundaypost.com
 0.0.0.0 www.thesundaytimes.co.uk
 0.0.0.0 www.thesunnews.com
+0.0.0.0 www.thesunreporter.com
 0.0.0.0 www.thesuntimes.com
 0.0.0.0 www.thesuntimesnews.com
 0.0.0.0 www.thesylvaherald.com
@@ -29659,7 +29715,6 @@
 0.0.0.0 www.uplift.com
 0.0.0.0 www.upmedia.mg
 0.0.0.0 www.upressonline.com
-0.0.0.0 www.ur6sa6pd6b.search.serialssolutions.com
 0.0.0.0 www.ura.news
 0.0.0.0 www.ura.ru
 0.0.0.0 www.uralskweek.kz
@@ -29719,6 +29774,7 @@
 0.0.0.0 www.vabaeestisona.com
 0.0.0.0 www.vaganavisa.no
 0.0.0.0 www.vagazette.com
+0.0.0.0 www.vagbladet.no
 0.0.0.0 www.vaildaily.com
 0.0.0.0 www.vailmountaineer.com
 0.0.0.0 www.vakarai.us
@@ -29896,7 +29952,6 @@
 0.0.0.0 www.vindy.com
 0.0.0.0 www.vineyardgazette.com
 0.0.0.0 www.vingt55.ca
-0.0.0.0 www.vinnichina.info
 0.0.0.0 www.vionews.in
 0.0.0.0 www.vipavska.eu
 0.0.0.0 www.vir.com.vn
@@ -30079,6 +30134,7 @@
 0.0.0.0 www.wantokniuspepa.com
 0.0.0.0 www.waou.com.mo
 0.0.0.0 www.wapt.com
+0.0.0.0 www.warfighter.studio
 0.0.0.0 www.warminsterjournal.co.uk
 0.0.0.0 www.warnerrobinspatriot.com
 0.0.0.0 www.warontherocks.com
@@ -30119,7 +30175,6 @@
 0.0.0.0 www.watfordobserver.co.uk
 0.0.0.0 www.watoday.com.au
 0.0.0.0 www.watson.ch
-0.0.0.0 www.watson.de
 0.0.0.0 www.wattan.net
 0.0.0.0 www.wausaudailyherald.com
 0.0.0.0 www.wausaupilotandreview.com
@@ -30139,7 +30194,6 @@
 0.0.0.0 www.wbrc.com
 0.0.0.0 www.wbtv.com
 0.0.0.0 www.wbur.org
-0.0.0.0 www.wc2vb5mt8e.search.serialssolutions.com
 0.0.0.0 www.wccdaily.com.cn
 0.0.0.0 www.wcfcourier.com
 0.0.0.0 www.wcnc.com
@@ -30471,7 +30525,6 @@
 0.0.0.0 www.xebat.net
 0.0.0.0 www.xeniagazette.com
 0.0.0.0 www.xfrb.com.cn
-0.0.0.0 www.xg9ax2jm9j.search.serialssolutions.com
 0.0.0.0 www.xhby.net
 0.0.0.0 www.xhnet.com
 0.0.0.0 www.xiancn.com
@@ -30551,7 +30604,6 @@
 0.0.0.0 www.yiddish.forward.com
 0.0.0.0 www.yiddish24.com
 0.0.0.0 www.yiddishmoment.com
-0.0.0.0 www.yj2rx5vx3s.search.serialssolutions.com
 0.0.0.0 www.yjc.ir
 0.0.0.0 www.ylakainuu.fi
 0.0.0.0 www.ylakarjala.fi
@@ -30684,7 +30736,6 @@
 0.0.0.0 www.zite.fr
 0.0.0.0 www.zjol.com.cn
 0.0.0.0 www.zlv.lu
-0.0.0.0 www.zm3uh2fr3l.search.serialssolutions.com
 0.0.0.0 www.zman.co.il
 0.0.0.0 www.zmedia.com.tw
 0.0.0.0 www.zmina.info
@@ -30712,7 +30763,6 @@
 0.0.0.0 www.zrpress.ru
 0.0.0.0 www.zsz.ch
 0.0.0.0 www.ztanews.ir
-0.0.0.0 www.ztgzt.kz
 0.0.0.0 www.zueriost.ch
 0.0.0.0 www.zugerwoche.ch
 0.0.0.0 www.zuidoostenmeer.nl
@@ -30754,7 +30804,6 @@
 0.0.0.0 xebat.net
 0.0.0.0 xeniagazette.com
 0.0.0.0 xfrb.com.cn
-0.0.0.0 xg9ax2jm9j.search.serialssolutions.com
 0.0.0.0 xh.xhby.net
 0.0.0.0 xhby.net
 0.0.0.0 xhnet.com
@@ -30839,7 +30888,6 @@
 0.0.0.0 yiddish.forward.com
 0.0.0.0 yiddish24.com
 0.0.0.0 yiddishmoment.com
-0.0.0.0 yj2rx5vx3s.search.serialssolutions.com
 0.0.0.0 yjc.ir
 0.0.0.0 ylakainuu.fi
 0.0.0.0 ylakarjala.fi
@@ -30976,7 +31024,6 @@
 0.0.0.0 zjol.com.cn
 0.0.0.0 zjrb.zjol.com.cn
 0.0.0.0 zlv.lu
-0.0.0.0 zm3uh2fr3l.search.serialssolutions.com
 0.0.0.0 zman.co.il
 0.0.0.0 zmedia.com.tw
 0.0.0.0 zmina.info
@@ -31004,7 +31051,6 @@
 0.0.0.0 zrpress.ru
 0.0.0.0 zsz.ch
 0.0.0.0 ztanews.ir
-0.0.0.0 ztgzt.kz
 0.0.0.0 zueriost.ch
 0.0.0.0 zugerwoche.ch
 0.0.0.0 zuidoostenmeer.nl

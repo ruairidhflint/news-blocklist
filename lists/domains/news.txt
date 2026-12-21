@@ -3,8 +3,8 @@
 # Homepage: https://github.com/ruairidhflint/news-blocklist
 # License: MIT (https://github.com/ruairidhflint/news-blocklist/blob/main/LICENSE)
 # Syntax: one hostname per line; exact names, subdomains listed separately
-# Entries: 31,013
-# Last modified: 2026-12-14 21:12 UTC
+# Entries: 31,059
+# Last modified: 2026-12-21 12:03 UTC
 #
 021.rs
 021east.com
@@ -367,6 +367,7 @@ agenciaeconordeste.com.br
 agenciapresentes.org
 agenda.ge
 agenda.liternet.ro
+agendadigitale.eu
 agendamagasin.no
 agendapublica.elpais.com
 agenparl.eu
@@ -1077,6 +1078,7 @@ apache.be
 apanews.net
 aparaj.am
 apatop.com
+apdnews.com
 apgazeta.kz
 apkbr.ru
 apne.ws
@@ -1421,6 +1423,7 @@ baenegocios.com
 baghdadtoday.news
 baharnewspaper.com
 bahianoticias.com.br
+bahnblogstelle.com
 baikal.mk.ru
 bailiwickexpress.com
 bainbridgereview.com
@@ -1497,6 +1500,7 @@ baoquocte.vn
 baotintuc.vn
 baptistmessenger.com
 baptiststandard.com
+barb.sznews.com
 barbadosadvocate.com
 barbadostoday.bb
 barbourdemocratwv.com
@@ -1536,6 +1540,7 @@ batonrougesource.com
 battlecreekenquirer.com
 bavisa.no
 baxterbulletin.com
+bayan.myparaluman.ph
 bayanealyaoume.press.ma
 bayarea.com
 baycitytribune.com
@@ -2002,7 +2007,6 @@ bsnews.it
 bssnews.net
 bt.dk
 bt.se
-bt2ha9xt3y.search.serialssolutions.com
 bta.bg
 btvnovinite.bg
 bucchake-housing.co.jp
@@ -2239,6 +2243,7 @@ capitalgazette.com
 capitalpress.com
 capitaltelegraph.com
 capitolab.es
+capitolcommunicator.com
 capitolfax.com
 capitolhillcitizen.com
 capitolhillseattle.com
@@ -2309,6 +2314,7 @@ cathstan.org
 catorze.cat
 catracalivre.com.br
 cats.com.sg
+caucasus-news.ru
 causeur.fr
 cavalierdaily.com
 caymancompass.com
@@ -2911,7 +2917,6 @@ ctk.eu
 ctmirror.org
 ctnews.com.cn
 ctpost.com
-ctrana.online
 ctv.by
 ctvnews.ca
 ctwant.com
@@ -3253,6 +3258,7 @@ dehir.hu
 deia.com
 deia.eus
 deichstube.de
+dejaview.news
 dekanttekening.nl
 delair.fr
 delano.lu
@@ -3369,7 +3375,6 @@ dewezet.de
 dewitteraaf.be
 df.cl
 dfpress.com
-dg4zn4jn3v.search.serialssolutions.com
 dglobe.com
 dgstandard.co.uk
 dha.com.tr
@@ -3514,7 +3519,6 @@ digi24.ro
 digital.izu-np.co.jp
 digital.odt.co.nz
 digitaledition.corriere.it
-digitalpaper.stdaily.com
 dikaiologitika.gr
 diken.com.tr
 dillsburgbanner.net
@@ -3609,7 +3613,6 @@ donegalnews.com
 donegalpost.com
 donegaltimes.com
 donga.com
-donkr.dn.ua
 dontimes.ru
 donya-e-eqtesad.com
 doorcountyadvocate.com
@@ -3824,7 +3827,6 @@ edaily.co.kr
 edainikpurbokone.net
 edebiyyatqazeti.az
 edgp.gazetaprawna.pl
-edicola.liberoquotidiano.it
 edinburghlive.co.uk
 edition.afr.com
 edition.birminghammail.co.uk
@@ -3910,6 +3912,7 @@ ekspress.delfi.ee
 ekspress.ee
 ekstrabladet.dk
 ekuriren.se
+el-carabobeno.com
 el-hispano.com
 el-massa.com
 el-mexicano.com.mx
@@ -3993,6 +3996,7 @@ eldoradotimes.com
 eleconomista.com.ar
 eleconomista.com.mx
 eleconomista.es
+electomania.es
 electronicintifada.net
 electronictradinghub.com
 elecuanime.com
@@ -4396,6 +4400,7 @@ enewsinsight.com
 enewsroom.in
 enfieldindependent.co.uk
 enfoquenayarit.com
+enfoquenoticias.com.mx
 eng.chinamil.com.cn
 eng.kavkaz-uzel.eu
 eng.lsm.lv
@@ -4673,6 +4678,7 @@ express-k.kz
 express.co.uk
 express.com.pk
 express.de
+express.lu
 express.pk
 expressadvocate.com.au
 expressandstar.com
@@ -5060,6 +5066,7 @@ folha.uol.com.br
 folhabv.com.br
 folhadegoias.info
 folhadoestadodegoias.com.br
+folhadolitoral.com.br
 folhape.com.br
 folhapress.com.br
 folhavitoria.com.br
@@ -5181,7 +5188,6 @@ franklincountytimes.com
 franklinsun.com
 frankmedia.ru
 frasercoastchronicle.com.au
-fraternitebj.info
 fratmat.info
 fredericknewspost.com
 fredericksburg.com
@@ -5348,6 +5354,7 @@ gazeta-rybinsk.ru
 gazeta-shqip.com
 gazeta-yurist.ru
 gazeta.bsu.by
+gazeta.gospmr.org
 gazeta.naftan.by
 gazeta.pl
 gazeta.ru
@@ -5527,6 +5534,7 @@ gloswielkopolski.pl
 gloucestershirelive.co.uk
 gloucestertimes.com
 glueckspost.ch
+glut-magazin.de
 gmanetwork.com
 gmtoday.com
 gmw.cn
@@ -5574,6 +5582,7 @@ gorka.by
 gorkhapatraonline.com
 gorkiv.by
 gorlovka.su
+gornalgy.com
 gornovosti.ru
 gorod55.ru
 gorodbryansk.info
@@ -5750,7 +5759,6 @@ haberjet.com
 haberkibris.com
 haberkocaeli.com
 haberler.com
-haberlerver.com
 haberlisin.com
 haberturk.com
 haciendadaily.com
@@ -5888,6 +5896,7 @@ helenair.com
 helensburghadvertiser.co.uk
 hellasjournal.com
 hellgatenyc.com
+hello.hrmnx.site
 helsinginsanomat.fi
 helsinginuutiset.fi
 helsinkitimes.fi
@@ -5973,6 +5982,7 @@ highlinetimes.com
 highstreetmail.com
 hightimbertimes.com
 hiiraan.com
+hilde-news.de
 hildebrandtensustrece.com
 hildesheimer-allgemeine.de
 hillrag.com
@@ -6306,6 +6316,7 @@ imticker.ch
 imtl.org
 imvahonshya.co.rw
 in-cyprus.com
+in-dmitrov.ru
 in-domodedovo.ru
 in-istra.ru
 in-schelkovo.ru
@@ -6355,7 +6366,6 @@ indianews.in
 indianewsgrid.com
 indianewsjournal.com
 indianexpress.com
-indianhorizon.org
 indianola-ia.com
 indiatoday.in
 indiatv.in
@@ -6438,8 +6448,10 @@ inkeri.ru
 inkhabar.com
 inkl.com
 inklincity.ru
+inkrasnogorsk.ru
 inkyfada.com
 inlander.com
+inlobnya.ru
 inlotoshino.ru
 inlubertsy.ru
 inmadeira.de
@@ -6451,6 +6463,7 @@ innebandyavisen.no
 innherred.no
 innovando.news
 innsalzach24.de
+inodintsovo.ru
 inosmi.ru
 inpodolsk.ru
 inpushchino.ru
@@ -6464,6 +6477,7 @@ inquisitr.com
 inruza.ru
 insajder.net
 insajderi.com
+insergposad.ru
 inshortbd.com
 inshorts.com
 inside-paradeplatz.ch
@@ -6526,6 +6540,7 @@ inyarwanda.com
 inyheter.no
 inyoregister.com
 inyosource.com
+inzaraisk.ru
 inzhukovskiy.ru
 iol.co.za
 iomtoday.co.im
@@ -6980,6 +6995,7 @@ kanaloco.jp
 kanaren.news
 kanashen.ru
 kanivatonga.co.nz
+kannada.newsnext.live
 kannadaprabha.com
 kannadatimes.com
 kannapoliscitizen.com
@@ -7530,7 +7546,6 @@ lahora.com.gt
 lahora.gt
 lahrer-anzeiger.de
 lailluminator.com
-laindustria.pe
 laindustriadechiclayo.pe
 lainformacion.com.do
 laist.com
@@ -7723,6 +7738,7 @@ latinus.us
 latribuna.hn
 latribunadealbacete.es
 latribunadetoledo.es
+latribune-algerie.com
 latribune.ca
 latribune.fr
 latribunerepublicaine.fr
@@ -7950,6 +7966,7 @@ lepopulaire.fr
 lepotentiel.cd
 lepotentielonline.net
 leprogres.fr
+leprogresinfo.net
 lequebecois.org
 lequotidien-oran.com
 lequotidien.com
@@ -8109,6 +8126,7 @@ linuxiac.com
 lionsroar.com
 lioznonews.by
 liputan6.com
+lissan-ul-hal.com
 lister24.no
 listindiario.com
 litaliano.it
@@ -8418,7 +8436,6 @@ m.baynews9.com
 m.bd.nl
 m.bdnews24.com
 m.belfasttelegraph.co.uk
-m.belta.by
 m.benzinga.com
 m.berlingske.dk
 m.bfm.ru
@@ -8892,7 +8909,6 @@ m.mynews13.com
 m.mysanantonio.com
 m.naftemporiki.gr
 m.naidunia.com
-m.nationalreview.com
 m.navbharattimes.indiatimes.com
 m.navodayatimes.in
 m.nbc-2.com
@@ -8995,7 +9011,6 @@ m.offnews.bg
 m.oglobo.globo.com
 m.ohmynews.com
 m.omandaily.om
-m.oneindia.com
 m.operamundi.uol.com.br
 m.opovo.com.br
 m.oregonlive.com
@@ -9391,6 +9406,7 @@ madisonrecord.com
 madraspioneer.com
 madridactual.es
 madridiario.es
+madridpress.com
 maduradas.com
 maerkischer-bote.de
 mag.osdn.jp
@@ -9553,6 +9569,7 @@ mathrubhumi.com
 matichon.co.th
 matinlibre.com
 matlockmercury.co.uk
+mattinopadova.gelocal.it
 maturetimes.co.uk
 mauinews.com
 mauinow.com
@@ -9619,6 +9636,7 @@ mediamax.am
 mediametrics.ru
 medianet.at
 medianewswatch.com
+medianexis.com
 mediaoneonline.com
 mediaonetv.in
 mediapart.fr
@@ -9768,7 +9786,6 @@ mihaaru.com
 mijory.by
 mikroskopmedia.com
 mil.in.ua
-milanofinanza.it
 milanotoday.it
 milawyersweekly.com
 milenio.com
@@ -10319,7 +10336,7 @@ mpbreakingnews.in
 mpnnow.com
 mprnews.org
 mr-info.ru
-mrdx.xinhuanet.com
+mrdx.cn
 mre.no
 mrfixitstips.co.uk
 mria.zp.ua
@@ -10389,7 +10406,6 @@ mx.dk
 mx.net.au
 mx.reuters.com
 my-formosa.com
-my2vs8lv9p.search.serialssolutions.com
 myaccount.timesunion.com
 myaireurbaine.info
 myanmar-now.org
@@ -10437,6 +10453,7 @@ n.news.naver.com
 n.pr
 n10ce.com.br
 n10rn.com.br
+n12.co.il
 n1info.ba
 n1info.com
 n1info.hr
@@ -10494,7 +10511,6 @@ narrominenewsonline.com.au
 nasarijec.ba
 nasepravda.cz
 nashagazeta.ch
-nashagazeta.com.ua
 nashaniva.com
 nashastrana.net
 nashazorya.ucoz.ua
@@ -10659,6 +10675,7 @@ new.finalcall.com
 new.qq.com
 new7.com.tw
 newagebd.net
+newarab.com
 newarkadvertiser.co.uk
 newarkadvocate.com
 newarkpostonline.com
@@ -11425,6 +11442,7 @@ nottinghampost.com
 notundrishti.com
 notus.org
 nournews.ir
+noutreball.psug.org
 nouveaupopulaire.fr
 nouvelobs.com
 nov-pravda.ru
@@ -11637,6 +11655,7 @@ obusignal.com
 oc-media.org
 ocala.com
 ocbj.com
+occidentis.fr
 occrp.org
 occupydemocrats.com
 ocdevelopment.net
@@ -11714,6 +11733,7 @@ olympiobima.gr
 olyrix.com
 om-saratov.ru
 omadaalithias.gr
+omahastarnewspaper.com
 omakchronicle.com
 omandaily.om
 omanobserver.om
@@ -11850,6 +11870,7 @@ osthavet.no
 osthessen-news.de
 ostlendingen.no
 ostnyland.fi
+ostravan.cz
 ostsee-zeitung.de
 osul.com.br
 osundefender.org
@@ -11863,7 +11884,6 @@ otempo.com.br
 otherpapersbvt.com
 otiyotveyeladim.co.il
 otosia.com
-otrfragrance.com
 ottawacitizen.com
 ottawaherald.com
 ottawaxpress.ca
@@ -12203,6 +12223,7 @@ plural.jor.br
 plusinfo.mk
 pluska.sk
 plymouthherald.co.uk
+plz24.de
 plzen.cz
 pme.ch
 pmg.ua
@@ -12261,7 +12282,6 @@ politicsnigeria.com
 politicsweb.co.za
 politifact.com
 politik.co.nz
-politik.watson.de
 politika.rs
 politiken.dk
 politiko.al
@@ -12287,6 +12307,7 @@ polyscope.qc.ca
 pomeradonews.com
 pomorska.pl
 ponedelnik.info
+ponselio.com
 ponte.org
 pontealdia.com
 pontefractandcastlefordexpress.co.uk
@@ -12302,6 +12323,7 @@ poresto.net
 portadowntimes.co.uk
 portafolio.co
 portagedailyregister.com
+portal.cruzeirodosul.inf.br
 portal6.com.br
 portalanalitika.me
 portalcorreio.com.br
@@ -12571,7 +12593,6 @@ pvnews.com
 pvonline.ca
 pvtimes.com
 pvtrib.com
-pvz.by
 pyhajarvensanomat.fi
 pyhajokiseutu.fi
 pz-news.de
@@ -12623,6 +12644,7 @@ quickdfw.com
 quint-online.ch
 quintanaroohoy.com
 quoddytides.com
+quotidiani.gelocal.it
 quotidiano.ilsole24ore.com
 quotidiano.repubblica.it
 quotidianodelsud.it
@@ -12640,6 +12662,7 @@ rablad.no
 rabochy-put.ru
 rabwah.net
 radarbekasi.id
+radarnoticias.com.mx
 radii.co
 radikalportal.no
 radioagricultura.cl
@@ -12921,7 +12944,6 @@ rheaheraldnews.com
 rhein-main-presse.de
 rhein-zeitung.de
 rheingau-echo.de
-rheinpfalz.de
 rheintalmedien.ch
 rhinelanderdailynews.com
 rhinotimes.com
@@ -13038,6 +13060,7 @@ rostovgazeta.ru
 rotativooaxaca.com.mx
 roteanneliese.ch
 rotoruadailypost.co.nz
+rotter.net
 rowadweb.com
 roxboro-courier.com
 royalgazette.com
@@ -13137,7 +13160,6 @@ rss.lefigaro.fr
 rss.leparisien.fr
 rss.liberation.fr
 rss.libertaddigital.com
-rss.life.ru
 rss.mediapen.com
 rss.mlive.com
 rss.msnbc.com
@@ -13955,6 +13977,7 @@ sportschosun.com
 sportsjournalism.org
 sportske.jutarnji.hr
 sporttelegram.com
+sposten.no
 spot.uz
 spotlightnews.com
 spotmedia.ro
@@ -14039,6 +14062,8 @@ state-journal.com
 stategazette.com
 stateline.org
 statenews.com
+statenislander.org
+statenislandnews.org
 statepress.com
 statesman.com
 statesmanjournal.com
@@ -14048,7 +14073,6 @@ staugustine.com
 stayinspirednews.com
 stcatharinesstandard.ca
 stcn.com
-stdaily.com
 steamboatpilot.com
 stears.co
 stedum.com
@@ -14203,6 +14227,7 @@ sunnewsonline.com
 sunnhordland.no
 sunnuntaisuomalainen.fi
 sunraysiadaily.com.au
+sunreportermedia.com
 sunshinecoastdaily.com.au
 sunstar.com.ph
 suntci.com
@@ -14216,7 +14241,6 @@ supchina.com
 super.kg
 super.ru
 superando.it
-supermedia.hk
 supernowosci24.pl
 suprabhaatham.com
 suprobhat.com
@@ -14576,6 +14600,7 @@ theaccradailymail.com
 theacornonline.com
 theadanews.com
 theadvertiser.com
+theadvocate.com
 theadvocate.com.au
 theaegis.com
 theafricanmirror.africa
@@ -14652,7 +14677,7 @@ thebuffalocentertribune.com
 thebulwark.com
 thebureau.com.ng
 thebureauinvestigates.com
-theburlingamedailynews.com
+theburningspear.com
 thebusinessonline.com
 thebvnewspaper.com
 thecabin.net
@@ -14789,6 +14814,7 @@ theexpressnewspaper.com
 theeyeopener.com
 thef1formula.com
 thefacts.com
+thefactsnewspaper.com
 thefederal.com
 thefederalist.com
 theferndaleenterprise.com
@@ -14806,6 +14832,7 @@ thefourthestategh.com
 thefp.com
 thefridaytimes.com
 thefrontierpost.com
+thefrontlinecompass.com
 thefulcrum.ca
 thefulcrum.us
 thegabber.com
@@ -14886,6 +14913,7 @@ theislanderonline.com.au
 theitem.com
 theithacan.org
 thejakartapost.com
+thejanmat.com
 thejc.com
 thejeepney.com
 thejewishnews.com
@@ -14903,6 +14931,7 @@ thekashmirmonitor.net
 thekashmirwalla.com
 thekawish.com
 thekenyatimes.com
+thekextimes.com
 theklaxon.com.au
 thekoala.org
 thelafayettesun.com
@@ -15135,12 +15164,14 @@ theshillongtimes.com
 theshorthorn.com
 thesierraleonetelegraph.com
 thesignpostwsu.com
+thesilence.us
 thesimpsonian.com
 thesiuslawnews.com
 theskanner.com
 theskimm.com
 thesmokymountaintimes.com
 thesnaponline.com
+thesocialist.org.au
 thesocialpost.it
 thesouthafrican.com
 thesouthern.com
@@ -15185,6 +15216,7 @@ thesundaymail.com.au
 thesundaypost.com
 thesundaytimes.co.uk
 thesunnews.com
+thesunreporter.com
 thesuntimes.com
 thesuntimesnews.com
 thesylvaherald.com
@@ -15838,7 +15870,6 @@ upl.uz
 uplift.com
 upmedia.mg
 upressonline.com
-ur6sa6pd6b.search.serialssolutions.com
 ura.news
 ura.ru
 uralskweek.kz
@@ -15922,6 +15953,7 @@ vaasalehti.fi
 vabaeestisona.com
 vaganavisa.no
 vagazette.com
+vagbladet.no
 vaildaily.com
 vailmountaineer.com
 vakarai.us
@@ -16109,7 +16141,6 @@ vinconews.com.br
 vindy.com
 vineyardgazette.com
 vingt55.ca
-vinnichina.info
 vionews.in
 vipavska.eu
 vir.com.vn
@@ -16297,6 +16328,7 @@ waou.com.mo
 wapo.st
 wapt.com
 war.telegraf.com.ua
+warfighter.studio
 warminsterjournal.co.uk
 warnerrobinspatriot.com
 warontherocks.com
@@ -16338,7 +16370,6 @@ watfordcitynd.com
 watfordobserver.co.uk
 watoday.com.au
 watson.ch
-watson.de
 wattan.net
 wausaudailyherald.com
 wausaupilotandreview.com
@@ -16360,7 +16391,6 @@ wbj.pl
 wbrc.com
 wbtv.com
 wbur.org
-wc2vb5mt8e.search.serialssolutions.com
 wccdaily.com.cn
 wcfcourier.com
 wcnc.com
@@ -16957,7 +16987,6 @@ www.ad.nl
 www.adaderana.lk
 www.adaicon.com
 www.adalet.az
-www.addisadmassnews.com
 www.addisfortune.news
 www.addisonindependent.com
 www.addisstandard.com
@@ -17029,6 +17058,7 @@ www.agenciabrasil.ebc.com.br
 www.agenciaeconordeste.com.br
 www.agenciapresentes.org
 www.agenda.ge
+www.agendadigitale.eu
 www.agendamagasin.no
 www.agenparl.eu
 www.agensir.it
@@ -17506,6 +17536,7 @@ www.apache.be
 www.apanews.net
 www.aparaj.am
 www.apatop.com
+www.apdnews.com
 www.apgazeta.kz
 www.apkbr.ru
 www.apne.ws
@@ -17836,6 +17867,7 @@ www.baenegocios.com
 www.baghdadtoday.news
 www.baharnewspaper.com
 www.bahianoticias.com.br
+www.bahnblogstelle.com
 www.baikal.mk.ru
 www.bailiwickexpress.com
 www.bainbridgereview.com
@@ -18390,7 +18422,6 @@ www.bsnews.it
 www.bssnews.net
 www.bt.dk
 www.bt.se
-www.bt2ha9xt3y.search.serialssolutions.com
 www.bta.bg
 www.btvnovinite.bg
 www.bucchake-housing.co.jp
@@ -18624,6 +18655,7 @@ www.capitalgazette.com
 www.capitalpress.com
 www.capitaltelegraph.com
 www.capitolab.es
+www.capitolcommunicator.com
 www.capitolfax.com
 www.capitolhillcitizen.com
 www.capitolhillseattle.com
@@ -18693,6 +18725,7 @@ www.cathstan.org
 www.catorze.cat
 www.catracalivre.com.br
 www.cats.com.sg
+www.caucasus-news.ru
 www.causeur.fr
 www.cavalierdaily.com
 www.caymancompass.com
@@ -18774,7 +18807,6 @@ www.charliehebdo.fr
 www.charlotteobserver.com
 www.charter97.org
 www.chaser.com.au
-www.chashnikinews.by
 www.chask.net
 www.chaspik.info
 www.chathamdailynews.ca
@@ -19270,7 +19302,6 @@ www.ctk.eu
 www.ctmirror.org
 www.ctnews.com.cn
 www.ctpost.com
-www.ctrana.online
 www.ctv.by
 www.ctvnews.ca
 www.ctwant.com
@@ -19603,6 +19634,7 @@ www.dehir.hu
 www.deia.com
 www.deia.eus
 www.deichstube.de
+www.dejaview.news
 www.dekanttekening.nl
 www.delair.fr
 www.delano.lu
@@ -19716,7 +19748,6 @@ www.dewezet.de
 www.dewitteraaf.be
 www.df.cl
 www.dfpress.com
-www.dg4zn4jn3v.search.serialssolutions.com
 www.dglobe.com
 www.dgstandard.co.uk
 www.dha.com.tr
@@ -19951,7 +19982,6 @@ www.donegalnews.com
 www.donegalpost.com
 www.donegaltimes.com
 www.donga.com
-www.donkr.dn.ua
 www.dontimes.ru
 www.donya-e-eqtesad.com
 www.doorcountyadvocate.com
@@ -20045,6 +20075,7 @@ www.dwnews.com
 www.dwtonline.com
 www.dxtadaptado.com
 www.dxtcampeon.com
+www.dyvys.info
 www.dzen.ru
 www.dziennik.com
 www.dziennik.pl
@@ -20192,7 +20223,6 @@ www.ehouse411.ca
 www.eikerbladet.no
 www.eilandennieuws.nl
 www.einayim.com
-www.eisamay.com
 www.eitb.eus
 www.eitb.tv
 www.ejecentral.com.mx
@@ -20215,6 +20245,7 @@ www.ekspress.delfi.ee
 www.ekspress.ee
 www.ekstrabladet.dk
 www.ekuriren.se
+www.el-carabobeno.com
 www.el-hispano.com
 www.el-massa.com
 www.el-mexicano.com.mx
@@ -20296,6 +20327,7 @@ www.eldoradotimes.com
 www.eleconomista.com.ar
 www.eleconomista.com.mx
 www.eleconomista.es
+www.electomania.es
 www.electronicintifada.net
 www.electronictradinghub.com
 www.elecuanime.com
@@ -20542,6 +20574,7 @@ www.enewsinsight.com
 www.enewsroom.in
 www.enfieldindependent.co.uk
 www.enfoquenayarit.com
+www.enfoquenoticias.com.mx
 www.eng.kavkaz-uzel.eu
 www.english.alahednews.com.lb
 www.english.nv.ua
@@ -20762,6 +20795,7 @@ www.express-k.kz
 www.express.co.uk
 www.express.com.pk
 www.express.de
+www.express.lu
 www.express.pk
 www.expressadvocate.com.au
 www.expressandstar.com
@@ -20987,6 +21021,7 @@ www.folha.uol.com.br
 www.folhabv.com.br
 www.folhadegoias.info
 www.folhadoestadodegoias.com.br
+www.folhadolitoral.com.br
 www.folhape.com.br
 www.folhapress.com.br
 www.folhavitoria.com.br
@@ -21099,7 +21134,6 @@ www.franklincountytimes.com
 www.franklinsun.com
 www.frankmedia.ru
 www.frasercoastchronicle.com.au
-www.fraternitebj.info
 www.fratmat.info
 www.fredericknewspost.com
 www.fredericksburg.com
@@ -21257,6 +21291,7 @@ www.gazeta-rybinsk.ru
 www.gazeta-shqip.com
 www.gazeta-yurist.ru
 www.gazeta.bsu.by
+www.gazeta.gospmr.org
 www.gazeta.pl
 www.gazeta.ru
 www.gazeta.ua
@@ -21428,6 +21463,7 @@ www.gloswielkopolski.pl
 www.gloucestershirelive.co.uk
 www.gloucestertimes.com
 www.glueckspost.ch
+www.glut-magazin.de
 www.gmanetwork.com
 www.gmtoday.com
 www.gmw.cn
@@ -21475,6 +21511,7 @@ www.gorka.by
 www.gorkhapatraonline.com
 www.gorkiv.by
 www.gorlovka.su
+www.gornalgy.com
 www.gornovosti.ru
 www.gorod55.ru
 www.gorodbryansk.info
@@ -21643,7 +21680,6 @@ www.haberjet.com
 www.haberkibris.com
 www.haberkocaeli.com
 www.haberler.com
-www.haberlerver.com
 www.haberlisin.com
 www.haberturk.com
 www.haciendadaily.com
@@ -21860,6 +21896,7 @@ www.highlinetimes.com
 www.highstreetmail.com
 www.hightimbertimes.com
 www.hiiraan.com
+www.hilde-news.de
 www.hildebrandtensustrece.com
 www.hildesheimer-allgemeine.de
 www.hillrag.com
@@ -22177,6 +22214,7 @@ www.imticker.ch
 www.imtl.org
 www.imvahonshya.co.rw
 www.in-cyprus.com
+www.in-dmitrov.ru
 www.in-domodedovo.ru
 www.in-istra.ru
 www.in-schelkovo.ru
@@ -22225,7 +22263,6 @@ www.indianews.in
 www.indianewsgrid.com
 www.indianewsjournal.com
 www.indianexpress.com
-www.indianhorizon.org
 www.indianola-ia.com
 www.indiatoday.in
 www.indiatv.in
@@ -22277,7 +22314,6 @@ www.inform.kz
 www.informacion.es
 www.informador.com.mx
 www.informador.mx
-www.informante.web.na
 www.informatia-zilei.ro
 www.information.dk
 www.information.tv5monde.com
@@ -22305,8 +22341,10 @@ www.inkeri.ru
 www.inkhabar.com
 www.inkl.com
 www.inklincity.ru
+www.inkrasnogorsk.ru
 www.inkyfada.com
 www.inlander.com
+www.inlobnya.ru
 www.inlotoshino.ru
 www.inlubertsy.ru
 www.inmadeira.de
@@ -22318,6 +22356,7 @@ www.innebandyavisen.no
 www.innherred.no
 www.innovando.news
 www.innsalzach24.de
+www.inodintsovo.ru
 www.inosmi.ru
 www.inpodolsk.ru
 www.inpushchino.ru
@@ -22331,6 +22370,7 @@ www.inquisitr.com
 www.inruza.ru
 www.insajder.net
 www.insajderi.com
+www.insergposad.ru
 www.inshortbd.com
 www.inshorts.com
 www.inside-paradeplatz.ch
@@ -22391,6 +22431,7 @@ www.inyarwanda.com
 www.inyheter.no
 www.inyoregister.com
 www.inyosource.com
+www.inzaraisk.ru
 www.inzhukovskiy.ru
 www.iol.co.za
 www.iomtoday.co.im
@@ -22773,7 +22814,6 @@ www.kaakonkulma.fi
 www.kaarina-lehti.fi
 www.kabar.kg
 www.kabarbursa.com
-www.kabarkala.com
 www.kabulnow.com
 www.kabulpress.org
 www.kabyle.com
@@ -23199,7 +23239,6 @@ www.kukinews.com
 www.kul-alarab.com
 www.kulingen.no
 www.kultmagasin.se
-www.kultura-info.by
 www.kumanichi.com
 www.kumparan.com
 www.kun.uz
@@ -23344,7 +23383,6 @@ www.lahora.com.gt
 www.lahora.gt
 www.lahrer-anzeiger.de
 www.lailluminator.com
-www.laindustria.pe
 www.laindustriadechiclayo.pe
 www.lainformacion.com.do
 www.laist.com
@@ -23532,6 +23570,7 @@ www.latinus.us
 www.latribuna.hn
 www.latribunadealbacete.es
 www.latribunadetoledo.es
+www.latribune-algerie.com
 www.latribune.ca
 www.latribune.fr
 www.latribunerepublicaine.fr
@@ -23744,7 +23783,6 @@ www.lepays.bf
 www.lepaysgessien.fr
 www.lepaysmalouin.fr
 www.lepaystchad.com
-www.lepel-kraj.by
 www.lepelerin.com
 www.lepetitquotidien.fr
 www.lepeuplelotbiniere.ca
@@ -23758,6 +23796,7 @@ www.lepopulaire.fr
 www.lepotentiel.cd
 www.lepotentielonline.net
 www.leprogres.fr
+www.leprogresinfo.net
 www.lequebecois.org
 www.lequotidien-oran.com
 www.lequotidien.com
@@ -23915,6 +23954,7 @@ www.linuxiac.com
 www.lionsroar.com
 www.lioznonews.by
 www.liputan6.com
+www.lissan-ul-hal.com
 www.lister24.no
 www.listindiario.com
 www.litaliano.it
@@ -24129,6 +24169,7 @@ www.madisonrecord.com
 www.madraspioneer.com
 www.madridactual.es
 www.madridiario.es
+www.madridpress.com
 www.maduradas.com
 www.maerkischer-bote.de
 www.mag.osdn.jp
@@ -24346,6 +24387,7 @@ www.mediamax.am
 www.mediametrics.ru
 www.medianet.at
 www.medianewswatch.com
+www.medianexis.com
 www.mediaoneonline.com
 www.mediaonetv.in
 www.mediapart.fr
@@ -24494,7 +24536,6 @@ www.mihaaru.com
 www.mijory.by
 www.mikroskopmedia.com
 www.mil.in.ua
-www.milanofinanza.it
 www.milanotoday.it
 www.milawyersweekly.com
 www.milenio.com
@@ -24740,6 +24781,7 @@ www.mpbreakingnews.in
 www.mpnnow.com
 www.mprnews.org
 www.mr-info.ru
+www.mrdx.cn
 www.mre.no
 www.mrfixitstips.co.uk
 www.mria.zp.ua
@@ -24807,7 +24849,6 @@ www.mwebantu.com
 www.mwnation.com
 www.mx.net.au
 www.my-formosa.com
-www.my2vs8lv9p.search.serialssolutions.com
 www.myaireurbaine.info
 www.myanmar-now.org
 www.myanmar.mmtimes.com
@@ -24852,6 +24893,7 @@ www.n-tv.de
 www.n.com.do
 www.n10ce.com.br
 www.n10rn.com.br
+www.n12.co.il
 www.n1info.ba
 www.n1info.com
 www.n1info.hr
@@ -24908,7 +24950,6 @@ www.narrominenewsonline.com.au
 www.nasarijec.ba
 www.nasepravda.cz
 www.nashagazeta.ch
-www.nashagazeta.com.ua
 www.nashaniva.com
 www.nashastrana.net
 www.nashazorya.ucoz.ua
@@ -25068,6 +25109,7 @@ www.nevnov.ru
 www.new.qq.com
 www.new7.com.tw
 www.newagebd.net
+www.newarab.com
 www.newarkadvertiser.co.uk
 www.newarkadvocate.com
 www.newarkpostonline.com
@@ -25459,6 +25501,7 @@ www.norj.ca
 www.norlynews.com
 www.normandie-actu.fr
 www.normantranscript.com
+www.normarmara.com
 www.noroeste.com.mx
 www.noror.org
 www.norran.se
@@ -25539,6 +25582,7 @@ www.nottinghampost.com
 www.notundrishti.com
 www.notus.org
 www.nournews.ir
+www.noutreball.psug.org
 www.nouveaupopulaire.fr
 www.nouvelobs.com
 www.nov-pravda.ru
@@ -25743,6 +25787,7 @@ www.obusignal.com
 www.oc-media.org
 www.ocala.com
 www.ocbj.com
+www.occidentis.fr
 www.occrp.org
 www.occupydemocrats.com
 www.ocdevelopment.net
@@ -25818,6 +25863,7 @@ www.olympiobima.gr
 www.olyrix.com
 www.om-saratov.ru
 www.omadaalithias.gr
+www.omahastarnewspaper.com
 www.omakchronicle.com
 www.omandaily.om
 www.omanobserver.om
@@ -25949,6 +25995,7 @@ www.osthavet.no
 www.osthessen-news.de
 www.ostlendingen.no
 www.ostnyland.fi
+www.ostravan.cz
 www.ostsee-zeitung.de
 www.osul.com.br
 www.osundefender.org
@@ -25962,7 +26009,6 @@ www.otempo.com.br
 www.otherpapersbvt.com
 www.otiyotveyeladim.co.il
 www.otosia.com
-www.otrfragrance.com
 www.ottawacitizen.com
 www.ottawaherald.com
 www.ottawaxpress.ca
@@ -26287,6 +26333,7 @@ www.plural.jor.br
 www.plusinfo.mk
 www.pluska.sk
 www.plymouthherald.co.uk
+www.plz24.de
 www.plzen.cz
 www.pme.ch
 www.pmg.ua
@@ -26344,7 +26391,6 @@ www.politicsnigeria.com
 www.politicsweb.co.za
 www.politifact.com
 www.politik.co.nz
-www.politik.watson.de
 www.politika.rs
 www.politiken.dk
 www.politiko.al
@@ -26369,6 +26415,7 @@ www.polyscope.qc.ca
 www.pomeradonews.com
 www.pomorska.pl
 www.ponedelnik.info
+www.ponselio.com
 www.ponte.org
 www.pontealdia.com
 www.pontefractandcastlefordexpress.co.uk
@@ -26384,6 +26431,7 @@ www.poresto.net
 www.portadowntimes.co.uk
 www.portafolio.co
 www.portagedailyregister.com
+www.portal.cruzeirodosul.inf.br
 www.portal6.com.br
 www.portalanalitika.me
 www.portalcorreio.com.br
@@ -26646,7 +26694,6 @@ www.pvnews.com
 www.pvonline.ca
 www.pvtimes.com
 www.pvtrib.com
-www.pvz.by
 www.pyhajarvensanomat.fi
 www.pyhajokiseutu.fi
 www.pz-news.de
@@ -26711,6 +26758,7 @@ www.raahenseutu.fi
 www.rablad.no
 www.rabochy-put.ru
 www.rabwah.net
+www.radarnoticias.com.mx
 www.radii.co
 www.radikalportal.no
 www.radioagricultura.cl
@@ -26990,7 +27038,6 @@ www.rheaheraldnews.com
 www.rhein-main-presse.de
 www.rhein-zeitung.de
 www.rheingau-echo.de
-www.rheinpfalz.de
 www.rheintalmedien.ch
 www.rhinelanderdailynews.com
 www.rhinotimes.com
@@ -27103,6 +27150,7 @@ www.rostovgazeta.ru
 www.rotativooaxaca.com.mx
 www.roteanneliese.ch
 www.rotoruadailypost.co.nz
+www.rotter.net
 www.rowadweb.com
 www.roxboro-courier.com
 www.royalgazette.com
@@ -27847,6 +27895,7 @@ www.spooneradvocate.com
 www.sportschosun.com
 www.sportsjournalism.org
 www.sporttelegram.com
+www.sposten.no
 www.spot.uz
 www.spotlightnews.com
 www.spotmedia.ro
@@ -27889,7 +27938,6 @@ www.standard.co.uk
 www.standard.gm
 www.standard.net
 www.standard.net.au
-www.standard.ro
 www.standard.sk
 www.standardbanner.com
 www.standardmedia.co.ke
@@ -27925,6 +27973,8 @@ www.state-journal.com
 www.stategazette.com
 www.stateline.org
 www.statenews.com
+www.statenislander.org
+www.statenislandnews.org
 www.statepress.com
 www.statesman.com
 www.statesmanjournal.com
@@ -27934,7 +27984,6 @@ www.staugustine.com
 www.stayinspirednews.com
 www.stcatharinesstandard.ca
 www.stcn.com
-www.stdaily.com
 www.steamboatpilot.com
 www.stears.co
 www.stedum.com
@@ -28088,6 +28137,7 @@ www.sunnewsonline.com
 www.sunnhordland.no
 www.sunnuntaisuomalainen.fi
 www.sunraysiadaily.com.au
+www.sunreportermedia.com
 www.sunshinecoastdaily.com.au
 www.sunstar.com.ph
 www.suntci.com
@@ -28101,7 +28151,6 @@ www.supchina.com
 www.super.kg
 www.super.ru
 www.superando.it
-www.supermedia.hk
 www.supernowosci24.pl
 www.suprabhaatham.com
 www.suprobhat.com
@@ -28447,6 +28496,7 @@ www.theaccradailymail.com
 www.theacornonline.com
 www.theadanews.com
 www.theadvertiser.com
+www.theadvocate.com
 www.theadvocate.com.au
 www.theaegis.com
 www.theafricanmirror.africa
@@ -28521,7 +28571,7 @@ www.thebuffalocentertribune.com
 www.thebulwark.com
 www.thebureau.com.ng
 www.thebureauinvestigates.com
-www.theburlingamedailynews.com
+www.theburningspear.com
 www.thebusinessonline.com
 www.thebvnewspaper.com
 www.thecabin.net
@@ -28658,6 +28708,7 @@ www.theexpressnewspaper.com
 www.theeyeopener.com
 www.thef1formula.com
 www.thefacts.com
+www.thefactsnewspaper.com
 www.thefederal.com
 www.thefederalist.com
 www.theferndaleenterprise.com
@@ -28675,6 +28726,7 @@ www.thefourthestategh.com
 www.thefp.com
 www.thefridaytimes.com
 www.thefrontierpost.com
+www.thefrontlinecompass.com
 www.thefulcrum.ca
 www.thefulcrum.us
 www.thegabber.com
@@ -28755,6 +28807,7 @@ www.theislanderonline.com.au
 www.theitem.com
 www.theithacan.org
 www.thejakartapost.com
+www.thejanmat.com
 www.thejc.com
 www.thejeepney.com
 www.thejewishnews.com
@@ -28772,6 +28825,7 @@ www.thekashmirmonitor.net
 www.thekashmirwalla.com
 www.thekawish.com
 www.thekenyatimes.com
+www.thekextimes.com
 www.theklaxon.com.au
 www.thekoala.org
 www.thelafayettesun.com
@@ -29009,6 +29063,7 @@ www.theskanner.com
 www.theskimm.com
 www.thesmokymountaintimes.com
 www.thesnaponline.com
+www.thesocialist.org.au
 www.thesocialpost.it
 www.thesouthafrican.com
 www.thesouthern.com
@@ -29053,6 +29108,7 @@ www.thesundaymail.com.au
 www.thesundaypost.com
 www.thesundaytimes.co.uk
 www.thesunnews.com
+www.thesunreporter.com
 www.thesuntimes.com
 www.thesuntimesnews.com
 www.thesylvaherald.com
@@ -29659,7 +29715,6 @@ www.upl.uz
 www.uplift.com
 www.upmedia.mg
 www.upressonline.com
-www.ur6sa6pd6b.search.serialssolutions.com
 www.ura.news
 www.ura.ru
 www.uralskweek.kz
@@ -29719,6 +29774,7 @@ www.vaasalehti.fi
 www.vabaeestisona.com
 www.vaganavisa.no
 www.vagazette.com
+www.vagbladet.no
 www.vaildaily.com
 www.vailmountaineer.com
 www.vakarai.us
@@ -29896,7 +29952,6 @@ www.vinconews.com.br
 www.vindy.com
 www.vineyardgazette.com
 www.vingt55.ca
-www.vinnichina.info
 www.vionews.in
 www.vipavska.eu
 www.vir.com.vn
@@ -30079,6 +30134,7 @@ www.want-daily.com
 www.wantokniuspepa.com
 www.waou.com.mo
 www.wapt.com
+www.warfighter.studio
 www.warminsterjournal.co.uk
 www.warnerrobinspatriot.com
 www.warontherocks.com
@@ -30119,7 +30175,6 @@ www.watfordcitynd.com
 www.watfordobserver.co.uk
 www.watoday.com.au
 www.watson.ch
-www.watson.de
 www.wattan.net
 www.wausaudailyherald.com
 www.wausaupilotandreview.com
@@ -30139,7 +30194,6 @@ www.wbj.pl
 www.wbrc.com
 www.wbtv.com
 www.wbur.org
-www.wc2vb5mt8e.search.serialssolutions.com
 www.wccdaily.com.cn
 www.wcfcourier.com
 www.wcnc.com
@@ -30471,7 +30525,6 @@ www.xdkb.net
 www.xebat.net
 www.xeniagazette.com
 www.xfrb.com.cn
-www.xg9ax2jm9j.search.serialssolutions.com
 www.xhby.net
 www.xhnet.com
 www.xiancn.com
@@ -30551,7 +30604,6 @@ www.yicaiglobal.com
 www.yiddish.forward.com
 www.yiddish24.com
 www.yiddishmoment.com
-www.yj2rx5vx3s.search.serialssolutions.com
 www.yjc.ir
 www.ylakainuu.fi
 www.ylakarjala.fi
@@ -30684,7 +30736,6 @@ www.zitamar.com
 www.zite.fr
 www.zjol.com.cn
 www.zlv.lu
-www.zm3uh2fr3l.search.serialssolutions.com
 www.zman.co.il
 www.zmedia.com.tw
 www.zmina.info
@@ -30712,7 +30763,6 @@ www.zqrb.cn
 www.zrpress.ru
 www.zsz.ch
 www.ztanews.ir
-www.ztgzt.kz
 www.zueriost.ch
 www.zugerwoche.ch
 www.zuidoostenmeer.nl
@@ -30754,7 +30804,6 @@ xdkb.net
 xebat.net
 xeniagazette.com
 xfrb.com.cn
-xg9ax2jm9j.search.serialssolutions.com
 xh.xhby.net
 xhby.net
 xhnet.com
@@ -30839,7 +30888,6 @@ yicaiglobal.com
 yiddish.forward.com
 yiddish24.com
 yiddishmoment.com
-yj2rx5vx3s.search.serialssolutions.com
 yjc.ir
 ylakainuu.fi
 ylakarjala.fi
@@ -30976,7 +31024,6 @@ zite.fr
 zjol.com.cn
 zjrb.zjol.com.cn
 zlv.lu
-zm3uh2fr3l.search.serialssolutions.com
 zman.co.il
 zmedia.com.tw
 zmina.info
@@ -31004,7 +31051,6 @@ zqrb.cn
 zrpress.ru
 zsz.ch
 ztanews.ir
-ztgzt.kz
 zueriost.ch
 zugerwoche.ch
 zuidoostenmeer.nl
