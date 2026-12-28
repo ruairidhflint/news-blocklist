@@ -13,8 +13,8 @@ blocker that subscribes to a list by URL.
 <!-- stats:start -->
 | List | Sites | Hostnames (hosts format) |
 | --- | ---: | ---: |
-| `news` | 14,417 | 31,059 |
-| `news-lite` | 6,754 | 15,922 |
+| `news` | 14,750 | 31,728 |
+| `news-lite` | 6,773 | 15,966 |
 <!-- stats:end -->
 
 ## Choose a list
